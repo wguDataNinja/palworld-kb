@@ -1,0 +1,9 @@
+{
+  "contract_version": "palworld.cli.v1",
+  "request_id": "req_fixture_resolve_nitewing",
+  "operation": "resolve_entity",
+  "text": "Nightwing",
+  "context": {
+    "game_version": "1.0"
+  }
+}

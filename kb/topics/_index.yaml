@@ -1,0 +1,19 @@
+# Palworld KB — Topic Index
+# Auto-generated. Update when topics are added or removed.
+
+topics:
+  - id: PW-TOP-flying-mounts
+    title: "Flying Mounts"
+    path: flying-mounts.md
+    tags: [movement, pals, mounts]
+    game_version: "0.x.x"
+    status: needs-verification
+    record_depth: 2
+
+  - id: PW-TOP-cake-production
+    title: "Cake Production"
+    path: cake-production.md
+    tags: [crafting, breeding, cooking]
+    game_version: "0.x.x"
+    status: needs-verification
+    record_depth: 2

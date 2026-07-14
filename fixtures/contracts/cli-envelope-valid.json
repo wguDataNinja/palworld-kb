@@ -1,0 +1,35 @@
+{
+  "description": "Valid minimal CLI success envelope for reference",
+  "request": {
+    "contract_version": "palworld.cli.v1",
+    "request_id": "req_ref_envelope",
+    "operation": "resolve_entity",
+    "text": "Nitewing"
+  },
+  "response": {
+    "contract_version": "palworld.cli.v1",
+    "request_id": "req_ref_envelope",
+    "operation": "resolve_entity",
+    "status": "ok",
+    "result": {
+      "raw_text": "Nitewing",
+      "matched_text": "Nitewing",
+      "canonical_title": "Nitewing",
+      "entity_id": "PW-ENT-PAL-nitewing",
+      "match_type": "canonical_exact",
+      "ambiguity": [],
+      "unresolved_terms": []
+    }
+  },
+  "error_response": {
+    "contract_version": "palworld.cli.v1",
+    "request_id": "req_ref_envelope",
+    "operation": "resolve_entity",
+    "status": "error",
+    "error": {
+      "code": "invalid_input",
+      "message": "text must be 1-120 characters",
+      "retryable": false
+    }
+  }
+}

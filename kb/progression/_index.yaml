@@ -1,0 +1,10 @@
+# Palworld KB — Progression Index
+
+progression:
+  - id: PW-PROC-base-building
+    title: "Base Building and Relocation"
+    path: base-building.md
+    tags: [building, bases, palbox]
+    game_version: "0.x.x"
+    status: needs-verification
+    record_depth: 2

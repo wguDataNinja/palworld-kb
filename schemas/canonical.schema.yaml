@@ -1,0 +1,278 @@
+# =============================================================================
+# Palworld KB — Canonical File Frontmatter Schema
+# =============================================================================
+# Defines required and optional frontmatter fields for all canonical
+# knowledge base files in kb/. Each record_type may have additional
+# type-specific required fields.
+#
+# Schema version: 1.0
+# Status: active
+# =============================================================================
+
+# --- Core identity ---
+
+id:
+  type: string
+  description: >
+    Unique identifier for this file. Format:
+    PW-{RECORD_TYPE}-{SLUG}
+    Record type prefixes: TOP (topic), MECH (mechanic), PROC (progression),
+    ENT-PAL (pal), ENT-ITEM (item), ENT-LOC (location),
+    TROUBLE (troubleshooting), VER (version).
+  required: true
+  pattern: "^PW-(TOP|MECH|PROC|ENT-PAL|ENT-ITEM|ENT-LOC|TROUBLE|VER)-[a-z0-9-]+$"
+  example: "PW-TOP-flying-mounts"
+
+title:
+  type: string
+  description: Human-readable title of the knowledge entry.
+  required: true
+  example: "Flying Mounts"
+
+aliases:
+  type: array<string>
+  description: >
+    Alternative names or search terms for this entry. Every KB file
+    should have at least 2-3 aliases for improved agent retrieval.
+  required: false
+  example: ["Air mounts", "Flyers", "Flying pals"]
+
+record_type:
+  type: string
+  description: >
+    Type of knowledge record. Determines which additional fields
+    are required and which directory the file lives in.
+  required: true
+  allowed:
+    - topic
+    - mechanic
+    - progression
+    - entity
+    - troubleshooting
+    - version
+
+# --- Entity-specific fields ---
+
+entity_type:
+  type: string
+  description: >
+    Required only when record_type is "entity". Specifies what kind
+    of entity this is.
+  required: false
+  allowed:
+    - pal
+    - item
+    - structure
+    - location
+
+paldeck_number:
+  type: string
+  description: >
+    Required only when entity_type is "pal". The Paldeck number.
+    Use integer strings for base Pals (e.g., "5") and compound
+    strings for variants (e.g., "5B" for Foxparks Cryst).
+  required: false
+  example: "111"
+
+elements:
+  type: array<string>
+  description: >
+    Required only when entity_type is "pal". Official element
+    type(s) from the game's taxonomy. Use source terminology exactly.
+    Allowed values: Neutral, Fire, Water, Electric, Grass, Ice,
+    Ground, Dark, Dragon.
+  required: false
+  example: ["Dark", "Fire"]
+
+# --- Record depth ---
+
+record_depth:
+  type: integer
+  description: >
+    How enriched this record is. 1 = indexed stub (index-only, no
+    Markdown file, path is null). 2 = factual record (Markdown file
+    with structured facts). 3 = enriched (Markdown file with
+    recommendations, procedures, multi-source synthesis).
+    Required for all KB entries.
+  required: true
+  allowed:
+    - 1
+    - 2
+    - 3
+
+# --- Topic/mechanic fields ---
+
+topic:
+  type: string
+  description: >
+    Optional. For entity records, the primary topic or mechanic
+    this entity is associated with.
+  required: false
+  example: "Flying Mounts"
+
+# --- Versioning ---
+
+game_version:
+  type: string
+  description: >
+    The specific game version this entry documents. Use "unknown"
+    if the version is not known. Use "0.x.x" for early-access
+    versions where the specific sub-version isn't tracked.
+  required: true
+  example: "0.3.4"
+
+# --- Status ---
+
+status:
+  type: string
+  description: >
+    Review status of this entry.
+  required: true
+  allowed:
+    - current
+    - partially-current
+    - version-unknown
+    - superseded
+    - historical
+    - needs-verification
+
+confidence:
+  type: string
+  description: >
+    Confidence level in the accuracy of this entry's information.
+  required: true
+  allowed:
+    - unverified
+    - source_confirmed
+    - cross_referenced
+    - contested
+
+last_reviewed:
+  type: string (ISO 8601 date)
+  description: Date when this entry was last reviewed for accuracy.
+  required: true
+  example: "2026-07-11"
+
+last_verified:
+  type: string (ISO 8601 date)
+  description: >
+    Date when factual claims in this entry were last verified against
+    sources. Differs from last_reviewed: reviewing is a pass/fail check;
+    verifying means specific facts were actually tested or confirmed.
+    Null if never verified — only set after source confirmation.
+  required: false
+  nullable: true
+  example: "2026-07-11"
+
+# --- Related entries ---
+
+related:
+  type: array<string>
+  description: >
+    IDs of related KB entries. Provides a lightweight graph from
+    frontmatter without needing embeddings or a database.
+    Use the target file's ID (e.g. "PW-ENT-PAL-vanwyrm").
+  required: false
+  example: ["PW-ENT-PAL-vanwyrm", "PW-ENT-PAL-nitewing"]
+
+# --- Attribution ---
+
+sources:
+  type: array<string>
+  description: >
+    List of source IDs from sources/publishers/ that this file
+    references. Used for dependency tracking.
+  required: false
+  example: ["doc-wiki-gg-flying-mounts", "doc-reddit-palworld-mount-ranking"]
+
+# --- Supersession ---
+
+superseded_by:
+  type: string
+  description: >
+    ID of the newer entry that supersedes this one. Only set when
+    status is "superseded" or "historical".
+  required: false
+  nullable: true
+  example: "PW-TOP-flying-mounts-v2"
+
+# --- Discoverability ---
+
+tags:
+  type: array<string>
+  description: >
+    Tags for search and categorization. Lowercase, use hyphens.
+  required: false
+  example: ["movement", "pals", "mounts"]
+
+# =============================================================================
+# Section-level inline tags
+# =============================================================================
+# These are used per-section in the Markdown body, not in frontmatter.
+# Each section should have at minimum {source: <doc-id>} and
+# {confidence: <value>} tags.
+
+# --- claim_status ---
+# Per-section only (optional in frontmatter as default).
+# Describes the lifecycle status of an individual claim.
+# Different from file-level status: a file may be current while
+# a specific outdated claim inside it is marked deprecated.
+# Separate from confidence: a claim can be high-confidence but deprecated.
+#
+# Values:
+#   active:       Currently applicable (default)
+#   superseded:   Replaced by a newer claim in another section/file
+#   deprecated:   No longer applicable, no replacement needed
+#   experimental: Tentative, may change, no firm conclusion yet
+#   disputed:     Conflicting evidence exists, not resolved
+#
+# Example:
+#   ## Fact: Old recipe
+#   {claim_status: deprecated}
+#   {confidence: cross_referenced}
+
+claim_status:
+  type: string
+  description: >
+    Lifecycle status of a specific claim. Used per-section inline.
+    Optional — defaults to "active" when absent.
+  required: false
+  allowed:
+    - active
+    - superseded
+    - deprecated
+    - experimental
+    - disputed
+
+# --- verification_method ---
+# Per-section only. Describes how a claim was verified.
+# Enables queries like "show everything we've personally tested."
+#
+# Values:
+#   official:          Official patch notes or developer statement
+#   wiki:              Verified against community wiki (wiki.gg etc.)
+#   direct-test:       Personally tested and confirmed in-game
+#   community-testing: Reproduced by multiple community members
+#   reddit-consensus:  Broad agreement on r/Palworld
+#   youtube-guide:     Documented in a YouTube guide or walkthrough
+#   inferred:          Reasonable inference from known mechanics
+#
+# Example:
+#   ## Fact: Mount speed
+#   {verification_method: [wiki, community-testing]}
+#   {confidence: cross_referenced}
+
+verification_method:
+  type: array<string>
+  description: >
+    How a claim was verified. Used per-section inline.
+    Optional. Can list multiple methods.
+  required: false
+  allowed:
+    - official
+    - wiki
+    - direct-test
+    - community-testing
+    - reddit-consensus
+    - youtube-guide
+    - inferred

@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[project]
+name = "palworld-kb"
+version = "0.1.0"
+description = "Palworld Knowledge Base read-only library and CLI"
+requires-python = ">=3.11"
+dependencies = [
+    "jsonschema>=4.26.0",
+    "requests>=2.32.3",
+    "pyyaml>=6.0",
+    "youtube-transcript-api>=1.2.3",
+]
+
+[project.scripts]
+palworld-readonly = "palworld_kb.cli:main"
+palworld-kb = "palworld_kb.cli:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.0",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["palworld_kb"]

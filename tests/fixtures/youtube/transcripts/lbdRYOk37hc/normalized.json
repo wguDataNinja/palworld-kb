@@ -1,0 +1,47 @@
+{
+  "video_id": "lbdRYOk37hc",
+  "title": "Palworld 1.0 - Best Day 1 Guide - Pals, Bases, XP, Flight & 29 IMPORTANT Tips",
+  "channel": "RageGamingVideos",
+  "channel_title": "RageGamingVideos",
+  "channel_id": "",
+  "url": "https://www.youtube.com/watch?v=lbdRYOk37hc",
+  "source_url": "https://www.youtube.com/watch?v=lbdRYOk37hc",
+  "published_at": "",
+  "fetched_at": "2026-07-13T00:37:55Z",
+  "language": "en",
+  "transcript_type": "auto_generated",
+  "provider": "youtube_transcript_api",
+  "acquisition_method": "youtube_transcript_api.fetch",
+  "segment_count": 4,
+  "segments": [
+    {
+      "index": 0,
+      "text": "The earliest accessible flyer is Nitewing.",
+      "start_seconds": 349.0,
+      "end_seconds": 351.0,
+      "duration_seconds": 2.0
+    },
+    {
+      "index": 1,
+      "text": "Its saddle unlocks in the tech tree at level 15.",
+      "start_seconds": 351.0,
+      "end_seconds": 353.2,
+      "duration_seconds": 2.2
+    },
+    {
+      "index": 2,
+      "text": "You can craft it at the Pal Gear Workbench.",
+      "start_seconds": 353.2,
+      "end_seconds": 355.3,
+      "duration_seconds": 2.1
+    },
+    {
+      "index": 3,
+      "text": "The guide treats this as the clean early-game flight option.",
+      "start_seconds": 355.3,
+      "end_seconds": 357.7,
+      "duration_seconds": 2.4
+    }
+  ]
+}
+

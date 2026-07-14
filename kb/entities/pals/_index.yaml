@@ -1,0 +1,2756 @@
+# Palworld KB — Pal Index
+# Generated: 2026-07-11
+# Primary source: https://palworld.wiki.gg/wiki/Palpedia
+# Corroborating source: https://paldb.cc/en/Pals
+# Total entries: 159
+#
+# Entity-type: pal
+# Record depth: 1 (index-only, no Markdown files)
+# Elements use official game taxonomy: Neutral, Fire, Water, Electric,
+#   Grass, Ice, Ground, Dark, Dragon
+#
+entities:
+- id: PW-ENT-PAL-lamball
+  title: Lamball
+  aliases: []
+  entity_type: pal
+  elements:
+  - Neutral
+  paldeck_number: '1'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-cattiva
+  title: Cattiva
+  aliases: []
+  entity_type: pal
+  elements:
+  - Neutral
+  paldeck_number: '2'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-chikipi
+  title: Chikipi
+  aliases: []
+  entity_type: pal
+  elements:
+  - Neutral
+  paldeck_number: '3'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-lifmunk
+  title: Lifmunk
+  aliases: []
+  entity_type: pal
+  elements:
+  - Grass
+  paldeck_number: '4'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-foxparks
+  title: Foxparks
+  aliases: []
+  entity_type: pal
+  elements:
+  - Fire
+  paldeck_number: '5'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-foxparks-cryst
+  title: Foxparks Cryst
+  aliases: []
+  entity_type: pal
+  elements:
+  - Ice
+  paldeck_number: 5B
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-fuack
+  title: Fuack
+  aliases: []
+  entity_type: pal
+  elements:
+  - Water
+  paldeck_number: '6'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-fuack-ignis
+  title: Fuack Ignis
+  aliases: []
+  entity_type: pal
+  elements:
+  - Fire
+  - Water
+  paldeck_number: 6B
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-sparkit
+  title: Sparkit
+  aliases: []
+  entity_type: pal
+  elements:
+  - Electric
+  paldeck_number: '7'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-tanzee
+  title: Tanzee
+  aliases: []
+  entity_type: pal
+  elements:
+  - Grass
+  paldeck_number: '8'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-rooby
+  title: Rooby
+  aliases: []
+  entity_type: pal
+  elements:
+  - Fire
+  paldeck_number: '9'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-pengullet
+  title: Pengullet
+  aliases: []
+  entity_type: pal
+  elements:
+  - Ice
+  - Water
+  paldeck_number: '10'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-pengullet-lux
+  title: Pengullet Lux
+  aliases: []
+  entity_type: pal
+  elements:
+  - Electric
+  - Water
+  paldeck_number: 10B
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-penking
+  title: Penking
+  aliases: []
+  entity_type: pal
+  elements:
+  - Ice
+  - Water
+  paldeck_number: '11'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-penking-lux
+  title: Penking Lux
+  aliases: []
+  entity_type: pal
+  elements:
+  - Electric
+  - Water
+  paldeck_number: 11B
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-jolthog
+  title: Jolthog
+  aliases: []
+  entity_type: pal
+  elements:
+  - Electric
+  paldeck_number: '12'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-jolthog-cryst
+  title: Jolthog Cryst
+  aliases: []
+  entity_type: pal
+  elements:
+  - Ice
+  paldeck_number: 12B
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-gumoss
+  title: Gumoss
+  aliases: []
+  entity_type: pal
+  elements:
+  - Grass
+  - Ground
+  paldeck_number: '13'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-vixy
+  title: Vixy
+  aliases: []
+  entity_type: pal
+  elements:
+  - Neutral
+  paldeck_number: '14'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-hoocrates
+  title: Hoocrates
+  aliases: []
+  entity_type: pal
+  elements:
+  - Dark
+  paldeck_number: '15'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-teafant
+  title: Teafant
+  aliases: []
+  entity_type: pal
+  elements:
+  - Water
+  paldeck_number: '16'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-depresso
+  title: Depresso
+  aliases: []
+  entity_type: pal
+  elements:
+  - Dark
+  paldeck_number: '17'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-cremis
+  title: Cremis
+  aliases: []
+  entity_type: pal
+  elements:
+  - Neutral
+  paldeck_number: '18'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-daedream
+  title: Daedream
+  aliases: []
+  entity_type: pal
+  elements:
+  - Dark
+  paldeck_number: '19'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-rushoar
+  title: Rushoar
+  aliases: []
+  entity_type: pal
+  elements:
+  - Ground
+  paldeck_number: '20'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-nox
+  title: Nox
+  aliases: []
+  entity_type: pal
+  elements:
+  - Dark
+  paldeck_number: '21'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-fuddler
+  title: Fuddler
+  aliases: []
+  entity_type: pal
+  elements:
+  - Ground
+  paldeck_number: '22'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-killamari
+  title: Killamari
+  aliases: []
+  entity_type: pal
+  elements:
+  - Dark
+  - Water
+  paldeck_number: '23'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-killamari-primo
+  title: Killamari Primo
+  aliases: []
+  entity_type: pal
+  elements:
+  - Neutral
+  - Water
+  paldeck_number: 23B
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-mau
+  title: Mau
+  aliases: []
+  entity_type: pal
+  elements:
+  - Dark
+  paldeck_number: '24'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-mau-cryst
+  title: Mau Cryst
+  aliases: []
+  entity_type: pal
+  elements:
+  - Ice
+  paldeck_number: 24B
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-celaray
+  title: Celaray
+  aliases: []
+  entity_type: pal
+  elements:
+  - Water
+  paldeck_number: '25'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-celaray-lux
+  title: Celaray Lux
+  aliases: []
+  entity_type: pal
+  elements:
+  - Electric
+  - Water
+  paldeck_number: 25B
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-direhowl
+  title: Direhowl
+  aliases: []
+  entity_type: pal
+  elements:
+  - Neutral
+  paldeck_number: '26'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-tocotoco
+  title: Tocotoco
+  aliases: []
+  entity_type: pal
+  elements:
+  - Neutral
+  paldeck_number: '27'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-flopie
+  title: Flopie
+  aliases: []
+  entity_type: pal
+  elements:
+  - Grass
+  paldeck_number: '28'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-mozzarina
+  title: Mozzarina
+  aliases: []
+  entity_type: pal
+  elements:
+  - Neutral
+  paldeck_number: '29'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-bristla
+  title: Bristla
+  aliases: []
+  entity_type: pal
+  elements:
+  - Grass
+  paldeck_number: '30'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-gobfin
+  title: Gobfin
+  aliases: []
+  entity_type: pal
+  elements:
+  - Water
+  paldeck_number: '31'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-gobfin-ignis
+  title: Gobfin Ignis
+  aliases: []
+  entity_type: pal
+  elements:
+  - Fire
+  paldeck_number: 31B
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-hangyu
+  title: Hangyu
+  aliases: []
+  entity_type: pal
+  elements:
+  - Ground
+  paldeck_number: '32'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-hangyu-cryst
+  title: Hangyu Cryst
+  aliases: []
+  entity_type: pal
+  elements:
+  - Ice
+  paldeck_number: 32B
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-mossanda
+  title: Mossanda
+  aliases: []
+  entity_type: pal
+  elements:
+  - Grass
+  paldeck_number: '33'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-mossanda-lux
+  title: Mossanda Lux
+  aliases: []
+  entity_type: pal
+  elements:
+  - Electric
+  paldeck_number: 33B
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-woolipop
+  title: Woolipop
+  aliases: []
+  entity_type: pal
+  elements:
+  - Neutral
+  paldeck_number: '34'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-woolipop-terra
+  title: Woolipop Terra
+  aliases: []
+  entity_type: pal
+  elements:
+  - Ground
+  paldeck_number: 34B
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-caprity
+  title: Caprity
+  aliases: []
+  entity_type: pal
+  elements:
+  - Grass
+  paldeck_number: '35'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-caprity-noct
+  title: Caprity Noct
+  aliases: []
+  entity_type: pal
+  elements:
+  - Dark
+  paldeck_number: 35B
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-melpaca
+  title: Melpaca
+  aliases: []
+  entity_type: pal
+  elements:
+  - Neutral
+  paldeck_number: '36'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-eikthyrdeer
+  title: Eikthyrdeer
+  aliases: []
+  entity_type: pal
+  elements:
+  - Neutral
+  paldeck_number: '37'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-eikthyrdeer-terra
+  title: Eikthyrdeer Terra
+  aliases: []
+  entity_type: pal
+  elements:
+  - Ground
+  paldeck_number: 37B
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-nitewing
+  title: Nitewing
+  aliases: []
+  entity_type: pal
+  elements:
+  - Neutral
+  paldeck_number: '38'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-ribbuny
+  title: Ribbuny
+  aliases: []
+  entity_type: pal
+  elements:
+  - Neutral
+  paldeck_number: '39'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-ribbuny-botan
+  title: Ribbuny Botan
+  aliases: []
+  entity_type: pal
+  elements:
+  - Grass
+  paldeck_number: 39B
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-incineram
+  title: Incineram
+  aliases: []
+  entity_type: pal
+  elements:
+  - Dark
+  - Fire
+  paldeck_number: '40'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-incineram-noct
+  title: Incineram Noct
+  aliases: []
+  entity_type: pal
+  elements:
+  - Dark
+  paldeck_number: 40B
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-cinnamoth
+  title: Cinnamoth
+  aliases: []
+  entity_type: pal
+  elements:
+  - Grass
+  paldeck_number: '41'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-arsox
+  title: Arsox
+  aliases: []
+  entity_type: pal
+  elements:
+  - Fire
+  paldeck_number: '42'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-dumud
+  title: Dumud
+  aliases: []
+  entity_type: pal
+  elements:
+  - Ground
+  - Water
+  paldeck_number: '43'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-dumud-gild
+  title: Dumud Gild
+  aliases: []
+  entity_type: pal
+  elements:
+  - Ground
+  - Water
+  paldeck_number: 43B
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-cawgnito
+  title: Cawgnito
+  aliases: []
+  entity_type: pal
+  elements:
+  - Dark
+  paldeck_number: '44'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-leezpunk
+  title: Leezpunk
+  aliases: []
+  entity_type: pal
+  elements:
+  - Dark
+  paldeck_number: '45'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-leezpunk-ignis
+  title: Leezpunk Ignis
+  aliases: []
+  entity_type: pal
+  elements:
+  - Fire
+  paldeck_number: 45B
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-loupmoon
+  title: Loupmoon
+  aliases: []
+  entity_type: pal
+  elements:
+  - Dark
+  paldeck_number: '46'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-loupmoon-cryst
+  title: Loupmoon Cryst
+  aliases: []
+  entity_type: pal
+  elements:
+  - Ice
+  paldeck_number: 46B
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-galeclaw
+  title: Galeclaw
+  aliases: []
+  entity_type: pal
+  elements:
+  - Neutral
+  paldeck_number: '47'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-robinquill
+  title: Robinquill
+  aliases: []
+  entity_type: pal
+  elements:
+  - Grass
+  paldeck_number: '48'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-robinquill-terra
+  title: Robinquill Terra
+  aliases: []
+  entity_type: pal
+  elements:
+  - Grass
+  - Ground
+  paldeck_number: 48B
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-gorirat
+  title: Gorirat
+  aliases: []
+  entity_type: pal
+  elements:
+  - Neutral
+  paldeck_number: '49'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-gorirat-terra
+  title: Gorirat Terra
+  aliases: []
+  entity_type: pal
+  elements:
+  - Ground
+  paldeck_number: 49B
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-beegarde
+  title: Beegarde
+  aliases: []
+  entity_type: pal
+  elements:
+  - Grass
+  paldeck_number: '50'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-elizabee
+  title: Elizabee
+  aliases: []
+  entity_type: pal
+  elements:
+  - Grass
+  paldeck_number: '51'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-grintale
+  title: Grintale
+  aliases: []
+  entity_type: pal
+  elements:
+  - Neutral
+  paldeck_number: '52'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-swee
+  title: Swee
+  aliases: []
+  entity_type: pal
+  elements:
+  - Ice
+  paldeck_number: '53'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-sweepa
+  title: Sweepa
+  aliases: []
+  entity_type: pal
+  elements:
+  - Ice
+  paldeck_number: '54'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-chillet
+  title: Chillet
+  aliases: []
+  entity_type: pal
+  elements:
+  - Dragon
+  - Ice
+  paldeck_number: '55'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-chillet-ignis
+  title: Chillet Ignis
+  aliases: []
+  entity_type: pal
+  elements:
+  - Dragon
+  - Fire
+  paldeck_number: 55B
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-univolt
+  title: Univolt
+  aliases: []
+  entity_type: pal
+  elements:
+  - Electric
+  paldeck_number: '56'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-univolt-cryst
+  title: Univolt Cryst
+  aliases: []
+  entity_type: pal
+  elements:
+  - Ice
+  paldeck_number: 56B
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-foxcicle
+  title: Foxcicle
+  aliases: []
+  entity_type: pal
+  elements:
+  - Ice
+  paldeck_number: '57'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-pyrin
+  title: Pyrin
+  aliases: []
+  entity_type: pal
+  elements:
+  - Fire
+  paldeck_number: '58'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-pyrin-noct
+  title: Pyrin Noct
+  aliases: []
+  entity_type: pal
+  elements:
+  - Dark
+  - Fire
+  paldeck_number: 58B
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-reindrix
+  title: Reindrix
+  aliases: []
+  entity_type: pal
+  elements:
+  - Ice
+  paldeck_number: '59'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-rayhound
+  title: Rayhound
+  aliases: []
+  entity_type: pal
+  elements:
+  - Electric
+  paldeck_number: '60'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-kitsun
+  title: Kitsun
+  aliases: []
+  entity_type: pal
+  elements:
+  - Fire
+  paldeck_number: '61'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-kitsun-noct
+  title: Kitsun Noct
+  aliases: []
+  entity_type: pal
+  elements:
+  - Dark
+  paldeck_number: 61B
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-dazzi
+  title: Dazzi
+  aliases: []
+  entity_type: pal
+  elements:
+  - Electric
+  paldeck_number: '62'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-dazzi-noct
+  title: Dazzi Noct
+  aliases: []
+  entity_type: pal
+  elements:
+  - Dark
+  - Electric
+  paldeck_number: 62B
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-lunaris
+  title: Lunaris
+  aliases: []
+  entity_type: pal
+  elements:
+  - Neutral
+  paldeck_number: '63'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-dinossom
+  title: Dinossom
+  aliases: []
+  entity_type: pal
+  elements:
+  - Dragon
+  - Grass
+  paldeck_number: '64'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-dinossom-lux
+  title: Dinossom Lux
+  aliases: []
+  entity_type: pal
+  elements:
+  - Dragon
+  - Electric
+  paldeck_number: 64B
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-surfent
+  title: Surfent
+  aliases: []
+  entity_type: pal
+  elements:
+  - Water
+  paldeck_number: '65'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-surfent-terra
+  title: Surfent Terra
+  aliases: []
+  entity_type: pal
+  elements:
+  - Ground
+  paldeck_number: 65B
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-maraith
+  title: Maraith
+  aliases: []
+  entity_type: pal
+  elements:
+  - Dark
+  paldeck_number: '66'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-digtoise
+  title: Digtoise
+  aliases: []
+  entity_type: pal
+  elements:
+  - Ground
+  paldeck_number: '67'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-tombat
+  title: Tombat
+  aliases: []
+  entity_type: pal
+  elements:
+  - Dark
+  paldeck_number: '68'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-lovander
+  title: Lovander
+  aliases: []
+  entity_type: pal
+  elements:
+  - Neutral
+  paldeck_number: '69'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-flambelle
+  title: Flambelle
+  aliases: []
+  entity_type: pal
+  elements:
+  - Fire
+  paldeck_number: '70'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-vanwyrm
+  title: Vanwyrm
+  aliases: []
+  entity_type: pal
+  elements:
+  - Dark
+  - Fire
+  paldeck_number: '71'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-vanwyrm-cryst
+  title: Vanwyrm Cryst
+  aliases: []
+  entity_type: pal
+  elements:
+  - Dark
+  - Ice
+  paldeck_number: 71B
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-bushi
+  title: Bushi
+  aliases: []
+  entity_type: pal
+  elements:
+  - Fire
+  paldeck_number: '72'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-bushi-noct
+  title: Bushi Noct
+  aliases: []
+  entity_type: pal
+  elements:
+  - Dark
+  - Fire
+  paldeck_number: 72B
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-beakon
+  title: Beakon
+  aliases: []
+  entity_type: pal
+  elements:
+  - Electric
+  paldeck_number: '73'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-ragnahawk
+  title: Ragnahawk
+  aliases: []
+  entity_type: pal
+  elements:
+  - Fire
+  paldeck_number: '74'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-katress
+  title: Katress
+  aliases: []
+  entity_type: pal
+  elements:
+  - Dark
+  paldeck_number: '75'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-katress-ignis
+  title: Katress Ignis
+  aliases: []
+  entity_type: pal
+  elements:
+  - Dark
+  - Fire
+  paldeck_number: 75B
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-wixen
+  title: Wixen
+  aliases: []
+  entity_type: pal
+  elements:
+  - Fire
+  paldeck_number: '76'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-wixen-noct
+  title: Wixen Noct
+  aliases: []
+  entity_type: pal
+  elements:
+  - Dark
+  - Fire
+  paldeck_number: 76B
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-verdash
+  title: Verdash
+  aliases: []
+  entity_type: pal
+  elements:
+  - Grass
+  paldeck_number: '77'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-vaelet
+  title: Vaelet
+  aliases: []
+  entity_type: pal
+  elements:
+  - Grass
+  - Dark
+  paldeck_number: '78'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-vaelet-cryst
+  title: Vaelet Cryst
+  aliases: []
+  entity_type: pal
+  elements:
+  - Ice
+  - Dark
+  paldeck_number: 78B
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-haelet
+  title: Haelet
+  aliases: []
+  entity_type: pal
+  elements:
+  - Grass
+  - Dark
+  paldeck_number: '79'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-sibelyx
+  title: Sibelyx
+  aliases: []
+  entity_type: pal
+  elements:
+  - Ice
+  paldeck_number: '80'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-elphidran
+  title: Elphidran
+  aliases: []
+  entity_type: pal
+  elements:
+  - Dragon
+  paldeck_number: '81'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-elphidran-aqua
+  title: Elphidran Aqua
+  aliases: []
+  entity_type: pal
+  elements:
+  - Dragon
+  - Water
+  paldeck_number: 81B
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-kelpsea
+  title: Kelpsea
+  aliases: []
+  entity_type: pal
+  elements:
+  - Water
+  paldeck_number: '82'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-kelpsea-ignis
+  title: Kelpsea Ignis
+  aliases: []
+  entity_type: pal
+  elements:
+  - Fire
+  paldeck_number: 82B
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-azurobe
+  title: Azurobe
+  aliases: []
+  entity_type: pal
+  elements:
+  - Water
+  - Dragon
+  paldeck_number: '83'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-azurobe-cryst
+  title: Azurobe Cryst
+  aliases: []
+  entity_type: pal
+  elements:
+  - Ice
+  - Dragon
+  paldeck_number: 83B
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-cryolinx
+  title: Cryolinx
+  aliases: []
+  entity_type: pal
+  elements:
+  - Ice
+  paldeck_number: '84'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-blazehowl
+  title: Blazehowl
+  aliases: []
+  entity_type: pal
+  elements:
+  - Fire
+  paldeck_number: '85'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-blazehowl-noct
+  title: Blazehowl Noct
+  aliases: []
+  entity_type: pal
+  elements:
+  - Dark
+  paldeck_number: 85B
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-relaxaurus
+  title: Relaxaurus
+  aliases: []
+  entity_type: pal
+  elements:
+  - Dragon
+  - Water
+  paldeck_number: '86'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-relaxaurus-lux
+  title: Relaxaurus Lux
+  aliases: []
+  entity_type: pal
+  elements:
+  - Dragon
+  - Electric
+  paldeck_number: 86B
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-broncherry
+  title: Broncherry
+  aliases: []
+  entity_type: pal
+  elements:
+  - Grass
+  paldeck_number: '87'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-broncherry-aqua
+  title: Broncherry Aqua
+  aliases: []
+  entity_type: pal
+  elements:
+  - Grass
+  - Water
+  paldeck_number: 87B
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-petallia
+  title: Petallia
+  aliases: []
+  entity_type: pal
+  elements:
+  - Grass
+  paldeck_number: '88'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-reptyro
+  title: Reptyro
+  aliases: []
+  entity_type: pal
+  elements:
+  - Fire
+  - Ground
+  paldeck_number: '89'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-reptyro-cryst
+  title: Reptyro Cryst
+  aliases: []
+  entity_type: pal
+  elements:
+  - Ice
+  - Ground
+  paldeck_number: 89B
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-kingpaca
+  title: Kingpaca
+  aliases: []
+  entity_type: pal
+  elements:
+  - Neutral
+  paldeck_number: '90'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-kingpaca-cryst
+  title: Kingpaca Cryst
+  aliases: []
+  entity_type: pal
+  elements:
+  - Ice
+  paldeck_number: 90B
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-mammorest
+  title: Mammorest
+  aliases: []
+  entity_type: pal
+  elements:
+  - Grass
+  paldeck_number: '91'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-mammorest-cryst
+  title: Mammorest Cryst
+  aliases: []
+  entity_type: pal
+  elements:
+  - Ice
+  paldeck_number: 91B
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-helzephyr
+  title: Helzephyr
+  aliases: []
+  entity_type: pal
+  elements:
+  - Dark
+  paldeck_number: '92'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-astegon
+  title: Astegon
+  aliases: []
+  entity_type: pal
+  elements:
+  - Dragon
+  - Dark
+  paldeck_number: '93'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-menasting
+  title: Menasting
+  aliases: []
+  entity_type: pal
+  elements:
+  - Dark
+  - Ground
+  paldeck_number: '94'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-anubis
+  title: Anubis
+  aliases: []
+  entity_type: pal
+  elements:
+  - Ground
+  paldeck_number: '95'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-jormuntide
+  title: Jormuntide
+  aliases: []
+  entity_type: pal
+  elements:
+  - Dragon
+  - Water
+  paldeck_number: '96'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-jormuntide-ignis
+  title: Jormuntide Ignis
+  aliases: []
+  entity_type: pal
+  elements:
+  - Dragon
+  - Fire
+  paldeck_number: 96B
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-suzaku
+  title: Suzaku
+  aliases: []
+  entity_type: pal
+  elements:
+  - Fire
+  paldeck_number: '97'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-suzaku-aqua
+  title: Suzaku Aqua
+  aliases: []
+  entity_type: pal
+  elements:
+  - Water
+  paldeck_number: 97B
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-grizzbolt
+  title: Grizzbolt
+  aliases: []
+  entity_type: pal
+  elements:
+  - Electric
+  paldeck_number: '98'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-lyleen
+  title: Lyleen
+  aliases: []
+  entity_type: pal
+  elements:
+  - Grass
+  paldeck_number: '99'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-lyleen-noct
+  title: Lyleen Noct
+  aliases: []
+  entity_type: pal
+  elements:
+  - Dark
+  paldeck_number: 99B
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-faleris
+  title: Faleris
+  aliases: []
+  entity_type: pal
+  elements:
+  - Fire
+  paldeck_number: '100'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-shadowbeak
+  title: Shadowbeak
+  aliases: []
+  entity_type: pal
+  elements:
+  - Dark
+  paldeck_number: '101'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-frostallion
+  title: Frostallion
+  aliases: []
+  entity_type: pal
+  elements:
+  - Ice
+  paldeck_number: '102'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-frostallion-noct
+  title: Frostallion Noct
+  aliases: []
+  entity_type: pal
+  elements:
+  - Dark
+  paldeck_number: 102B
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-jetragon
+  title: Jetragon
+  aliases: []
+  entity_type: pal
+  elements:
+  - Dragon
+  paldeck_number: '103'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-paladius
+  title: Paladius
+  aliases: []
+  entity_type: pal
+  elements:
+  - Neutral
+  paldeck_number: '104'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-necromus
+  title: Necromus
+  aliases: []
+  entity_type: pal
+  elements:
+  - Dark
+  paldeck_number: '105'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-blazamut
+  title: Blazamut
+  aliases: []
+  entity_type: pal
+  elements:
+  - Fire
+  paldeck_number: '106'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-blazamut-ryu
+  title: Blazamut Ryu
+  aliases: []
+  entity_type: pal
+  elements:
+  - Fire
+  - Dragon
+  paldeck_number: 106B
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-bellanoir
+  title: Bellanoir
+  aliases: []
+  entity_type: pal
+  elements:
+  - Dark
+  paldeck_number: '107'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-bellanoir-libero
+  title: Bellanoir Libero
+  aliases: []
+  entity_type: pal
+  elements:
+  - Dark
+  paldeck_number: 107B
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-xenolord
+  title: Xenolord
+  aliases: []
+  entity_type: pal
+  elements:
+  - Dragon
+  paldeck_number: '108'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-xenogard
+  title: Xenogard
+  aliases: []
+  entity_type: pal
+  elements:
+  - Dragon
+  - Dark
+  paldeck_number: '109'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-knocklem
+  title: Knocklem
+  aliases: []
+  entity_type: pal
+  elements:
+  - Ground
+  paldeck_number: '110'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-selyne
+  title: Selyne
+  aliases: []
+  entity_type: pal
+  elements:
+  - Neutral
+  paldeck_number: '111'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: null
+  record_depth: 1
+  tags:
+  - pal

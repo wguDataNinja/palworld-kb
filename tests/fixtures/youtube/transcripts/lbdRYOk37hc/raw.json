@@ -1,0 +1,32 @@
+{
+  "video_id": "lbdRYOk37hc",
+  "language": "en",
+  "transcript_type": "auto_generated",
+  "provider": "youtube_transcript_api",
+  "acquisition_method": "youtube_transcript_api.fetch",
+  "retrieved_at": "2026-07-13T00:37:55Z",
+  "source_url": "https://www.youtube.com/watch?v=lbdRYOk37hc",
+  "segments": [
+    {
+      "text": "The earliest accessible flyer is Nitewing.",
+      "start": 349.0,
+      "duration": 2.0
+    },
+    {
+      "text": "Its saddle unlocks in the tech tree at level 15.",
+      "start": 351.0,
+      "duration": 2.2
+    },
+    {
+      "text": "You can craft it at the Pal Gear Workbench.",
+      "start": 353.2,
+      "duration": 2.1
+    },
+    {
+      "text": "The guide treats this as the clean early-game flight option.",
+      "start": 355.3,
+      "duration": 2.4
+    }
+  ]
+}
+

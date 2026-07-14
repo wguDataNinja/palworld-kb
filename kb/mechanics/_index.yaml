@@ -1,0 +1,18 @@
+# Palworld KB — Mechanics Index
+
+mechanics:
+  - id: PW-MECH-breeding
+    title: "Breeding"
+    path: breeding.md
+    tags: [pals, eggs, inheritance]
+    game_version: "0.x.x"
+    status: needs-verification
+    record_depth: 2
+
+  - id: PW-MECH-glossary
+    title: "Game Terminology Glossary"
+    path: glossary.md
+    tags: [mechanics, glossary, terminology]
+    game_version: "unknown"
+    status: needs-verification
+    record_depth: 2

@@ -1,0 +1,57 @@
+# Palworld KB — Entity Index
+# Auto-generated. Update when entities are added or removed.
+
+entities:
+  - id: PW-ENT-PAL-nitewing
+    title: "Nitewing"
+    type: pal
+    path: pals/nitewing.md
+    tags: [pal, flying, early-game]
+    game_version: "0.x.x"
+    status: needs-verification
+    record_depth: 2
+
+  - id: PW-ENT-PAL-vanwyrm
+    title: "Vanwyrm"
+    type: pal
+    path: pals/vanwyrm.md
+    tags: [pal, flying, mid-game]
+    game_version: "0.x.x"
+    status: needs-verification
+    record_depth: 2
+
+  - id: PW-ENT-PAL-beakon
+    title: "Beakon"
+    type: pal
+    path: pals/beakon.md
+    tags: [pal, flying, mid-game]
+    game_version: "0.x.x"
+    status: needs-verification
+    record_depth: 2
+
+  - id: PW-ENT-PAL-ragnahawk
+    title: "Ragnahawk"
+    type: pal
+    path: pals/ragnahawk.md
+    tags: [pal, flying, late-game]
+    game_version: "0.x.x"
+    status: needs-verification
+    record_depth: 2
+
+  - id: PW-ENT-ITEM-cake
+    title: "Cake"
+    type: item
+    path: items/cake.md
+    tags: [item, consumable, breeding]
+    game_version: "0.x.x"
+    status: needs-verification
+    record_depth: 2
+
+  - id: PW-ENT-ITEM-palbox
+    title: "Palbox"
+    type: item
+    path: items/palbox.md
+    tags: [item, structure, base]
+    game_version: "0.x.x"
+    status: needs-verification
+    record_depth: 2

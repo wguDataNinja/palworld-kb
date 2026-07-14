@@ -1,0 +1,329 @@
+{
+  "contract_version": "palworld.evidence.v1",
+  "request_id": "req_fixture_flight_unlock",
+  "query_family": "flight_unlock",
+  "interpreted_question": "When can the player fly using Nitewing?",
+  "entity": {
+    "entity_id": "PW-ENT-PAL-nitewing",
+    "title": "Nitewing"
+  },
+  "answerability": {
+    "status": "supported_with_caveat",
+    "summary": "Multi-source evidence supports the saddle gate; the record itself awaits verification.",
+    "required_uncertainty_ids": [
+      "unc.catch_first"
+    ]
+  },
+  "findings": [
+    {
+      "finding_id": "flight.saddle_gate",
+      "kind": "fact",
+      "statement": "Flight requires the Nitewing Saddle, unlocked at Technology Level 15 costing 2 Technology Points and crafted at the Pal Gear Workbench.",
+      "citation_ids": [
+        "cite.wiki.saddle"
+      ],
+      "required_in_response": true,
+      "native_assessment": {
+        "record_status": "needs-verification",
+        "record_confidence": "source_confirmed",
+        "game_version": "1.0",
+        "last_reviewed": "2026-07-12"
+      }
+    },
+    {
+      "finding_id": "flight.technology_points",
+      "kind": "fact",
+      "statement": "The Nitewing Saddle costs 2 Technology Points to unlock.",
+      "citation_ids": [
+        "cite.wiki.saddle"
+      ],
+      "required_in_response": false,
+      "native_assessment": {
+        "record_status": "needs-verification",
+        "record_confidence": "source_confirmed",
+        "game_version": "1.0",
+        "last_reviewed": "2026-07-12"
+      }
+    },
+    {
+      "finding_id": "flight.workbench",
+      "kind": "fact",
+      "statement": "The Nitewing Saddle is crafted at the Pal Gear Workbench.",
+      "citation_ids": [
+        "cite.wiki.saddle"
+      ],
+      "required_in_response": false,
+      "native_assessment": {
+        "record_status": "needs-verification",
+        "record_confidence": "source_confirmed",
+        "game_version": "1.0",
+        "last_reviewed": "2026-07-12"
+      }
+    },
+    {
+      "finding_id": "flight.materials",
+      "kind": "fact",
+      "statement": "Crafting materials: Leather 20, Cloth 10, Ingot 15, Fiber 20, Paldium Fragment 20.",
+      "citation_ids": [
+        "cite.wiki.saddle"
+      ],
+      "required_in_response": false,
+      "native_assessment": {
+        "record_status": "needs-verification",
+        "record_confidence": "source_confirmed",
+        "game_version": "1.0",
+        "last_reviewed": "2026-07-12"
+      }
+    },
+    {
+      "finding_id": "flight.earliest_flyer",
+      "kind": "recommendation",
+      "statement": "Nitewing is the earliest accessible flying mount at Level 15, providing a significant exploration upgrade.",
+      "citation_ids": [
+        "cite.wiki.rideable",
+        "cite.youtube.day1-349"
+      ],
+      "required_in_response": false,
+      "native_assessment": {
+        "record_status": "needs-verification",
+        "record_confidence": "source_confirmed",
+        "game_version": "1.0",
+        "last_reviewed": "2026-07-12"
+      }
+    }
+  ],
+  "citations": [
+    {
+      "citation_id": "cite.wiki.saddle",
+      "source_id": "doc-wiki-gg-nitewing-saddle",
+      "finding_ids": [
+        "flight.saddle_gate",
+        "flight.technology_points",
+        "flight.workbench",
+        "flight.materials"
+      ],
+      "source_type": "wiki_page",
+      "title": "Nitewing Saddle — Palworld Wiki",
+      "publisher": "Palworld Wiki (wiki.gg)",
+      "excerpt": "Technology Information: Required Level 15, Point Cost 2. Crafted at Pal Gear Workbench.",
+      "locator": {
+        "kind": "heading",
+        "heading": "Technology Information"
+      },
+      "external_url": "https://palworld.wiki.gg/wiki/Nitewing_Saddle",
+      "artifact_id": "artifact.wiki.saddle",
+      "native_assessment": {
+        "record_status": "needs-verification",
+        "record_confidence": "source_confirmed",
+        "game_version": "1.0",
+        "last_reviewed": "2026-07-12"
+      },
+      "ingested_at": "2026-07-12"
+    },
+    {
+      "citation_id": "cite.wiki.rideable",
+      "source_id": "doc-wiki-gg-rideable-pals",
+      "finding_ids": [
+        "flight.earliest_flyer"
+      ],
+      "source_type": "wiki_page",
+      "title": "Rideable Pals — Palworld Wiki",
+      "publisher": "Palworld Wiki (wiki.gg)",
+      "excerpt": "Nitewing is the first Flying Mount available to the Player, with the Technology for its required Pal Gear unlocked at Level 15.",
+      "locator": {
+        "kind": "heading",
+        "heading": "Nitewing"
+      },
+      "external_url": "https://palworld.wiki.gg/wiki/Rideable_Pals",
+      "artifact_id": "artifact.wiki.rideable",
+      "native_assessment": {
+        "record_status": "needs-verification",
+        "record_confidence": "source_confirmed",
+        "game_version": "1.0",
+        "last_reviewed": "2026-07-12"
+      },
+      "ingested_at": "2026-07-12"
+    },
+    {
+      "citation_id": "cite.youtube.day1-349",
+      "source_id": "doc-yt-ragegaming-day1-guide",
+      "finding_ids": [
+        "flight.earliest_flyer"
+      ],
+      "source_type": "youtube_video",
+      "title": "Palworld 1.0 - Best Day 1 Guide - Pals, Bases, XP, Flight & 29 IMPORTANT Tips",
+      "publisher": "RageGamingVideos",
+      "excerpt": "The earliest accessible flyer, unless 1.0 changes this, is Nitewing - whose saddle is in the tech tree unlocked at level 15.",
+      "locator": {
+        "kind": "timestamp",
+        "video_id": "lbdRYOk37hc",
+        "start_seconds": 349,
+        "end_seconds": 355
+      },
+      "external_url": "https://www.youtube.com/watch?v=lbdRYOk37hc&t=349s",
+      "artifact_id": "artifact.youtube.day1-349",
+      "native_assessment": {
+        "record_status": "needs-verification",
+        "record_confidence": "source_confirmed",
+        "game_version": "1.0",
+        "last_reviewed": "2026-07-12"
+      },
+      "ingested_at": "2026-07-12"
+    },
+    {
+      "citation_id": "cite.game8.catch-first",
+      "source_id": "doc-game8-nitewing-saddle",
+      "finding_ids": [],
+      "source_type": "guide_page",
+      "title": "How to Get Nitewing Saddle and Effect — Game8",
+      "publisher": "Game8",
+      "excerpt": "The Nitewing Saddle unlocks at level 15 if you've caught Nitewing.",
+      "locator": {
+        "kind": "heading",
+        "heading": "Unlock Information"
+      },
+      "external_url": "https://game8.co/games/Palworld/archives/440978",
+      "artifact_id": "artifact.game8.catch-first",
+      "native_assessment": {
+        "record_status": "needs-verification",
+        "record_confidence": "unverified",
+        "game_version": "1.0"
+      },
+      "ingested_at": "2026-07-12"
+    }
+  ],
+  "artifacts": [
+    {
+      "artifact_id": "artifact.wiki.saddle",
+      "kind": "website",
+      "title": "Nitewing Saddle — Palworld Wiki",
+      "source_id": "doc-wiki-gg-nitewing-saddle",
+      "renderer": "website",
+      "locator": {
+        "kind": "heading",
+        "heading": "Technology Information"
+      },
+      "external_url": "https://palworld.wiki.gg/wiki/Nitewing_Saddle",
+      "supports_finding_ids": [
+        "flight.saddle_gate",
+        "flight.technology_points",
+        "flight.workbench",
+        "flight.materials"
+      ],
+      "presentation": {
+        "open_automatically": true
+      }
+    },
+    {
+      "artifact_id": "artifact.wiki.rideable",
+      "kind": "website",
+      "title": "Rideable Pals — Palworld Wiki",
+      "source_id": "doc-wiki-gg-rideable-pals",
+      "renderer": "website",
+      "locator": {
+        "kind": "heading",
+        "heading": "Nitewing"
+      },
+      "external_url": "https://palworld.wiki.gg/wiki/Rideable_Pals",
+      "supports_finding_ids": [
+        "flight.earliest_flyer"
+      ],
+      "presentation": {
+        "open_automatically": false
+      }
+    },
+    {
+      "artifact_id": "artifact.youtube.day1-349",
+      "kind": "youtube_transcript",
+      "title": "Palworld 1.0 - Best Day 1 Guide - Pals, Bases, XP, Flight & 29 IMPORTANT Tips",
+      "source_id": "doc-yt-ragegaming-day1-guide",
+      "renderer": "youtube",
+      "locator": {
+        "kind": "timestamp",
+        "video_id": "lbdRYOk37hc",
+        "start_seconds": 349,
+        "end_seconds": 355
+      },
+      "external_url": "https://www.youtube.com/watch?v=lbdRYOk37hc&t=349s",
+      "supports_finding_ids": [
+        "flight.earliest_flyer"
+      ],
+      "presentation": {
+        "open_automatically": false,
+        "highlight": "the tech tree unlocked at level 15"
+      }
+    },
+    {
+      "artifact_id": "artifact.game8.catch-first",
+      "kind": "website",
+      "title": "How to Get Nitewing Saddle and Effect — Game8",
+      "source_id": "doc-game8-nitewing-saddle",
+      "renderer": "website",
+      "locator": {
+        "kind": "heading",
+        "heading": "Unlock Information"
+      },
+      "external_url": "https://game8.co/games/Palworld/archives/440978",
+      "supports_finding_ids": [],
+      "presentation": {
+        "open_automatically": false
+      }
+    },
+    {
+      "artifact_id": "artifact.structured.nitewing-saddle",
+      "kind": "structured_data",
+      "title": "Nitewing Saddle — PalDB",
+      "source_id": "doc-paldb-nitewing-saddle",
+      "renderer": "structured_data",
+      "locator": {
+        "kind": "heading",
+        "heading": "Technology Information"
+      },
+      "external_url": "https://paldb.cc/en/Nitewing_Saddle",
+      "supports_finding_ids": [
+        "flight.saddle_gate",
+        "flight.workbench"
+      ],
+      "presentation": {
+        "open_automatically": false
+      }
+    },
+    {
+      "artifact_id": "artifact.record.nitewing",
+      "kind": "local_markdown",
+      "title": "Nitewing Record",
+      "source_id": "PW-ENT-PAL-nitewing",
+      "renderer": "markdown",
+      "locator": {
+        "kind": "record_section",
+        "record_id": "PW-ENT-PAL-nitewing",
+        "heading": "Fact: Saddle unlock"
+      },
+      "external_url": "",
+      "supports_finding_ids": [
+        "flight.saddle_gate"
+      ],
+      "presentation": {
+        "open_automatically": false
+      }
+    }
+  ],
+  "uncertainties": [
+    {
+      "uncertainty_id": "unc.catch_first",
+      "kind": "coverage",
+      "message": "Game8 reports a catch-first condition for the Nitewing Saddle technology visibility. This has not been independently confirmed by wiki.gg or PalDB sources.",
+      "severity": "medium",
+      "required_in_response": true,
+      "citation_ids": [
+        "cite.game8.catch-first"
+      ]
+    }
+  ],
+  "native_assessment": {
+    "record_status": "needs-verification",
+    "record_confidence": "unverified",
+    "game_version": "1.0",
+    "last_reviewed": "2026-07-12"
+  }
+}

@@ -1,0 +1,7 @@
+field_name,required,notes
+id,yes,Stable source identifier matching the filename (e.g. publisher-wiki-gg)
+title,yes,Human-readable publisher name
+url,yes,Publishing URL (homepage or channel URL)
+publisher_type,yes,Type: official_developer, platform, wiki, news, guide, community, youtuber, database
+confidence,yes,Confidence: unverified | source_confirmed | cross_referenced
+notes,yes,Free-text notes about this publisher's trustworthiness and coverage
