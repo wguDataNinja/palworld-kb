@@ -1,5 +1,21 @@
 # Palworld Knowledge Base — Index
 
+## Architecture
+
+The authoritative architecture is `docs/knowledge-flow-specification.md`.
+Agent behavior is documented in `AGENTS.md`.
+
+## Flying Mounts Slice (complete)
+
+The Flying Mounts vertical slice is the reference implementation. It includes 4 Pals, 4 saddles, mounting mechanics, advice, and Q&A evaluation.
+
+| Entity | ID | Saddle | Level | Sprint |
+|--------|----|--------|-------|--------|
+| Nitewing | PW-ENT-PAL-nitewing | PW-ENT-ITEM-nitewing-saddle | 15 | 750 |
+| Vanwyrm | PW-ENT-PAL-vanwyrm | PW-ENT-ITEM-vanwyrm-saddle | 21 | 850 |
+| Beakon | PW-ENT-PAL-beakon | PW-ENT-ITEM-beakon-saddle | 34 | 1200 |
+| Ragnahawk | PW-ENT-PAL-ragnahawk | PW-ENT-ITEM-ragnahawk-saddle | 37 | 1300 |
+
 ## Topics
 
 | ID | Title | Tags |
@@ -11,6 +27,7 @@
 
 | ID | Title | Tags |
 |----|-------|------|
+| [PW-MECH-mounting](kb/mechanics/mounting.md) | Mount Mechanics | mounts, rideable, saddles |
 | [PW-MECH-breeding](kb/mechanics/breeding.md) | Breeding | breeding, pals, eggs |
 | [PW-MECH-glossary](kb/mechanics/glossary.md) | Game Terminology Glossary | mechanics, glossary, terminology |
 
@@ -22,14 +39,14 @@
 
 ## Entities — Pals
 
-| ID | Title | Tags |
-|----|-------|------|
-| [PW-ENT-PAL-nitewing](kb/entities/pals/nitewing.md) | Nitewing | pal |
-| [PW-ENT-PAL-vanwyrm](kb/entities/pals/vanwyrm.md) | Vanwyrm | pal |
-| [PW-ENT-PAL-beakon](kb/entities/pals/beakon.md) | Beakon | pal |
-| [PW-ENT-PAL-ragnahawk](kb/entities/pals/ragnahawk.md) | Ragnahawk | pal |
+| ID | Title | Record depth |
+|----|-------|:------------:|
+| [PW-ENT-PAL-nitewing](kb/entities/pals/nitewing.md) | Nitewing | Level 2 |
+| [PW-ENT-PAL-vanwyrm](kb/entities/pals/vanwyrm.md) | Vanwyrm | Level 2 |
+| [PW-ENT-PAL-beakon](kb/entities/pals/beakon.md) | Beakon | Level 2 |
+| [PW-ENT-PAL-ragnahawk](kb/entities/pals/ragnahawk.md) | Ragnahawk | Level 2 |
 
-All 159 Pal species have index-only entries in `kb/entities/pals/_index.yaml` (Level 1, no Markdown files).
+All 159 Pal species have index entries in `kb/entities/pals/_index.yaml`. 115 base Pal proposals await review at `_internal/proposals/factual/wiki-gg-pal-all/`.
 
 ## Entities — Items
 
@@ -37,44 +54,34 @@ All 159 Pal species have index-only entries in `kb/entities/pals/_index.yaml` (L
 |----|-------|------|
 | [PW-ENT-ITEM-cake](kb/entities/items/cake.md) | Cake | item, consumable, breeding |
 | [PW-ENT-ITEM-palbox](kb/entities/items/palbox.md) | Palbox | item, structure, base |
+| [PW-ENT-ITEM-nitewing-saddle](kb/entities/items/nitewing-saddle.md) | Nitewing Saddle | item, saddle, pal-gear |
+| [PW-ENT-ITEM-vanwyrm-saddle](kb/entities/items/vanwyrm-saddle.md) | Vanwyrm Saddle | item, saddle, pal-gear |
+| [PW-ENT-ITEM-beakon-saddle](kb/entities/items/beakon-saddle.md) | Beakon Saddle | item, saddle, pal-gear |
+| [PW-ENT-ITEM-ragnahawk-saddle](kb/entities/items/ragnahawk-saddle.md) | Ragnahawk Saddle | item, saddle, pal-gear |
 
-## Entities — Structures
+## Advice
 
-| ID | Title | Tags |
-|----|-------|------|
-| (Index created, no entries yet) | | |
+| Topic | Records | Location |
+|-------|---------|----------|
+| Flying Mounts | 6 reviewed | `kb/advice/flying-mounts.jsonl` |
+
+## Evaluation
+
+| Slice | Questions | Pass rate | Location |
+|-------|-----------|:---------:|----------|
+| Flying Mounts | 23 | 100% | `evals/flying-mounts/` |
 
 ## Publishers
 
-| ID | Name |
-|----|------|
-| [publisher-pocketpair](sources/publishers/publisher-pocketpair.md) | Pocketpair |
-| [publisher-steam](sources/publishers/publisher-steam.md) | Steam |
-| [publisher-wiki-gg](sources/publishers/publisher-wiki-gg.md) | Palworld Wiki (wiki.gg) |
-| [publisher-game8](sources/publishers/publisher-game8.md) | Game8 |
-| [publisher-polygon](sources/publishers/publisher-polygon.md) | Polygon |
-| [publisher-gamespot](sources/publishers/publisher-gamespot.md) | GameSpot |
-| [publisher-dotesports](sources/publishers/publisher-dotesports.md) | Dot Esports |
-| [publisher-progameguides](sources/publishers/publisher-progameguides.md) | Pro Game Guides |
-| [publisher-gameranx](sources/publishers/publisher-gameranx.md) | Gameranx |
-| [publisher-deltias-gaming](sources/publishers/publisher-deltias-gaming.md) | Deltia's Gaming |
-| [publisher-reddit-palworld](sources/publishers/publisher-reddit-palworld.md) | r/Palworld |
-| [publisher-ragegamingvideos](sources/publishers/publisher-ragegamingvideos.md) | RageGamingVideos |
-| [publisher-wikily](sources/publishers/publisher-wikily.md) | Wikily |
-| [publisher-paldb](sources/publishers/publisher-paldb.md) | PalDB |
-| [publisher-hostedgg](sources/publishers/publisher-hostedgg.md) | HostedGG |
-| [publisher-the-pal-professor](sources/publishers/publisher-the-pal-professor.md) | The Pal Professor |
+See `sources/publishers/` — 16 publisher records.
 
-## Categories
+## Documents
 
-- [Topics](kb/topics/) — Broad gameplay topics
-- [Mechanics](kb/mechanics/) — Game mechanics
-- [Progression](kb/progression/) — Progression guides
-- [Entities — Pals](kb/entities/pals/) — Pal index (159 entries, Level 1)
-- [Entities — Items](kb/entities/items/) — Item data
-- [Entities — Structures](kb/entities/structures/) — Structure data
-- [Entities — Locations](kb/entities/locations/) — Location data
-- [Troubleshooting](kb/troubleshooting/) — Common issues
-- [Versions](kb/versions/) — Version records
-- [Sources — Publishers](sources/publishers/) — Publisher records
-- [Sources — Documents](sources/documents/) — Source document records
+See `sources/documents/` — 25 document records.
+
+## Key Reports
+
+- [Knowledge Flow Specification](docs/knowledge-flow-specification.md) — authoritative architecture
+- [Full Acquisition Report](agent-reports/implementation/wiki-gg-pal-full-acquisition.md) — 115 base Pal proposals
+- [Transcript Pal-Name Audit](agent-reports/analysis/transcript-pal-name-audit.md) — entity matching analysis
+- [Q&A Evaluation](agent-reports/evaluation/flying-mounts-qa-evaluation.md) — slice validation

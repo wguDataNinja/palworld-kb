@@ -116,10 +116,27 @@ See `schemas/canonical.schema.yaml` for all available fields per record type.
 
 ## Adding Knowledge
 
+### wiki.gg factual data (deterministic pipeline)
+
+1. Run `scripts/fetch_wiki_entity.py <page-title>` — fetches, parses, and generates a proposal
+2. Review the proposal at `_internal/proposals/factual/wiki-gg-pal-all/{slug}.yaml`
+3. Promote to canonical `kb/` record after review
+4. Regenerate indexes with `scripts/generate_technology_index.py`
+
+### Manual knowledge
+
 1. Draft in `_inbox/discovered/` or `_inbox/extracted/` with source notes.
 2. Add per-section `{source: <doc-id>}` tags referencing document IDs in `sources/documents/`, and `{confidence: value}` tags per claim.
 3. When ready for review: add frontmatter, move to `kb/`, update `status` to `needs-verification`, set `record_depth`.
 4. After verification against sources: update `confidence` and `status` appropriately.
+
+### Acquisition completeness
+
+The 115 base Pal wiki.gg acquisition is **complete**. Do not re-fetch or re-normalize base Pals. Focus new work on:
+- Proposal review and canonical promotion
+- Advice extraction from existing transcripts
+- New vertical slices (Breeding, Cake, Base Building)
+- PalDB enrichment (deferred — not yet started)
 
 ## Git Policy
 

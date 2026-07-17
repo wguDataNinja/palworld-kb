@@ -601,3 +601,31 @@ responses. No browser inspection needed — saved HTML was sufficient.
 
 **Readiness verdict:** Parser is ready for 30-Pal trial after these two
 additions. No further field investigations needed. Stop conditions defined.
+
+## 2026-07-16 (Session 18 — Full Acquisition + Transcript Audit + Git Push)
+**Summary**
+Completed the full 115-base-Pal acquisition batch, ran transcript Pal-name audit across 5 transcripts, committed all work, and pushed to remote.
+
+**Full acquisition**
+- Fetched 86 remaining base Pals from wiki.gg (115 total including trial-30)
+- 115/116 pages fetched (1 failure: Haelet — missing title on wiki.gg)
+- Zero parser warnings across all 115 pages
+- 100% field population for all recognized fields
+- `_internal/proposals/factual/wiki-gg-pal-all/` — 115 proposal files
+
+**Transcript Pal-name audit**
+- 17 mentions across 5 transcripts, 12 unique Pals
+- 94% exact match rate
+- 1 case-insensitive-only match (lowercase "chillet")
+- Zero spelling errors, zero ASR variants, zero "Nightwing"
+- Recommendation: case-insensitive canonical-name matching is sufficient
+- `agent-reports/analysis/transcript-pal-name-audit.md`
+- `_internal/proposals/aliases/pal-transcript-aliases.yaml`
+
+**Git operations**
+- Committed 292 files with message: "feat: complete Pal factual acquisition and verification"
+- Pushed to origin/main
+- Added `_internal/raw/` to .gitignore (raw snapshots excluded from version control)
+- Updated README.md with acquisition handoff entry pointing to canonical Pal list, proposals, and transcript matching guidance
+
+**Validation:** 280 tests pass, validator passes

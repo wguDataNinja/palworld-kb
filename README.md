@@ -41,13 +41,19 @@ The complete canonical Pal-name index has been acquired from wiki.gg and normali
 - **`templates/`** — Mustache-style Markdown templates for new files
 - **`agent-reports/`** — Completed agent findings, state reports, ingestion records, and project decisions
 - **`data/`** — Raw discovery and research artifacts (YouTube search results, etc.)
-- **`scripts/`** — Utility and validation scripts
+- **`palworld_kb/`** — Python package: CLI, acquisition, retrieval, advice, evidence, aliases
+- **`scripts/`** — Utility and validation scripts (wiki.gg fetcher, evaluation runner, index generator)
+- **`tests/`** — Test suite (280 tests across entities, retrieval, advice, acquisition, security)
+- **`evals/`** — Q&A evaluation questions and results
+- **`generated/`** — Derived indexes (technology unlocks, regenerated from canonical records)
+- **`_internal/proposals/`** — Pre-canonical proposal records (factual acquisition, transcript aliases, advice studies)
 - **`prompts/`** — Reusable agent task prompts and instructions
 
 ## Canonical vs Evidence
 
 - **`kb/`** files are reviewed canonical knowledge. Agents should prefer these.
 - **`_inbox/`** files are unprocessed drafts. Agents should search these only when canonical coverage is missing.
+- **`_internal/proposals/`** contains pre-canonical proposals (factual acquisition, advice studies, aliases). These are not authoritative but represent the most current un-reviewed data.
 - Every canonical file uses `{source: <source_id>}` tags per section to attribute claims.
 - Source IDs reference records in `sources/publishers/`.
 
@@ -168,11 +174,23 @@ Use `tags` for descriptive concepts. Empty `aliases` arrays are allowed.
 
 ## Adding New Knowledge
 
+### wiki.gg factual data (deterministic pipeline)
+
+1. Run `scripts/fetch_wiki_entity.py <page-title>` — fetches, parses, and generates a proposal
+2. Review the proposal at `_internal/proposals/factual/wiki-gg-pal-all/{slug}.yaml`
+3. Promote to canonical `kb/` record after review
+4. Regenerate indexes with `scripts/generate_technology_index.py`
+
+### Manual knowledge
+
 1. Create a draft in `_inbox/discovered/` with whatever detail is available
 2. Add per-section `{source: <doc-id>}` tags and `{confidence: <value>}` tags
 3. Ensure referenced document records exist in `sources/documents/`
 4. When reviewed: add frontmatter, move to appropriate `kb/` directory, set `record_depth`
-5. Update `index.md` if adding a major new topic
+
+### Acquisition is complete for base Pals
+
+The 115 base Pal wiki.gg acquisition is **complete and should not be repeated**. New factual work should focus on proposal review and canonical promotion, not re-acquisition.
 
 ## Superseding Outdated Knowledge
 
@@ -306,37 +324,34 @@ Other V1 slices will follow the same pattern: Cake Production, Breeding, Base Bu
 
 ## Current Reality
 
-The KB has a solid structural foundation but almost no verified factual content. Future contributors should understand this gap before assuming completeness.
+The KB has completed Phase 1 factual acquisition and is entering canonical promotion.
 
 ### What exists
 
 | Asset | Count | Status |
 |---|---|---|
-| Pal name index | 159 entries (111 base + 48 variants) | Complete at Level 1 (name-only) |
-| Canonical Markdown files | 11 files | All `status: needs-verification`, `confidence: unverified` |
-| Source publisher records | 16 publishers | Registered, structure complete |
-| Source document records | 24 documents | Mostly `registered_only` — content not fetched |
-| YouTube acquisition | Repo-local subsystem implemented; real fetch validated with local credentials | Ready for repository-owned transcript and metadata acquisition |
-| Reddit discovery | Categorized snapshot reviewed | Taxonomy exists in conversation history, 0 posts collected |
-| Validation script | 13 checks, 51 files passing | Consistent structure, empty content |
-| Glossary | 1 placeholder file | Zero terms defined |
+| Pal name index | 159 entries (111 base + 48 variants) | Complete at Level 1; 115 base Pal proposals awaiting promotion |
+| Canonical Markdown files | 12 entity files + 3 mechanic records + 2 topic files | Verified for 4 Flying Mount Pals and 4 saddles; proposals for 115 Pals pending review |
+| Source publisher records | 16 publishers | Registered |
+| Source document records | 25 documents | Consulted for Flying Mounts slice; others registered |
+| wiki.gg acquisition pipeline | 3 modules (client, parser, normalizer) | **Complete** — all 115 base Pals acquired via MediaWiki API |
+| Pal proposals (unreviewed) | 115 YAML files | `_internal/proposals/factual/wiki-gg-pal-all/` |
+| YouTube transcripts | 5 transcripts, 6 reviewed advice records | Advice integrated for Flying Mounts |
+| Technology index | 1 generated index (4 saddle unlocks) | Generated from canonical records |
+| Q&A evaluation | 23 questions, 100% pass rate | Flying Mounts slice validated |
+| Repository tests | 280 tests | Passing |
+| Repository validator | 56 files | Passing |
+| Glossary | 1 file, ~10 terms | Populated for mounting/technology concepts |
 
-### What does not exist
+### What does not yet exist
 
-- Verified factual values for any Pal, item, structure, or mechanic
+- Promoted canonical Pal records for the 115 base Pals (proposals exist, review pending)
 - Version 1.0 baseline record
-- Fetched wiki.gg page content
-- Large-scale YouTube transcript corpus
+- PalDB enrichment for internal codes
+- Large-scale YouTube advice corpus
 - Reddit posts or comments
-- Written-guide content
-- Verified recipes, unlock levels, or technology requirements
-- Entity records for locations, structures, technologies, or most items
-- Source locators beyond the document level
-- Direct-testing evidence
-
-### Interpretation
-
-The KB can answer "what is the canonical name for this Pal?" for 159 entries. It cannot answer "what level do I unlock X?" for any gameplay value without fabricating or guessing. The structural and metadata machinery is production-ready. The factual knowledge layer is almost entirely empty.
+- Entity records for locations, structures, technologies
+- Breeding/Cake/Base-Building vertical slices
 
 ---
 
