@@ -892,15 +892,15 @@ entities:
   entity_type: pal
   elements:
   - Neutral
-  paldeck_number: '38'
-  game_version: unknown
+  paldeck_number: '51'
+  game_version: '1.0'
   status: needs-verification
   confidence: unverified
   source_ids:
-  - doc-wiki-gg-palpedia
-  - doc-paldb-pals-list
-  path: null
-  record_depth: 1
+  - doc-wiki-gg-nitewing
+  - doc-paldb-nitewing
+  path: nitewing.md
+  record_depth: 2
   tags:
   - pal
 - id: PW-ENT-PAL-ribbuny
@@ -1700,17 +1700,16 @@ entities:
   aliases: []
   entity_type: pal
   elements:
-  - Dark
   - Fire
-  paldeck_number: '71'
-  game_version: unknown
+  - Dark
+  paldeck_number: '64'
+  game_version: '1.0'
   status: needs-verification
   confidence: unverified
   source_ids:
-  - doc-wiki-gg-palpedia
-  - doc-paldb-pals-list
-  path: null
-  record_depth: 1
+  - doc-wiki-gg-vanwyrm
+  path: vanwyrm.md
+  record_depth: 2
   tags:
   - pal
 - id: PW-ENT-PAL-vanwyrm-cryst
@@ -1772,15 +1771,15 @@ entities:
   entity_type: pal
   elements:
   - Electric
-  paldeck_number: '73'
-  game_version: unknown
+  paldeck_number: '96'
+  game_version: '1.0'
   status: needs-verification
   confidence: unverified
   source_ids:
-  - doc-wiki-gg-palpedia
-  - doc-paldb-pals-list
-  path: null
-  record_depth: 1
+  - doc-wiki-gg-beakon
+  - doc-wiki-gg-rideable-pals
+  path: beakon.md
+  record_depth: 2
   tags:
   - pal
 - id: PW-ENT-PAL-ragnahawk
@@ -1789,15 +1788,15 @@ entities:
   entity_type: pal
   elements:
   - Fire
-  paldeck_number: '74'
-  game_version: unknown
+  paldeck_number: '104'
+  game_version: '1.0'
   status: needs-verification
   confidence: unverified
   source_ids:
-  - doc-wiki-gg-palpedia
-  - doc-paldb-pals-list
-  path: null
-  record_depth: 1
+  - doc-wiki-gg-ragnahawk
+  - doc-wiki-gg-rideable-pals
+  path: ragnahawk.md
+  record_depth: 2
   tags:
   - pal
 - id: PW-ENT-PAL-katress

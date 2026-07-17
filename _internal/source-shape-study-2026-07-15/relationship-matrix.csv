@@ -1,0 +1,20 @@
+relationship,subject_type,object_type,source_examples,factual_advisory_procedural,version_sensitive,current_kb_support,proposed_action,notes
+Pal has element,pal,element(Nitewing=Neutral, Vanwyrm=Fire+Dark),factual,yes,_index.yaml supports,supported,PalDB shows ElementType1+2 for dual
+Pal has work suitability,pal,work_type+Nitewing=Gathering Lv2 Vanwyrm=Kindling Lv2 Transport Lv3,factual,yes,entity record supports,supported,"PalDB shows per-pal, wiki.gg shows per-pal"
+Pal has partner skill,pal,partner_skill(Nitewing=Travel Companion),factual,yes,entity record supports,supported,""
+Pal has active skill,pal,active_skill(Nitewing: Air Cannon Lv1 -> Pal Blast Lv50),factual,yes,not in schema,add to entity record,"wiki.gg has by-level table; PalDB has CT+Power+Status"
+Pal has passive skill,pal,passive_skill(Nitewing: none),factual,yes,not in schema,add to entity record,"wiki.gg: none for Nitewing"
+Pal drops item,pal,item(Nitewing: Leather 1-3 100%),factual,yes,not in schema,add to entity record,"wiki.gg has normal + alpha drops"
+Pal appears in location,pal,location(Nitewing: Windswept Hills),factual,yes,not in schema,add as acquisition field,wiki.gg: named zones
+Pal has saddle,pal,item/saddle(Nitewing: Nitewing Saddle),factual,yes,_index.yaml supports,supported,""
+Saddle requires technology,item,saddle,technology(Nitewing: Tech 15),factual,yes,not formalized,add technology entity,""
+Saddle crafted at,structure,saddle,structure(Nitewing Saddle: Pal Gear Workbench),factual,yes,not formalized,add structure entity,""
+Recipe requires item,recipe,item(Nitewing Saddle: Leather 20, Cloth 10...),factual,yes,not in schema,add recipe model,"wiki.gg + game8 have this"
+Tech level gates unlock,technology,ability,ridable mount(Tech 15 = Nitewing),factual,yes,not in schema,add technology entity,"Core progression concept"
+Pal compared with Pal,pal,pal(Nitewing vs Vanwyrm),advisory,yes,not in schema,defer to advice layer,"wiki.gg: slowest; Game8: tier lists"
+Pal recommended for goal,pal,goal(Nitewing: early exploration),advisory,partially,entity record prose,supported as recommendation section,""
+Pal replaced by later Pal,pal,pal(Nitewing -> Vanwyrm -> Beakon -> Ragnahawk),advisory,yes,not in schema,add to advice layer,"Progression path"
+Mechanic requires item,mechanic,item(Breeding: requires Cake),factual,yes,not formalized,add to mechanic entity,""
+Procedure achieves goal,procedure,goal(get flying mount: catch Nitewing, craft saddle at L15),procedural,yes,not in schema,defer,Game8 has these
+Source supports claim,source,claim,(citation),factual,n/a,source chain exists,supported,Provenance chain works
+Version supersedes claim,version,claim(1.0: Paldeck 38->51),factual,yes,not formalized,add supersession model,wiki.gg history sections

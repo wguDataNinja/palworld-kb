@@ -1,0 +1,89 @@
+{
+  "page_title": "Palbox",
+  "page_id": 2268,
+  "url": "https://palworld.wiki.gg/wiki/Palbox",
+  "page_type": "item",
+  "retrieved_at": "2026-07-16T02:34:57Z",
+  "content_hash": "09a5eaee28b517a9",
+  "acquisition_method": "MediaWiki API",
+  "api_url": "https://palworld.wiki.gg/api.php?action=parse&page=Palbox&format=json&prop=text%7Ccategories%7Clinks%7Ctemplates%7Cimages%7Csections%7Cexternallinks&maxlag=5",
+  "javascript_rendered": false,
+  "sections_count": 10,
+  "sections": [
+    {
+      "level": "2",
+      "title": "Unlocking",
+      "index": "1"
+    },
+    {
+      "level": "2",
+      "title": "Crafting",
+      "index": "2"
+    },
+    {
+      "level": "2",
+      "title": "Usage",
+      "index": "3"
+    },
+    {
+      "level": "3",
+      "title": "Function",
+      "index": "4"
+    },
+    {
+      "level": "3",
+      "title": "Pal Management",
+      "index": "5"
+    },
+    {
+      "level": "3",
+      "title": "Interaction and Behavior",
+      "index": "6"
+    },
+    {
+      "level": "3",
+      "title": "Threats and Limitations",
+      "index": "7"
+    },
+    {
+      "level": "2",
+      "title": "Relation to Bases",
+      "index": "8"
+    },
+    {
+      "level": "2",
+      "title": "Trivia",
+      "index": "9"
+    },
+    {
+      "level": "2",
+      "title": "History",
+      "index": "10"
+    }
+  ],
+  "categories": [
+    "Pages_with_DRUID_infoboxes",
+    "Structures",
+    "Pal_Structures",
+    "Pal_Management_Structures",
+    "Pages_with_navboxes"
+  ],
+  "templates": [
+    "Structure",
+    "Hint",
+    "Item/Technology",
+    "Crafting Recipe",
+    "Navbox Structures",
+    "Navbox",
+    "I",
+    "Icon",
+    "Infobox",
+    "Infobox/Hooks",
+    "CargoUtil",
+    "Icon Render",
+    "ArgsUtil",
+    "Navbox/Hooks"
+  ],
+  "images_count": 113,
+  "normalized_length": 5535
+}

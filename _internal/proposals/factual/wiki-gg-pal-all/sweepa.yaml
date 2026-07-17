@@ -1,0 +1,165 @@
+canonical_name: Sweepa
+elements:
+- Ice
+entity_id: PW-ENT-PAL-sweepa
+evidence:
+  attack:
+    raw_value: 90
+    revision_id: 36331
+    source_label: attack
+    source_page: Sweepa
+  defense:
+    raw_value: 90
+    revision_id: 36331
+    source_label: defense
+    source_page: Sweepa
+  elements:
+    raw_value:
+    - Ice
+    revision_id: 36331
+    source_label: elements
+    source_page: Sweepa
+  hp:
+    raw_value: 100
+    revision_id: 36331
+    source_label: hp
+    source_page: Sweepa
+  nocturnal:
+    raw_value: false
+    revision_id: 36331
+    source_label: nocturnal
+    source_page: Sweepa
+  paldeck_number:
+    raw_value: '36'
+    revision_id: 36331
+    source_label: paldeck_number
+    source_page: Sweepa
+  partner_skill_description:
+    raw_value: Can be ridden. While fighting together, stats will increase the more
+      Swee are in your team.
+    revision_id: 36331
+    source_label: partner_skill_description
+    source_page: Sweepa
+  partner_skill_name:
+    raw_value: King of Fluff
+    revision_id: 36331
+    source_label: partner_skill_name
+    source_page: Sweepa
+  required_gear:
+    raw_value: Sweepa Saddle
+    revision_id: 36331
+    source_label: required_gear
+    source_page: Sweepa
+  ride_sprint_speed:
+    raw_value: 1020
+    revision_id: 36331
+    source_label: ride_sprint_speed
+    source_page: Sweepa
+  run_speed:
+    raw_value: 650
+    revision_id: 36331
+    source_label: run_speed
+    source_page: Sweepa
+  sell_price:
+    raw_value: 640
+    revision_id: 36331
+    source_label: sell_price
+    source_page: Sweepa
+  size:
+    raw_value: Large
+    revision_id: 36331
+    source_label: size
+    source_page: Sweepa
+  stamina:
+    raw_value: 120
+    revision_id: 36331
+    source_label: stamina
+    source_page: Sweepa
+  walk_speed:
+    raw_value: 120
+    revision_id: 36331
+    source_label: walk_speed
+    source_page: Sweepa
+  work_suitability:
+    raw_value:
+    - &id001
+      level: 0
+      type: Kindling
+    - &id002
+      level: 0
+      type: Watering
+    - &id003
+      level: 0
+      type: Planting
+    - &id004
+      level: 0
+      type: Generating Electricity
+    - &id005
+      level: 0
+      type: Handiwork
+    - &id006
+      level: 2
+      type: Gathering
+    - &id007
+      level: 0
+      type: Lumbering
+    - &id008
+      level: 0
+      type: Mining
+    - &id009
+      level: 0
+      type: Medicine Production
+    - &id010
+      level: 3
+      type: Cooling
+    - &id011
+      level: 0
+      type: Transporting
+    - &id012
+      level: 0
+      type: Farming
+    revision_id: 36331
+    source_label: work_suitability
+    source_page: Sweepa
+field_status:
+  elements: populated
+  paldeck_number: populated
+  stats.attack: populated
+  stats.defense: populated
+  stats.hp: populated
+  stats.ride_sprint_speed: populated
+  stats.run_speed: populated
+  stats.stamina: populated
+  stats.walk_speed: populated
+  work_suitability: populated
+movement:
+  ride_sprint_speed: 1020
+  run_speed: 650
+  stamina: 120
+  walk_speed: 120
+paldeck_number: '36'
+parse_warnings: []
+source_document:
+  page_id: 559
+  page_title: Sweepa
+  retrieved_at: '2026-07-17T06:01:59.923105Z'
+  revision_id: 36331
+  url: https://palworld.wiki.gg/wiki/Sweepa
+stats:
+  attack: 90
+  defense: 90
+  hp: 100
+unmapped_source_fields: []
+work_suitability:
+- *id001
+- *id002
+- *id003
+- *id004
+- *id005
+- *id006
+- *id007
+- *id008
+- *id009
+- *id010
+- *id011
+- *id012

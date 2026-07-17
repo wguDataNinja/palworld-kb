@@ -7,7 +7,6 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 
 from palworld_kb.evidence import (
     answer_flight_unlock,
-    ALLOWED_ENTITIES,
     FINDING_SADDLE_GATE,
     FINDING_TECH_POINTS,
     FINDING_WORKBENCH,
@@ -26,6 +25,7 @@ from palworld_kb.evidence import (
     UNC_CATCH_FIRST,
     PALDB_NITEWING_SADDLE_SOURCE,
 )
+from palworld_kb.records import load_entity_index
 from palworld_kb.errors import InvalidInput, InvalidIdentifier, ForbiddenInput, RepositoryDataInvalid
 
 
@@ -223,11 +223,21 @@ class TestFlightUnlock(unittest.TestCase):
         for c in result["citations"]:
             self.assertIn(c["artifact_id"], artifact_ids, f"Citation {c['citation_id']} references missing artifact {c['artifact_id']}")
 
-    def test_non_nitewing_rejected(self):
+    def test_level1_indexed_entity_exists(self):
+        index = load_entity_index()
+        lamball = [e for e in index if e["id"] == "PW-ENT-PAL-lamball"]
+        self.assertEqual(len(lamball), 1)
+        self.assertEqual(lamball[0]["record_depth"], 1)
+
+    def test_level1_indexed_passes_existence_check(self):
+        from palworld_kb.evidence import _validate_entity_exists
+        _validate_entity_exists("PW-ENT-PAL-lamball")
+
+    def test_indexed_without_record_rejected_by_flight_unlock(self):
         with self.assertRaises(InvalidInput):
             answer_flight_unlock("PW-ENT-PAL-lamball")
 
-    def test_unknown_entity_rejected(self):
+    def test_fabricated_entity_rejected(self):
         with self.assertRaises(InvalidInput):
             answer_flight_unlock("PW-ENT-PAL-nonexistent")
 

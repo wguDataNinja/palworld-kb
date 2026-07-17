@@ -2,6 +2,23 @@
 
 A lightweight local Markdown knowledge base for Palworld gameplay information. Designed to be searched by AI agents during gameplay sessions.
 
+## Acquisition Handoff
+
+The complete canonical Pal-name index has been acquired from wiki.gg and normalized into structured proposals.
+
+**Location:**
+- Machine-readable Pal list: `kb/entities/pals/_index.yaml` (159 entries)
+- Full wiki.gg acquisition proposals: `_internal/proposals/factual/wiki-gg-pal-all/` (115 base Pal proposals)
+- Acquisition report: `agent-reports/implementation/wiki-gg-pal-full-acquisition.md`
+
+**Transcript entity matching:**
+- Matching should use case-insensitive canonical-name lookup against the Pal index.
+- No fuzzy matching is needed for the current transcript corpus (94% exact-match rate).
+- Spelling aliases are evidence aids, not new canonical identities.
+- Proposed transcript aliases: `_internal/proposals/aliases/pal-transcript-aliases.yaml`
+
+---
+
 ## Repository Structure
 
 - **`_inbox/`** — Raw, unprocessed, or partially reviewed material. Subdirectories:
@@ -188,13 +205,16 @@ This KB uses **bounded acquisition** rather than broad crawling. Source material
 
 ### Source-type roles
 
+The authoritative source authority model is in `docs/knowledge-flow-specification.md` §2.
+
 | Source type | Owns | Acquisition method |
 |---|---|---|
 | Official / patch notes | Version baseline, authoritative values | Manual URL registration, fetch, extract |
-| wiki.gg / database | Fact verification, entity data | Web fetch, structured-data capture |
+| wiki.gg | Primary player-facing factual backbone | MediaWiki API (no browser) |
+| PalDB | Structured numeric supplement, internal codes | Hermes browser (JS-rendered) |
 | Written guides | Procedures, recommendations | Curated URL list, extract |
-| YouTube | Demonstrated procedures, visual evidence, timestamped claims | Repo-local metadata + transcript client with provenance |
-| Reddit | Community observations, bugs, workarounds, contested recommendations | PRAW-based post/comment fetch (adapted from traderie) |
+| YouTube | Recommendations, procedures, comparisons, warnings, heuristics | Repo-local metadata + transcript client with provenance |
+| Reddit | Community observations, bugs, workarounds, contested recommendations | PRAW-based post/comment fetch (deferred beyond MVP) |
 | Direct testing | Verified factual ground truth | Manual entry after in-game verification |
 
 ### YouTube acquisition subsystem
@@ -424,3 +444,19 @@ The following files contain research observations that informed but are not part
 - Preliminary source exploration findings in the local STS workbench
 
 These contain time-specific inventories, counts, and observations. Do not treat them as current state without verifying against the repository.
+
+## Validation
+
+```bash
+# Install dependencies
+uv sync
+
+# Run all tests
+uv run pytest tests/ -v
+
+# Or with system Python and venv
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -e ".[dev]"
+pytest tests/ -v
+```

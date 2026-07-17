@@ -1,0 +1,160 @@
+canonical_name: Cremis
+elements:
+- Neutral
+entity_id: PW-ENT-PAL-cremis
+evidence:
+  attack:
+    raw_value: 70
+    revision_id: 36243
+    source_label: attack
+    source_page: Cremis
+  defense:
+    raw_value: 75
+    revision_id: 36243
+    source_label: defense
+    source_page: Cremis
+  elements:
+    raw_value:
+    - Neutral
+    revision_id: 36243
+    source_label: elements
+    source_page: Cremis
+  hp:
+    raw_value: 70
+    revision_id: 36243
+    source_label: hp
+    source_page: Cremis
+  nocturnal:
+    raw_value: false
+    revision_id: 36243
+    source_label: nocturnal
+    source_page: Cremis
+  paldeck_number:
+    raw_value: '8'
+    revision_id: 36243
+    source_label: paldeck_number
+    source_page: Cremis
+  partner_skill_description:
+    raw_value: While in team, increases Attack of Neutral Pals. Sometimes drops Wool
+      when assigned to the ranch.
+    revision_id: 36243
+    source_label: partner_skill_description
+    source_page: Cremis
+  partner_skill_name:
+    raw_value: Fluffy Wool
+    revision_id: 36243
+    source_label: partner_skill_name
+    source_page: Cremis
+  ride_sprint_speed:
+    raw_value: 450
+    revision_id: 36243
+    source_label: ride_sprint_speed
+    source_page: Cremis
+  run_speed:
+    raw_value: 300
+    revision_id: 36243
+    source_label: run_speed
+    source_page: Cremis
+  sell_price:
+    raw_value: 142
+    revision_id: 36243
+    source_label: sell_price
+    source_page: Cremis
+  size:
+    raw_value: Extra Small
+    revision_id: 36243
+    source_label: size
+    source_page: Cremis
+  stamina:
+    raw_value: 100
+    revision_id: 36243
+    source_label: stamina
+    source_page: Cremis
+  walk_speed:
+    raw_value: 40
+    revision_id: 36243
+    source_label: walk_speed
+    source_page: Cremis
+  work_suitability:
+    raw_value:
+    - &id001
+      level: 0
+      type: Kindling
+    - &id002
+      level: 0
+      type: Watering
+    - &id003
+      level: 0
+      type: Planting
+    - &id004
+      level: 0
+      type: Generating Electricity
+    - &id005
+      level: 0
+      type: Handiwork
+    - &id006
+      level: 1
+      type: Gathering
+    - &id007
+      level: 0
+      type: Lumbering
+    - &id008
+      level: 0
+      type: Mining
+    - &id009
+      level: 0
+      type: Medicine Production
+    - &id010
+      level: 0
+      type: Cooling
+    - &id011
+      level: 0
+      type: Transporting
+    - &id012
+      level: 2
+      type: Farming
+    revision_id: 36243
+    source_label: work_suitability
+    source_page: Cremis
+field_status:
+  elements: populated
+  paldeck_number: populated
+  stats.attack: populated
+  stats.defense: populated
+  stats.hp: populated
+  stats.ride_sprint_speed: populated
+  stats.run_speed: populated
+  stats.stamina: populated
+  stats.walk_speed: populated
+  work_suitability: populated
+movement:
+  ride_sprint_speed: 450
+  run_speed: 300
+  stamina: 100
+  walk_speed: 40
+paldeck_number: '8'
+parse_warnings: []
+source_document:
+  page_id: 646
+  page_title: Cremis
+  retrieved_at: '2026-07-17T06:01:33.145542Z'
+  revision_id: 36243
+  url: https://palworld.wiki.gg/wiki/Cremis
+stats:
+  attack: 70
+  defense: 75
+  hp: 70
+unmapped_source_fields: []
+work_suitability:
+- *id001
+- *id002
+- *id003
+- *id004
+- *id005
+- *id006
+- *id007
+- *id008
+- *id009
+- *id010
+- *id011
+- *id012

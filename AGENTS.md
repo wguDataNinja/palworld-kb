@@ -1,11 +1,31 @@
 # AGENTS — Palworld Knowledge Base
 
+## Architecture Authority
+
+The authoritative architecture document is `docs/knowledge-flow-specification.md`. It defines source roles, canonical vs. advice separation, retrieval behavior, and the approved roadmap.
+
 ## Search Order
 
-1. Search `kb/` first using full-text Markdown search across titles, aliases, tags, and body text.
-2. Use `index.md` and `_index.yaml` files in topic/entity directories to find relevant files.
-3. Prefer `kb/` files with `status: current` over `status: superseded` or `status: needs-verification`.
-4. Search `_inbox/` only when no canonical file covers the question.
+1. Resolve entity names, aliases, recognition terms, and generic subjects.
+2. Retrieve exact canonical facts (entity records, mechanic records, technology index).
+3. Apply version and prerequisite filters.
+4. Compute factual answers where possible (e.g., fastest mount at a given level).
+5. Retrieve relevant advice records (recommendations, comparisons, warnings).
+6. Preserve creator language and source provenance.
+7. Surface conflict or uncertainty.
+8. Answer or abstain.
+9. Search `_inbox/` only when no canonical file covers the question.
+
+## Question-Type Routing
+
+| Question type | Answers from | Example |
+|---------------|-------------|---------|
+| "Can I...?" — eligibility | Canonical facts (level, tech, recipe) | "Can I unlock Nitewing at level 14?" |
+| "What is...?" — definition | Canonical record | "What is Nitewing's Partner Skill?" |
+| "Which is...?" — measurable comparison | Computed from facts | "Which mount is fastest below level 30?" |
+| "Should I...?" — judgment | Advice records | "Should I prioritize stamina over work speed?" |
+| "Is X worth...?" — value | Advice records | "Is the Nitewing Saddle worth rushing?" |
+| "What's the best...?" — goal-relative | Advice records + computed facts | "What's the best early base Pal?" |
 
 ## Answering Rules
 
@@ -14,11 +34,16 @@
    - **Factual** (`confidence: cross_referenced` or `source_confirmed`): present as known information.
    - **Recommendation** (section type `## Recommendation:`): state the criteria the recommendation is based on.
    - **Anecdote** (section type `## Anecdote:`): preface with "Players report..." or "Unverified, but...".
+   - **Advice** (from YouTube or community): label the creator and state the reasoning, do not present as factual.
    - **Open Question** (section type `## Open Question:`): state that this is not yet known.
 3. Cite source IDs from per-section `{source: <doc-id>}` tags for disputed, specific, or version-sensitive claims. Source tags reference `sources/documents/` records, which in turn link to `sources/publishers/` records. Follow the chain: KB claim → document → publisher.
 4. If `status: superseded` or `superseded_by` is set, alert the user and link to the newer entry.
 5. Surface conflicts rather than silently resolving them — present both sides and note the disagreement.
 6. Mention uncertainty when game version or evidence quality is unclear.
+7. Facts answer "can," "what," and measurable "which" questions. Advice answers "should," "worth," "priority," and experiential questions.
+8. Canonical facts override unsupported creator factual claims.
+9. Contradictory advice may coexist — surface both sides.
+10. Raw transcripts are consulted only when normalized advice is insufficient.
 
 ## Confidence in Answers
 

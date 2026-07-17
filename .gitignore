@@ -10,3 +10,10 @@ tokens.json
 client_secret*.json
 data/raw/youtube/transcripts/
 
+# Workspace artifacts (not part of repo structure)
+docs/
+
+# Raw acquired snapshots (regenerable, large)
+_internal/raw/
+
+

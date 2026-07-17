@@ -345,3 +345,259 @@ Ported the reusable YouTube acquisition workflow into `palworld-kb` as a repo-ow
 - The repo-local acquisition stack is the supported path; the sibling repo is reference-only.
 - Transcript artifacts are ignored by Git by default, with compact fixtures kept for deterministic tests.
 - Normalized transcript artifacts now include both `canonical_url` and legacy `url` for compatibility with existing validators and fixtures.
+
+## 2026-07-16 (Session 9 — Architecture Design Review)
+**Summary**
+Produced comprehensive canonical knowledge architecture review report. Read all repository material, code, source-shape study, tests, and agent reports. Analyzed current data model, source-shape findings, authority model, retrieval design, and MVP knowledge shape. Report deposited at `agent-reports/design/canonical-knowledge-architecture-review.md`.
+
+**Key findings**
+- YAML-frontmatter + Markdown model is sound but needs structured sub-objects (stats, movement, work suit, skills, drops) added to frontmatter
+- ASR variants incorrectly mixed into `aliases` on nitewing.md — should be separate `recognition_variants`
+- `game_version` schema requirement unenforced — 0 of 11 files set concrete version
+- Evidence system hardcoded to Nitewing — `ALLOWED_ENTITIES` is single-element
+- CLI's `youtube transcript` falsely requires API key (youtube-transcript-api doesn't need one)
+- JSONL advice proposals confirmed as correct format for ~1000-record corpus
+- Entity-resolution study design defined for first 5 transcripts
+- 12 review questions explicitly answered
+
+**Report deliverables**
+- `agent-reports/design/canonical-knowledge-architecture-review.md` — 14 sections covering all required topics
+- No files modified outside the report
+- No Git writes
+
+## 2026-07-16 (Session 10 — YouTube Advice Extraction Simulation)
+**Summary**
+Extracted 21 advice units across all 5 transcripts as a bounded extraction simulation. Created study artifacts and analysis report. Evaluated every provisional field against real corpus data. Recommended 16 fields to keep, 8 to remove, 4 to defer.
+
+**Artifacts**
+- `_internal/proposals/studies/youtube-advice-simulation/advice-proposals.jsonl` — 21 proposals, 8 advice types
+- `_internal/proposals/studies/youtube-advice-simulation/creator-concepts.yaml` — 11 recurring concepts
+- `_internal/proposals/studies/youtube-advice-simulation/unresolved-mentions.yaml` — 9 unresolved mappings
+- `_internal/proposals/studies/youtube-advice-simulation/README.md` — study context
+- `agent-reports/design/youtube-advice-extraction-simulation.md` — full analysis report
+
+**Key field findings**
+- entity resolution rate: 9.5% — most advice is about generic categories, not specific Pals
+- 90.5% of proposals use generic subjects ("a flying Pal", "Tier 1 Handiwork")
+- `player_level_min` populated in only 4.8% — stage labels carry the actual signal
+- 8 provisional fields never populated and recommended for removal
+- `derivability.required_fact_ids` too expensive — convert to free-text explanation
+- `creator_language.shorthand_terms/qualifiers` merge into single `creator_phrases`
+- JSONL confirmed as correct format
+
+## 2026-07-16 (Session 11 — Documentation Update for Approved Architecture)
+**Summary**
+Created `docs/knowledge-flow-specification.md` as the new authoritative architecture document incorporating all approved conclusions from the design review, corpus study, and extraction simulation. Updated downstream documentation to reference the new authority. Marked superseded plans clearly.
+
+**Changes**
+- Created `docs/knowledge-flow-specification.md` — accepted architecture with 19 sections covering source roles, fact/advice separation, knowledge transitions, retrieval behavior, approved advice structure, applicability policy, roadmap, and design report preservation.
+- Updated `docs/hermes-kb-work-plan.md` — marked as partially superseded, linked to knowledge-flow-specification for authoritative decisions.
+- Updated `TODO.md` — labeled the 16-phase plan as superseded historical reference, pointed to knowledge-flow-specification §18 for the approved 10-step roadmap. Removed stale cross-repo note.
+- Updated `README.md` — added link to knowledge-flow-specification, updated source-type roles.
+- Updated `AGENTS.md` — added architecture authority reference, question-type routing table, expanded answering rules (facts vs advice, YouTube source handling).
+
+**Key documentation decisions**
+- The 10-step approved sequence in `knowledge-flow-specification.md §18` is the authoritative roadmap.
+- All architecture questions should be resolved against `knowledge-flow-specification.md`.
+- Design reports remain as evidence — not superseded.
+- Old phase plans in TODO.md are preserved as historical reference only.
+- No stale references to superseded plan remain in active-guide documents.
+
+## 2026-07-16 (Session 12 — Documentation Corrections + Step 3 Consistency Fixes)
+**Summary**
+Corrected three issues in `docs/knowledge-flow-specification.md` (alias classification, PalDB conflict policy, canonical ownership vs evidence provenance). Then implemented all 6 Step 3 consistency fixes. All 139 tests pass.
+
+**Documentation corrections**
+- §8: Replaced "first flying mount" with "Nightwing" as legitimate alias example. Defined alias policy: aliases are alternate names, former names, abbreviations, spelling variants — not semantic descriptions. Added "Descriptive alias" and "Evaluative phrase" categories as NOT aliases.
+- §2: Replaced "PalDB wins for exact values" with conflict preservation policy: preserve each value with source context, investigate differences, prefer official/testing data, otherwise retain contested.
+- §4: Added clarification that `{source:}` tags identify external source documents, never KB-internal entity IDs. Canonical ownership is expressed through internal links or relationship fields.
+
+**Step 3 fixes implemented**
+1. **Aliases**: Removed "first flying mount", "early flyer", "desert bird" from nitewing.md aliases. Kept only "Nightwing" with provenance note. These were descriptive/evaluative phrases, not alternate names.
+2. **game_version**: Set Vanwyrm, Beakon, Ragnahawk to `game_version: "unknown"` (no evidence consulted yet). Set flying-mounts topic to `"unknown"`. Nitewing remains `"1.0"` (wiki.gg and YouTube sources consulted).
+3. **Stale URL**: Marked `doc-wiki-gg-flying-mounts` as superseded with `superseded_by: doc-wiki-gg-rideable-pals`. Added contradiction note about 404.
+4. **CLI transcript fix**: Added `fetch_transcript_only()` method to YouTube acquisition client that skips metadata entirely (no API key needed). `palworld-kb youtube transcript` now uses this path. Health check no longer returns `not_ready` when only API key is missing.
+5. **Evidence validation**: Replaced `ALLOWED_ENTITIES` hardcoded set with `_validate_entity_exists()` using the canonical entity index. Generalized validation removes single-entity lock-in.
+6. **Prose audit**: Found 12 structured values across 4 Pal files (movement speeds, materials, technology levels) currently embedded only in prose. Reported but not normalized.
+
+**Files changed**
+- docs/knowledge-flow-specification.md — §2, §4, §8 corrections
+- kb/entities/pals/nitewing.md — aliases cleaned, provenance note updated
+- kb/entities/pals/vanwyrm.md — game_version set to "unknown"
+- kb/entities/pals/beakon.md — game_version set to "unknown"
+- kb/entities/pals/ragnahawk.md — game_version set to "unknown"
+- kb/topics/flying-mounts.md — game_version set to "unknown"
+- sources/documents/doc-wiki-gg-flying-mounts.md — marked superseded
+- palworld_kb/acquisition/youtube/client.py — added fetch_transcript_only(), health fix
+- palworld_kb/cli.py — transcript command uses fetch_transcript_only
+- palworld_kb/evidence.py — hardcoded ALLOWED_ENTITIES replaced with index-based validation
+- tests/acquisition/youtube/test_cli.py — FakeClient gains fetch_transcript_only
+- tests/test_flight_unlock.py — removed unused ALLOWED_ENTITIES import
+
+**Validation**: 139 tests pass, repository validator passes (51 files)
+
+## 2026-07-16 (Session 13 — Pre-Step-4 Cleanup)
+**Summary**
+Resolved three inconsistencies before Nitewing normalization. Fixed §4 source-tag contradiction, removed Nightwing from aliases, clarified Level 1 entity validation.
+
+**Fixes**
+1. **§4 contradiction**: Removed the sentence "Use inline {source: <entity-id>} tags when citing a value owned elsewhere." from knowledge-flow-specification.md. Replaced with: "Internal ownership is expressed through Markdown links or the related field. The {source:} tag must always reference an external document record."
+2. **Nightwing removed from aliases**: Set nitewing.md aliases to `[]`. Renamed provenance section to "Internal identifiers" (HawkBird/SkillUnlock_HawkBird). Nightwing is preserved only in study artifacts at `_internal/proposals/studies/youtube-advice-simulation/unresolved-mentions.yaml`. No new schema field introduced.
+3. **Level 1 entity validation**: `_validate_entity_exists()` proves Level 1 entities (Lamball) pass existence check. `answer_flight_unlock()` separately requires a Level 2 Markdown record. Tests renamed and added: `test_level1_indexed_entity_exists`, `test_level1_indexed_passes_existence_check`, `test_indexed_without_record_rejected_by_flight_unlock`, `test_fabricated_entity_rejected`. Nightwing resolution tests updated from `exact_alias` to `unresolved`.
+
+**Files changed**
+- docs/knowledge-flow-specification.md — §4 fixed
+- kb/entities/pals/nitewing.md — aliases emptied, provenance note renamed
+- tests/test_aliases.py — nightwing test expects unresolved
+- tests/test_cli.py — resolve_nightwing → resolve_nightwing_unresolved
+- tests/test_records.py — Nightwing assertion → empty aliases assertion
+- tests/test_evidence_integrity.py — renamed tests, added fabricated entity test
+- tests/test_flight_unlock.py — added 4 entity validation tests
+
+**Validation**: 142 tests pass, repository validator passes (51 files). Step 4 is ready.
+
+## 2026-07-16 (Session 14 — Nitewing Factual Pair Implementation)
+**Summary**
+Implemented the first complete factual ownership chain for Nitewing and Nitewing Saddle. Created the saddle item entity, added structured frontmatter fields to Nitewing, updated all indexes, extended the record-loading layer, updated the evidence fixture, and added retrieval tests. 144 tests pass.
+
+**Step 4 deliverables**
+- Created `kb/entities/items/nitewing-saddle.md` — first canonical saddle record with technology level (15), point cost (2), recipe (5 materials), workstation (Pal Gear Workbench), internal code (SkillUnlock_HawkBird)
+- Updated `kb/entities/pals/nitewing.md` — added frontmatter: paldeck_number, elements, mount info, partner_skill, internal_codes; added sections: Stats, Movement, Work Suitability, Active Skills, Drops, Version History; renamed "Saddle unlock" to "Saddle requirement" linking to saddle entity
+- Updated `kb/entities/pals/_index.yaml` — correct paldeck (51), game_version (1.0), path, depth
+- Updated `kb/entities/_index.yaml` — added saddle entry, updated Nitewing version
+- Updated `palworld_kb/records.py` — added nitewing-saddle to ALLOWED_ENTITY_PATHS, extended `_entity_id_to_slug` for ITEM prefix
+- Updated `fixtures/evidence-nitewing-flight-unlock.md` — added canonical ownership chain table, marked YouTube as corroborating advice
+- Added 3 new tests: saddle record loading, saddle technology section, saddle crafting section
+
+**Key decisions**
+- Saddle entity owns technology level, point cost, recipe, workstation — Nitewing entity links to saddle via `mount.required_item_id`
+- No saddle unlock value duplicated in Nitewing file — the "Saddle requirement" section links to the saddle entity
+- Stats/movement/work/active_skills/drops remain in prose sections (not frontmatter) per existing schema — schema gap noted for future
+- Workload contested (300 vs 30000) — documented in saddle entity
+- YouTube evidence excluded from canonical facts — remains corroborating advice only
+- All values have document-level provenance via `{source:}` tags
+
+**Remaining schema gaps**
+- No `stats`, `movement`, `work_suitability`, `active_skills`, `drops` frontmatter sub-objects defined in canonical.schema.yaml
+- `mount` and `partner_skill` frontmatter fields added to nitewing.md but not schema-defined
+- Dual _index.yaml formats out of sync (pals/index.yaml vs entities/index.yaml)
+
+**Validation**: 144 tests pass, repository validator passes (52 files)
+
+## 2026-07-16 (Session 15 — Factual Acquisition and Scaling Plan)
+**Summary**
+Produced comprehensive factual acquisition and scaling plan. Analyzed the proven Flying Mounts workflow, inventoried the full factual corpus, evaluated three batch strategies, and recommended a staged approach starting with Scope A (minimum factual backbone: 111 base Pals + 80 saddle items + 15 structures).
+
+**Key recommendations**
+- **Strategy:** Category batches (Option B). Rejected ad hoc (inconsistent) and broad ingestion (review burden too high).
+- **Scope:** Minimum factual backbone (~210 entity records). Not exhaustive mirror.
+- **Batch order:** Base Pals first, then saddles/gear, then structures, then technologies.
+- **Review model:** Auto-promote low-risk fields (name, elements, paldeck) where sources agree; require human review for contested fields only.
+- **Next vertical slice:** Work Suitability — no new schema needed, enables cross-Pal queries.
+- **Next task:** Build wiki.gg infobox parser + run 10-Pal pilot before scaling.
+- **Break-even point:** ~220 API calls, ~5 min runtime, ~1-2 hours review for 210 entities.
+- **Primary risk:** Template variance across wiki.gg pages causing parser failures.
+- **Missing tooling:** No wiki.gg infobox parser exists yet; all 12 workflow stages documented.
+
+**Report deliverables**
+- `agent-reports/design/factual-acquisition-and-scaling-plan.md` — 14 parts, 12 workflow stages, field inventory, cost estimates, recommended implementation task
+
+## 2026-07-16 (Session 16 — wiki.gg Pal Parser Pilot)
+**Summary**
+Built and ran the 10-Pal wiki.gg acquisition pilot. Created the web acquisition module (client, parser, normalizer), fetched 10 representative Pal pages via the MediaWiki API, parsed Druid-format infoboxes, extracted stats and movement, and compared against 4 existing canonical records.
+
+**Results**
+- 10/10 pages fetched and parsed successfully
+- 18/18 extracted fields match canonical records exactly (100%)
+- Dual-element, single-element, legendary, variant, worker, and mount pages all parsed correctly
+- Zero parse errors on recognized fields
+- Unrecognized fields (active skills, trust stats, passives) correctly flagged as unmapped
+- Work Suitability parsing deferred (uses Druid grid format, not standard rows)
+- No stop conditions triggered
+
+**Files created**
+- `palworld_kb/acquisition/web/__init__.py`
+- `palworld_kb/acquisition/web/wiki_gg_client.py` — MediaWiki API client
+- `palworld_kb/acquisition/web/wiki_gg_parser.py` — Druid infobox parser
+- `palworld_kb/acquisition/web/wiki_gg_normalizer.py` — Source-to-canonical normalizer
+- `scripts/fetch_wiki_entity.py` — CLI wrapper with pilot mode
+- `agent-reports/implementation/wiki-gg-pal-parser-pilot.md`
+
+**Dependency added:** beautifulsoup4 (via uv)
+**Network calls:** 10 wiki.gg API calls, ~1s pacing, no rate-limit issues
+**Validation:** 258 tests pass, validator passes
+
+## 2026-07-16 (Session 17 — wiki.gg Pal Parser 30-Pal Trial)
+**Summary**
+Updated the wiki.gg Pal parser with Work Suitability grid parsing, Partner Skill description extraction, and PalGear fix. Ran 30-Pal trial — all pages fetched and parsed successfully with zero warnings. All 4 reviewed controls match exactly (28/28 fields). Parser approved for all 111 base Pals.
+
+**Parser changes**
+- Added `_parse_work_suitability_grid()` — extracts all 12 work types from Druid grid
+- Added `WORK_TYPE_MAP` — maps CSS class names to canonical work type names
+- Fixed `partner_skill_description` — extracts from `partnerskill_desc` div only
+- Fixed `required_gear` — selects text-containing `<a>` link instead of icon link
+- Removed old work_suitability handler from `_map_druid_row` (now uses grid parser)
+- Added `partner_skill` sub-object and `required_gear` to normalized proposal output
+
+**Trial results**
+- 30/30 pages fetched and parsed successfully
+- Zero warnings across all 30 pages
+- 100% field population for stats, movement, WS, PS, paldeck, elements
+- 28/28 controlled field values match exactly
+- Zero unknown Work Suitability classes
+- 15 Pals with gear, 15 without — correctly distinguished
+- All 12 WS types present on every page
+- Parser warnings: 0
+- Stop conditions: none triggered
+
+**Files created/changed**
+- `palworld_kb/acquisition/web/wiki_gg_parser.py` — major update (WS grid, PS description, PalGear)
+- `palworld_kb/acquisition/web/wiki_gg_normalizer.py` — partner_skill object, required_gear field
+- `tests/acquisition/web/test_wiki_gg_parser.py` — 11 new tests (WS, PS, gear, all-12-types)
+- `agent-reports/implementation/wiki-gg-pal-trial-30.md` — trial report
+- Raw snapshots: `_internal/raw/wiki-gg/trial-30/{slug}/` (30 snapshots)
+- Proposals: `_internal/proposals/factual/wiki-gg-pal-trial-30/{slug}.yaml` (30 proposals)
+
+**Validation:** 280 tests pass, validator passes. Parser approved for all 111 base Pals.
+
+## 2026-07-16 — wiki.gg field follow-up (Work Suitability + Partner Skill)
+
+**Summary**
+Investigated two remaining blockers before the 30-Pal trial: Work Suitability
+uses a druid-grid layout (not druid-rows), and Partner Skill descriptions need
+clean extraction without icon alt-text noise. Examined all 10 pilot API
+responses. No browser inspection needed — saved HTML was sufficient.
+
+**Findings**
+- Work Suitability is always a fixed 12-item CSS grid (`druid-grid-section-WorkSuitability`),
+  not a druid-row. All 12 work types always present. Zero-level skills wrapped
+  in `<span class="pal-work-zero">`. Class name `druid-grid-item-{Type}` is the
+  safest key. No ambiguous cases.
+- Partner Skill description lives in `<div class="partnerskill_desc">`. Current
+  parser captures icon alt text as noise. Fix: extract from the desc div only.
+- PalGear row (`druid-row-PalGear`) has two `<a>` elements — current parser
+  picks the icon link (empty text). Fix: select the text-containing `<a>`.
+- PalGear determines mount capability: gear named "Saddle" = mountable.
+- 5 partner skill icon types observed: Flying_Mount, Defense, Passive, Equip,
+  Ground_Convert — available from icon filename but not needed for MVP.
+- No structural differences between July 15 study pages and pilot pages (same
+  page IDs, same Druid template).
+
+**Artifacts produced**
+- `agent-reports/design/wiki-gg-pal-field-followup.md` — full analysis with
+  HTML structures, extraction rules, code changes, test additions, and stop
+  conditions for the 30-Pal trial
+- `_internal/html-investigation/` — temporary HTML extracts deleted after
+  analysis
+
+**Code changes recommended**
+- `wiki_gg_parser.py`: Add `parse_work_suitability_grid()`. Fix PalGear
+  link selection. Fix PS description extraction to use `partnerskill_desc`
+  div. Remove old work_suitability druid-row handler. Add `WORK_TYPE_MAP`.
+- `wiki_gg_normalizer.py`: Accept `partner_skill_description` and
+  `required_gear` in normalization. Build `partner_skill` sub-object.
+- `test_wiki_gg_parser.py`: Add WS grid tests, PS description tests,
+  PalGear tests, all-10-pages validity test.
+
+**Readiness verdict:** Parser is ready for 30-Pal trial after these two
+additions. No further field investigations needed. Stop conditions defined.

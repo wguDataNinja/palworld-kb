@@ -1,0 +1,165 @@
+canonical_name: Beakon
+elements:
+- Electric
+entity_id: PW-ENT-PAL-beakon
+evidence:
+  attack:
+    raw_value: 115
+    revision_id: 36282
+    source_label: attack
+    source_page: Beakon
+  defense:
+    raw_value: 80
+    revision_id: 36282
+    source_label: defense
+    source_page: Beakon
+  elements:
+    raw_value:
+    - Electric
+    revision_id: 36282
+    source_label: elements
+    source_page: Beakon
+  hp:
+    raw_value: 105
+    revision_id: 36282
+    source_label: hp
+    source_page: Beakon
+  nocturnal:
+    raw_value: false
+    revision_id: 36282
+    source_label: nocturnal
+    source_page: Beakon
+  paldeck_number:
+    raw_value: '96'
+    revision_id: 36282
+    source_label: paldeck_number
+    source_page: Beakon
+  partner_skill_description:
+    raw_value: Can be ridden as a flying mount. Changes the player's attack type to
+      Electric while mounted.
+    revision_id: 36282
+    source_label: partner_skill_description
+    source_page: Beakon
+  partner_skill_name:
+    raw_value: Thunderous
+    revision_id: 36282
+    source_label: partner_skill_name
+    source_page: Beakon
+  required_gear:
+    raw_value: Beakon Saddle
+    revision_id: 36282
+    source_label: required_gear
+    source_page: Beakon
+  ride_sprint_speed:
+    raw_value: 1200
+    revision_id: 36282
+    source_label: ride_sprint_speed
+    source_page: Beakon
+  run_speed:
+    raw_value: 750
+    revision_id: 36282
+    source_label: run_speed
+    source_page: Beakon
+  sell_price:
+    raw_value: 749
+    revision_id: 36282
+    source_label: sell_price
+    source_page: Beakon
+  size:
+    raw_value: Large
+    revision_id: 36282
+    source_label: size
+    source_page: Beakon
+  stamina:
+    raw_value: 160
+    revision_id: 36282
+    source_label: stamina
+    source_page: Beakon
+  walk_speed:
+    raw_value: 200
+    revision_id: 36282
+    source_label: walk_speed
+    source_page: Beakon
+  work_suitability:
+    raw_value:
+    - &id001
+      level: 0
+      type: Kindling
+    - &id002
+      level: 0
+      type: Watering
+    - &id003
+      level: 0
+      type: Planting
+    - &id004
+      level: 4
+      type: Generating Electricity
+    - &id005
+      level: 0
+      type: Handiwork
+    - &id006
+      level: 2
+      type: Gathering
+    - &id007
+      level: 0
+      type: Lumbering
+    - &id008
+      level: 0
+      type: Mining
+    - &id009
+      level: 0
+      type: Medicine Production
+    - &id010
+      level: 0
+      type: Cooling
+    - &id011
+      level: 5
+      type: Transporting
+    - &id012
+      level: 0
+      type: Farming
+    revision_id: 36282
+    source_label: work_suitability
+    source_page: Beakon
+field_status:
+  elements: populated
+  paldeck_number: populated
+  stats.attack: populated
+  stats.defense: populated
+  stats.hp: populated
+  stats.ride_sprint_speed: populated
+  stats.run_speed: populated
+  stats.stamina: populated
+  stats.walk_speed: populated
+  work_suitability: populated
+movement:
+  ride_sprint_speed: 1200
+  run_speed: 750
+  stamina: 160
+  walk_speed: 200
+paldeck_number: '96'
+parse_warnings: []
+source_document:
+  page_id: 632
+  page_title: Beakon
+  retrieved_at: '2026-07-17T05:30:43.072756Z'
+  revision_id: 36282
+  url: https://palworld.wiki.gg/wiki/Beakon
+stats:
+  attack: 115
+  defense: 80
+  hp: 105
+unmapped_source_fields: []
+work_suitability:
+- *id001
+- *id002
+- *id003
+- *id004
+- *id005
+- *id006
+- *id007
+- *id008
+- *id009
+- *id010
+- *id011
+- *id012

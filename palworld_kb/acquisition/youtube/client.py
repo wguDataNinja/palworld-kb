@@ -121,19 +121,20 @@ class YouTubeAcquisitionClient:
         transcript_error = ""
         try:
             YouTubeTranscriptProvider()
-        except Exception as exc:  # pragma: no cover - defensive
+        except Exception as exc:
             transcript_ready = False
             transcript_error = str(exc)
-        status = "ok" if api_key and transcript_ready else "not_ready"
         missing = []
         if not api_key:
-            missing.append("YOUTUBE_API_KEY")
+            missing.append("YOUTUBE_API_KEY (metadata only)")
         if not transcript_ready:
             missing.append("youtube-transcript-api")
+        status = "ok" if transcript_ready else "not_ready"
         return {
             "status": status,
             "metadata_credentials_present": bool(api_key),
             "transcript_provider_ready": transcript_ready,
+            "transcript_provider_works_without_key": transcript_ready,
             "missing": missing,
             "transcript_error": transcript_error,
             "output_dir": str(self.output_dir),
@@ -175,6 +176,74 @@ class YouTubeAcquisitionClient:
             "transcript": normalized.to_dict(),
             "retrieved_at": normalized.fetched_at,
         }
+
+    def fetch_transcript_only(self, video_id: str) -> YouTubeArtifactBundle:
+        paths = self._paths(video_id)
+        paths.video_dir.mkdir(parents=True, exist_ok=True)
+
+        transcript: YouTubeTranscript | None = None
+        transcript_raw: dict[str, Any] | None = None
+        transcript_status = "ok"
+        try:
+            transcript_result = self.fetch_transcript(video_id)
+            transcript = transcript_result["normalized"]
+            transcript_raw = transcript_result["raw"]
+            _write_json(paths.transcript_raw, transcript_raw)
+            _write_json(paths.transcript_normalized, transcript.to_dict())
+        except TranscriptDisabled as exc:
+            transcript_status = f"disabled: {exc}"
+        except TranscriptNotFound as exc:
+            transcript_status = f"not_found: {exc}"
+        except TranscriptProviderError as exc:
+            transcript_status = f"error: {exc}"
+        except Exception as exc:
+            transcript_status = f"error: {exc}"
+
+        source_url = YOUTUBE_URL.format(video_id=video_id)
+        provider = "youtube_transcript_api"
+        acquisition_method = "youtube_transcript_api.fetch"
+        transcript_sha256 = _sha256(transcript_raw) if transcript_raw is not None else ""
+        provenance = _build_provenance(
+            video_id=video_id,
+            source_url=source_url,
+            provider=provider,
+            acquisition_method=acquisition_method,
+            metadata_status="not_attempted",
+            transcript_status=transcript_status,
+            transcript_sha256=transcript_sha256,
+        )
+        _write_json(paths.provenance, provenance.to_dict())
+        summary = {
+            "video_id": video_id,
+            "status": "ok" if transcript is not None else "partial",
+            "metadata_status": "not_attempted",
+            "transcript_status": transcript_status,
+            "fetched_at": provenance.retrieval_timestamp,
+            "source_url": source_url,
+            "transcript_raw_path": str(paths.transcript_raw) if transcript_raw is not None else "",
+            "transcript_normalized_path": str(paths.transcript_normalized) if transcript is not None else "",
+            "provenance_path": str(paths.provenance),
+            "segment_count": transcript.segment_count if transcript is not None else 0,
+            "timestamps_preserved": transcript is not None,
+        }
+        _write_json(paths.summary, summary)
+
+        return YouTubeArtifactBundle(
+            video_id=video_id,
+            output_dir=str(paths.video_dir),
+            metadata=None,
+            transcript=transcript,
+            provenance=provenance,
+            metadata_path="",
+            metadata_raw_path="",
+            transcript_raw_path=str(paths.transcript_raw) if transcript_raw is not None else "",
+            transcript_normalized_path=str(paths.transcript_normalized) if transcript is not None else "",
+            provenance_path=str(paths.provenance),
+            summary_path=str(paths.summary),
+            status=summary["status"],
+            metadata_status="not_attempted",
+            transcript_status=transcript_status,
+        )
 
     def fetch(
         self,

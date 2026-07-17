@@ -1,0 +1,116 @@
+canonical_name: Anubis
+elements:
+- Ground
+entity_id: PW-ENT-PAL-anubis
+evidence:
+  attack:
+    raw_value: 130
+    revision_id: 36426
+    source_label: attack
+    source_page: Anubis
+  defense:
+    raw_value: 100
+    revision_id: 36426
+    source_label: defense
+    source_page: Anubis
+  elements:
+    raw_value:
+    - Ground
+    revision_id: 36426
+    source_label: elements
+    source_page: Anubis
+  hp:
+    raw_value: 120
+    revision_id: 36426
+    source_label: hp
+    source_page: Anubis
+  nocturnal:
+    raw_value: false
+    revision_id: 36426
+    source_label: nocturnal
+    source_page: Anubis
+  paldeck_number:
+    raw_value: '139'
+    revision_id: 36426
+    source_label: paldeck_number
+    source_page: Anubis
+  partner_skill_name:
+    raw_value: Guardian of the Desert
+    revision_id: 36426
+    source_label: partner_skill_name
+    source_page: Anubis
+  ride_sprint_speed:
+    raw_value: 1000
+    revision_id: 36426
+    source_label: ride_sprint_speed
+    source_page: Anubis
+  run_speed:
+    raw_value: 800
+    revision_id: 36426
+    source_label: run_speed
+    source_page: Anubis
+  sell_price:
+    raw_value: 496
+    revision_id: 36426
+    source_label: sell_price
+    source_page: Anubis
+  size:
+    raw_value: Medium
+    revision_id: 36426
+    source_label: size
+    source_page: Anubis
+  stamina:
+    raw_value: 100
+    revision_id: 36426
+    source_label: stamina
+    source_page: Anubis
+  walk_speed:
+    raw_value: 160
+    revision_id: 36426
+    source_label: walk_speed
+    source_page: Anubis
+field_status:
+  elements: populated
+  paldeck_number: populated
+  stats.attack: populated
+  stats.defense: populated
+  stats.hp: populated
+  stats.ride_sprint_speed: populated
+  stats.run_speed: populated
+  stats.stamina: populated
+  stats.walk_speed: populated
+movement:
+  ride_sprint_speed: 1000
+  run_speed: 800
+  stamina: 100
+  walk_speed: 160
+paldeck_number: '139'
+parse_warnings: []
+source_document:
+  page_id: 180
+  page_title: Anubis
+  retrieved_at: '2026-07-17T00:39:58.183932Z'
+  revision_id: 36426
+  url: https://palworld.wiki.gg/wiki/Anubis
+stats:
+  attack: 130
+  defense: 100
+  hp: 120
+unmapped_source_fields:
+- partner_skill_description
+- 'Passives (Passives): Earth Emperor'
+- 'ActiveSkillsList (ActiveSkillsList): Lv 1 Stone Blast 55 Lv 7 Power Bomb 120 Lv
+  15 Sand Tornado 200 Lv 22 Spinning Ro'
+- 'TrustHP (Trust Health): 3.0 ( 1.8 )'
+- 'TrustAttack (Trust Attack): 1.3'
+- 'TrustDefense (Trust Defense): 2.5'
+- 'SlowWalkSpeed (Slow Walk Speed): 80'
+- 'RidingSwimDashSpeed (Riding Swim Dash Speed): 300'
+- 'SwimSpeed (Swim Speed): 240'
+- 'TransportSpeed (Transporting Speed): 480'
+- 'ExperienceRatio (Experience Ratio): 1.0x  ( 10.0x )'
+- 'MaxHPRate (Max HP Rate): 1.0x'
+- 'ReceiveDamageRate (Receive Damage Rate): 1.0x  ( 0.24x )'
+- 'InflictDamageRate (Inflict Damage Rate): 1.0x'
+- 'CaptureRate (Capture Rate): 1.0x  ( 0.7x )'
+work_suitability: null

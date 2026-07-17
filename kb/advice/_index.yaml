@@ -1,0 +1,6 @@
+# Palworld KB — Advice Index
+
+advice_files:
+  - topic_id: PW-TOP-flying-mounts
+    path: flying-mounts.jsonl
+    description: "Reviewed advice for the Flying Mounts slice. Covers Nitewing, Vanwyrm, Beakon, Ragnahawk, and related progression."

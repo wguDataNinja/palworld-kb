@@ -1,0 +1,36 @@
+# PalDB - Nitewing
+URL: https://paldb.cc/en/Nitewing
+Retrieved: 2026-07-15T21:30:00Z
+
+## Header
+Name: Nitewing | Paldeck #: 51 | Element: Neutral
+Partner Skill: Travel Companion Lv.1 | Tech: 15
+Work Suitability: Gathering Lv2 | Food: 10 slots
+Code: HawkBird | Egg: Common | Gold: 1012
+
+## Stats
+Size: M | Rarity: 3
+HP: 100 | ATK: 95 | DEF: 80 | Work Speed: 100
+MeleeAttack: 100 | Support: 100 | Food: 140
+CaptureRate: 1 | Male%: 50
+CombiRank: 2560 | CombiDupPriority: 256000
+
+## Movement
+Walk: 150 | Run: 600 | RideSprint: 750
+Transport: 450 | Swim: 600 | Stamina: 100
+
+## L80 Projection
+HP: 4900-6100 | ATK: 670-841 | DEF: 530-674
+
+## Internal (25 fields)
+Tribe/BPClass: HawkBird | Zukan: 51 | Element: Normal
+Genus: Bird | Friendship: HP4/ATK2.7/DEF3.3
+AI: NotInterested | BGM: Cute
+BiologicalGrade: 3 | Predator: 1
+ViewDist: 25 | ViewAngle: 90 | HearRate: 1
+
+## Scaling
+Lv2: +10% | Lv3: +12% | Lv4: +15%
+
+## Habitat
+Day: 228 | Night: 228

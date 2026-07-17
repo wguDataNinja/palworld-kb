@@ -1,0 +1,167 @@
+canonical_name: Mammorest
+elements:
+- Grass
+- Ground
+entity_id: PW-ENT-PAL-mammorest
+evidence:
+  attack:
+    raw_value: 85
+    revision_id: 36274
+    source_label: attack
+    source_page: Mammorest
+  defense:
+    raw_value: 90
+    revision_id: 36274
+    source_label: defense
+    source_page: Mammorest
+  elements:
+    raw_value:
+    - Grass
+    - Ground
+    revision_id: 36274
+    source_label: elements
+    source_page: Mammorest
+  hp:
+    raw_value: 150
+    revision_id: 36274
+    source_label: hp
+    source_page: Mammorest
+  nocturnal:
+    raw_value: false
+    revision_id: 36274
+    source_label: nocturnal
+    source_page: Mammorest
+  paldeck_number:
+    raw_value: '87'
+    revision_id: 36274
+    source_label: paldeck_number
+    source_page: Mammorest
+  partner_skill_description:
+    raw_value: Can be ridden. Improves efficiency of cutting trees and mining ores
+      while mounted.
+    revision_id: 36274
+    source_label: partner_skill_description
+    source_page: Mammorest
+  partner_skill_name:
+    raw_value: Gaia Crusher
+    revision_id: 36274
+    source_label: partner_skill_name
+    source_page: Mammorest
+  required_gear:
+    raw_value: Mammorest Saddle
+    revision_id: 36274
+    source_label: required_gear
+    source_page: Mammorest
+  ride_sprint_speed:
+    raw_value: 1030
+    revision_id: 36274
+    source_label: ride_sprint_speed
+    source_page: Mammorest
+  run_speed:
+    raw_value: 600
+    revision_id: 36274
+    source_label: run_speed
+    source_page: Mammorest
+  sell_price:
+    raw_value: 945
+    revision_id: 36274
+    source_label: sell_price
+    source_page: Mammorest
+  size:
+    raw_value: Extra Large
+    revision_id: 36274
+    source_label: size
+    source_page: Mammorest
+  stamina:
+    raw_value: 180
+    revision_id: 36274
+    source_label: stamina
+    source_page: Mammorest
+  walk_speed:
+    raw_value: 135
+    revision_id: 36274
+    source_label: walk_speed
+    source_page: Mammorest
+  work_suitability:
+    raw_value:
+    - &id001
+      level: 0
+      type: Kindling
+    - &id002
+      level: 0
+      type: Watering
+    - &id003
+      level: 4
+      type: Planting
+    - &id004
+      level: 0
+      type: Generating Electricity
+    - &id005
+      level: 0
+      type: Handiwork
+    - &id006
+      level: 0
+      type: Gathering
+    - &id007
+      level: 4
+      type: Lumbering
+    - &id008
+      level: 4
+      type: Mining
+    - &id009
+      level: 0
+      type: Medicine Production
+    - &id010
+      level: 0
+      type: Cooling
+    - &id011
+      level: 0
+      type: Transporting
+    - &id012
+      level: 0
+      type: Farming
+    revision_id: 36274
+    source_label: work_suitability
+    source_page: Mammorest
+field_status:
+  elements: populated
+  paldeck_number: populated
+  stats.attack: populated
+  stats.defense: populated
+  stats.hp: populated
+  stats.ride_sprint_speed: populated
+  stats.run_speed: populated
+  stats.stamina: populated
+  stats.walk_speed: populated
+  work_suitability: populated
+movement:
+  ride_sprint_speed: 1030
+  run_speed: 600
+  stamina: 180
+  walk_speed: 135
+paldeck_number: '87'
+parse_warnings: []
+source_document:
+  page_id: 354
+  page_title: Mammorest
+  retrieved_at: '2026-07-17T06:02:28.220690Z'
+  revision_id: 36274
+  url: https://palworld.wiki.gg/wiki/Mammorest
+stats:
+  attack: 85
+  defense: 90
+  hp: 150
+unmapped_source_fields: []
+work_suitability:
+- *id001
+- *id002
+- *id003
+- *id004
+- *id005
+- *id006
+- *id007
+- *id008
+- *id009
+- *id010
+- *id011
+- *id012

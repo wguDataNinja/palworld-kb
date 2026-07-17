@@ -16,3 +16,11 @@ mechanics:
     game_version: "unknown"
     status: needs-verification
     record_depth: 2
+
+  - id: PW-MECH-mounting
+    title: "Mount Mechanics"
+    path: mounting.md
+    tags: [mounts, rideable, saddles, pal-gear]
+    game_version: "1.0"
+    status: needs-verification
+    record_depth: 2

@@ -1,0 +1,17 @@
+source_id,publisher,title,url,page_type,retrieved_at,acquisition_method,javascript_required,content_hash,notes
+WG-NITEWING,wiki.gg,Nitewing,https://palworld.wiki.gg/wiki/Nitewing,pal,2026-07-15T21:20:00Z,MediaWiki API,no,6541e9fcd0e4dfae,9 sections 12 categories
+WG-VANWYRM,wiki.gg,Vanwyrm,https://palworld.wiki.gg/wiki/Vanwyrm,pal,2026-07-15T21:20:00Z,MediaWiki API,no,d8948d390c20c8a7,9 sections 13 categories
+WG-BEAKON,wiki.gg,Beakon,https://palworld.wiki.gg/wiki/Beakon,pal,2026-07-15T21:20:00Z,MediaWiki API,no,99ca6e0fe61d6152,9 sections 13 categories
+WG-RAGNAHAWK,wiki.gg,Ragnahawk,https://palworld.wiki.gg/wiki/Ragnahawk,pal,2026-07-15T21:20:00Z,MediaWiki API,no,85e6d33a55113bdc,9 sections 12 categories
+WG-VERDASH,wiki.gg,Verdash,https://palworld.wiki.gg/wiki/Verdash,pal,2026-07-15T21:20:00Z,MediaWiki API,no,6970918d39883c72,9 sections 15 categories
+WG-NITEWING-SADDLE,wiki.gg,Nitewing Saddle,https://palworld.wiki.gg/wiki/Nitewing_Saddle,item,2026-07-15T21:20:00Z,MediaWiki API,no,2e707784f7cf16e6,8 sections 6 categories
+WG-CAKE,wiki.gg,Cake,https://palworld.wiki.gg/wiki/Cake,item,2026-07-15T21:20:00Z,MediaWiki API,no,7f2eee1169ed5544,8 sections 6 categories
+WG-PAL-GEAR-WB,wiki.gg,Pal Gear Workbench,https://palworld.wiki.gg/wiki/Pal_Gear_Workbench,structure,2026-07-15T21:20:00Z,MediaWiki API,no,b4d32d8be67e7a1f,6 sections 6 categories
+WG-TECHNOLOGY,wiki.gg,Technology,https://palworld.wiki.gg/wiki/Technology,mechanic,2026-07-15T21:20:00Z,MediaWiki API,no,d64ddc97f86ccd2b,3 sections 2 categories
+WG-BREEDING,wiki.gg,Breeding,https://palworld.wiki.gg/wiki/Breeding,mechanic,2026-07-15T21:20:00Z,MediaWiki API,no,4db9344c8a4f9dcd,25 sections 3 categories
+WG-WORK-SUIT,wiki.gg,Work Suitability,https://palworld.wiki.gg/wiki/Work_Suitability,mechanic,2026-07-15T21:20:00Z,MediaWiki API,no,924de2a652b1d755,0 sections
+WG-PARTNER-SKILLS,wiki.gg,Partner Skills,https://palworld.wiki.gg/wiki/Partner_Skills,mechanic,2026-07-15T21:20:00Z,MediaWiki API,no,38391a9d71821762,5 sections
+WG-PALBOX,wiki.gg,Palbox,https://palworld.wiki.gg/wiki/Palbox,item,2026-07-15T21:20:00Z,MediaWiki API,no,09a5eaee28b517a9,10 sections 5 categories
+PD-NITEWING,paldb,Nitewing,https://paldb.cc/en/Nitewing,pal,2026-07-15T21:30:00Z,Hermes browser,yes,paldb-nitewing-v1,"Full structured data; 25+ internal fields"
+PD-VANWYRM,paldb,Vanwyrm,https://paldb.cc/en/Vanwyrm,pal,2026-07-15T21:35:00Z,Hermes browser,yes,paldb-vanwyrm-v1,"Has active skills, drops, spawners; more scrollable sections than nitewing"
+PD-PALS-LIST,paldb,Pals list,https://paldb.cc/en/Pals,index,2026-07-15T21:40:00Z,Hermes browser,yes,paldb-pals-v1,"299 Pals with WS icons, elements, filters"

@@ -75,15 +75,13 @@ def _youtube_metadata(args):
 
 def _youtube_transcript(args):
     client = _youtube_client_from_args(args)
-    bundle = client.fetch(args.video_id)
+    bundle = client.fetch_transcript_only(args.video_id)
     payload = {
         "status": bundle.status,
         "video_id": bundle.video_id,
         "transcript": bundle.transcript.to_dict() if bundle.transcript else None,
         "provenance": bundle.provenance.to_dict(),
         "artifacts": {
-            "metadata_path": bundle.metadata_path,
-            "metadata_raw_path": bundle.metadata_raw_path,
             "transcript_raw_path": bundle.transcript_raw_path,
             "transcript_normalized_path": bundle.transcript_normalized_path,
             "provenance_path": bundle.provenance_path,

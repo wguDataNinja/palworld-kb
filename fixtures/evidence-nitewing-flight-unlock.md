@@ -29,28 +29,46 @@ For the gating fact (flight requires saddle at Technology Level 15), the stronge
 **wiki.gg Nitewing Saddle page** — Required Level 15, Point Cost 2, craftable at Pal Gear Workbench.
 [View page](https://palworld.wiki.gg/wiki/Nitewing_Saddle)
 
+**Canonical owner:** `PW-ENT-ITEM-nitewing-saddle` (the saddle entity owns the technology level, point cost, and recipe)
+
 This is supported by:
 - **PalDB Nitewing Saddle**: Technology 15, code SkillUnlock_HawkBird
 - **wiki.gg Rideable Pals**: "Nitewing is the first Flying Mount available to the Player, with the Technology for its required Pal Gear unlocked at Level 15"
 - **Game8 Nitewing Saddle**: Unlocks at level 15, 2 Technology Points, Pal Gear Workbench
-- **YouTube (RageGamingVideos)**: Timestamped transcript corroborates Level 15
+- **YouTube (RageGamingVideos)**: Timestamped transcript corroborates Level 15 (corroborating advice only — not primary fact evidence)
 
 ## Evidence Summary
 
+### Canonical ownership chain
+
+```
+PW-ENT-PAL-nitewing (Nitewing)
+  → mount: requires PW-ENT-ITEM-nitewing-saddle
+  → partner_skill: Travel Companion (enables flying)
+  
+PW-ENT-ITEM-nitewing-saddle (Nitewing Saddle)
+  → technology: Level 15, 2 Technology Points
+  → crafting: Pal Gear Workbench
+  → recipe: Leather 20, Cloth 10, Ingot 15, Fiber 20, Paldium Fragment 20
+  
+PW-MECH-mount-mechanics (Mount Mechanics)
+  → general rule: rideable Pal requires its saddle/gear to be crafted
+```
+
 ### Canonical/reference candidates (multi-source, structured data)
 
-| Claim | Sources | Agreement |
-|-------|---------|-----------|
-| Nitewing is a flyable mount | wiki.gg, PalDB, Game8, YouTube | All agree |
-| Partner Skill: Travel Companion | wiki.gg, PalDB, Game8 | All agree |
-| Nitewing Saddle required | wiki.gg, PalDB, Game8, YouTube | All agree |
-| Saddle at Technology Level 15 | wiki.gg, PalDB, Game8, YouTube | All agree |
-| Costs 2 Technology Points | wiki.gg, PalDB, Game8 | All agree |
-| Crafted at Pal Gear Workbench | wiki.gg, PalDB, Game8 | All agree |
-| Materials: Leather 20, Cloth 10, Ingot 15, Fiber 20, Paldium Fragment 20 | wiki.gg, PalDB, Game8 | All agree |
-| Internal code: HawkBird | PalDB | Single source (structured database) |
-| Saddle tech ID: SkillUnlock_HawkBird | PalDB | Single source (structured database) |
-| Nitewing is the slowest flying Pal | wiki.gg | Single wiki claim |
+| Claim | Canonical owner | Sources | Agreement |
+|-------|----------------|---------|-----------|
+| Nitewing is a flyable mount | PW-ENT-PAL-nitewing | wiki.gg, PalDB, Game8, YouTube | All agree |
+| Partner Skill: Travel Companion | PW-ENT-PAL-nitewing | wiki.gg, PalDB, Game8 | All agree |
+| Nitewing Saddle required | PW-ENT-ITEM-nitewing-saddle | wiki.gg, PalDB, Game8, YouTube | All agree |
+| Saddle at Technology Level 15 | PW-ENT-ITEM-nitewing-saddle | wiki.gg, PalDB, Game8, YouTube | All agree |
+| Costs 2 Technology Points | PW-ENT-ITEM-nitewing-saddle | wiki.gg, PalDB, Game8 | All agree |
+| Crafted at Pal Gear Workbench | PW-ENT-ITEM-nitewing-saddle | wiki.gg, PalDB, Game8 | All agree |
+| Materials: Leather 20, Cloth 10, Ingot 15, Fiber 20, Paldium Fragment 20 | PW-ENT-ITEM-nitewing-saddle | wiki.gg, PalDB, Game8 | All agree |
+| Internal code: HawkBird | PW-ENT-PAL-nitewing | PalDB | Single source |
+| Saddle tech ID: SkillUnlock_HawkBird | PW-ENT-ITEM-nitewing-saddle | PalDB | Single source |
+| Nitewing is the slowest flying Pal | PW-ENT-PAL-nitewing | wiki.gg | Single wiki claim |
 
 ### Guide evidence
 

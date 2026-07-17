@@ -1,0 +1,160 @@
+canonical_name: Tombat
+elements:
+- Dark
+entity_id: PW-ENT-PAL-tombat
+evidence:
+  attack:
+    raw_value: 95
+    revision_id: 36322
+    source_label: attack
+    source_page: Tombat
+  defense:
+    raw_value: 80
+    revision_id: 36322
+    source_label: defense
+    source_page: Tombat
+  elements:
+    raw_value:
+    - Dark
+    revision_id: 36322
+    source_label: elements
+    source_page: Tombat
+  hp:
+    raw_value: 95
+    revision_id: 36322
+    source_label: hp
+    source_page: Tombat
+  nocturnal:
+    raw_value: true
+    revision_id: 36322
+    source_label: nocturnal
+    source_page: Tombat
+  paldeck_number:
+    raw_value: '52'
+    revision_id: 36322
+    source_label: paldeck_number
+    source_page: Tombat
+  partner_skill_description:
+    raw_value: When activated, uses ultrasonic waves to detect the location of nearby
+      Pals .
+    revision_id: 36322
+    source_label: partner_skill_description
+    source_page: Tombat
+  partner_skill_name:
+    raw_value: Ultrasonic Sensor
+    revision_id: 36322
+    source_label: partner_skill_name
+    source_page: Tombat
+  ride_sprint_speed:
+    raw_value: 550
+    revision_id: 36322
+    source_label: ride_sprint_speed
+    source_page: Tombat
+  run_speed:
+    raw_value: 400
+    revision_id: 36322
+    source_label: run_speed
+    source_page: Tombat
+  sell_price:
+    raw_value: 381
+    revision_id: 36322
+    source_label: sell_price
+    source_page: Tombat
+  size:
+    raw_value: Medium
+    revision_id: 36322
+    source_label: size
+    source_page: Tombat
+  stamina:
+    raw_value: 100
+    revision_id: 36322
+    source_label: stamina
+    source_page: Tombat
+  walk_speed:
+    raw_value: 140
+    revision_id: 36322
+    source_label: walk_speed
+    source_page: Tombat
+  work_suitability:
+    raw_value:
+    - &id001
+      level: 0
+      type: Kindling
+    - &id002
+      level: 0
+      type: Watering
+    - &id003
+      level: 0
+      type: Planting
+    - &id004
+      level: 0
+      type: Generating Electricity
+    - &id005
+      level: 0
+      type: Handiwork
+    - &id006
+      level: 2
+      type: Gathering
+    - &id007
+      level: 0
+      type: Lumbering
+    - &id008
+      level: 3
+      type: Mining
+    - &id009
+      level: 0
+      type: Medicine Production
+    - &id010
+      level: 0
+      type: Cooling
+    - &id011
+      level: 2
+      type: Transporting
+    - &id012
+      level: 0
+      type: Farming
+    revision_id: 36322
+    source_label: work_suitability
+    source_page: Tombat
+field_status:
+  elements: populated
+  paldeck_number: populated
+  stats.attack: populated
+  stats.defense: populated
+  stats.hp: populated
+  stats.ride_sprint_speed: populated
+  stats.run_speed: populated
+  stats.stamina: populated
+  stats.walk_speed: populated
+  work_suitability: populated
+movement:
+  ride_sprint_speed: 550
+  run_speed: 400
+  stamina: 100
+  walk_speed: 140
+paldeck_number: '52'
+parse_warnings: []
+source_document:
+  page_id: 711
+  page_title: Tombat
+  retrieved_at: '2026-07-17T06:02:10.627944Z'
+  revision_id: 36322
+  url: https://palworld.wiki.gg/wiki/Tombat
+stats:
+  attack: 95
+  defense: 80
+  hp: 95
+unmapped_source_fields: []
+work_suitability:
+- *id001
+- *id002
+- *id003
+- *id004
+- *id005
+- *id006
+- *id007
+- *id008
+- *id009
+- *id010
+- *id011
+- *id012

@@ -1,0 +1,40 @@
+# PalDB - Vanwyrm
+URL: https://paldb.cc/en/Vanwyrm
+Retrieved: 2026-07-15
+
+Vanwyrm #64 | Fire + Dark | Partner Skill: Aerial Marauder Lv.1
+Tech: 21 | WS: Kindling Lv2, Transporting Lv3 | Food: 10 slots
+Code: BirdDragon | Egg: Large Scorching Egg | Gold: 1464
+
+Stats: Size=L, Rarity=5, HP=90, Food=340, ATK=115, DEF=90
+  Melee=100, WorkSpeed=100, Support=100, CaptureRate=1, Male=50%
+  CombiRank=1650, DupPriority=165000
+
+Movement: SlowWalk=100, Walk=350, Run=700, RideSprint=850
+  Transport=475, Swim=700, Stamina=150
+
+L80: HP 4500-5580, ATK 790-997, DEF 590-752
+
+Internal: Tribe/BPClass=BirdDragon, Zukan=64, Element1=Fire, Element2=Dark
+  Genus=Bird, Nocturnal=1
+  Friendship: HP=4.5, ATK=1.9, DEF=2.9
+  AI=Warlike, BGM=Cool, BioGrade=5
+
+Skills:
+  Lv1  Air Cannon    (Neutral, CT2, Power 40)
+  Lv7  Ignis Blast   (Fire, CT2, Power 40, Burn 50)
+  Lv15 Spirit Fire   (Fire, CT4, Power 80, Burn 100)
+  Lv22 Ignis Breath  (Fire, CT8, Power 160, Burn 100)
+  Lv26 Flame Breath  (Fire, CT12, Power 200, Burn 100) - exclusive
+  Lv30 Nightmare Ball(Dark, CT16, Power 300, Blind 65)
+  Lv40 Fire Ball     (Fire, CT30, Power 600, Burn 100)
+  Lv50 Dark Laser    (Dark, CT20, Power 450, Blind 100)
+  Lv70 Dark Whisp    (Dark, CT30, Power 600, Blind 100)
+
+Drops: Bone 1-2 (100%), Ruby 1-2 (1%), Gold Coin 10-40 (10%)
+
+Partner scaling: Lv1-5: 20/22/26/32/40 weak-point damage %
+
+Habitat: Day/Night 545 spawns each + multiple zone spawners
+  Volcanic Cavern, yellow_F_BirdDragons, orange_F/G, etc.
+  Also from eggs in multiple egg-grade zones

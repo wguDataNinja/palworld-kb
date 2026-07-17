@@ -1,0 +1,154 @@
+# Creator Concepts Inventory
+# Study: youtube-advice-simulation (2026-07-16)
+# Status: study-only — not schema authority
+
+# Concepts are ordered by observed frequency and structural significance.
+
+- phrase: "early game"
+  normalized_spelling: early game
+  occurrences: 22
+  videos: [lbdRYOk37hc, iM8Z05uoW08, 6ZZE-0FiCg8, Ntf0K6RF7Tw]
+  creators: [RageGamingVideos, The Pal Professor]
+  contexts:
+    - "for early game at least"
+    - "early game ground mount"
+    - "early game areas"
+    - "early game experience"
+    - "your early game"
+  candidate_concept: player_stage
+  derivable_from_facts: partially — correlates with Player Level 1-20 and Level 15 tech gate, but includes experiential/psychological aspects
+  promotion_status: recurring
+  notes: "22 occurrences across 4 of 5 videos. Appears to correlate with level range but includes non-level concepts (first base, game knowledge, resource availability). Too consistent to ignore. Recommend monitoring across 20+ transcripts."
+
+- phrase: "work suit"
+  normalized_spelling: Work Suitability
+  occurrences: 29
+  videos: [6ZZE-0FiCg8, Fzv4M8ArNEc, Ntf0K6RF7Tw, iM8Z05uoW08]
+  creators: [RageGamingVideos, The Pal Professor, Chaos Bear Gaming]
+  contexts:
+    - "great early work suitability pals"
+    - "work suit levels"
+    - "level three mining"
+  candidate_concept: Work Suitability (already canonical)
+  derivable_from_facts: fully — Work Suitability is an established game mechanic
+  promotion_status: review-candidate
+  notes: "Creator shorthand for the canonical Work Suitability mechanic. Used ~60% of the time vs formal 'work suitability' ~40%. Recommend adding 'work suit' as a known shorthand alias. Already representable in KB via the Work Suitability entity."
+
+- phrase: "base Pals"
+  normalized_spelling: base Pals
+  occurrences: 15
+  videos: [6ZZE-0FiCg8, iM8Z05uoW08, Ntf0K6RF7Tw]
+  creators: [RageGamingVideos, The Pal Professor]
+  contexts:
+    - "powerful base pal"
+    - "base pals themselves"
+    - "good early base location"
+  candidate_concept: pal_category
+  derivable_from_facts: not-derived — no game system defines a "base Pal" category
+  promotion_status: observed
+  notes: "Community category, not a game system. Creators use 'base Pals' to mean Pals assigned to base tasks (as opposed to combat/mount Pals). Could be derived from Work Suitability — Pals with gathering/mining/planting are 'base Pals'. Recommend not adding as schema field; may be derived from WS data."
+
+- phrase: "worth rushing"
+  normalized_spelling: worth rushing
+  occurrences: 5
+  videos: [lbdRYOk37hc, iM8Z05uoW08, Fzv4M8ArNEc]
+  creators: [RageGamingVideos, Chaos Bear Gaming]
+  contexts:
+    - "worth rushing"
+    - "worth knowing about"
+    - "worth noting"
+  candidate_concept: value_judgment
+  derivable_from_facts: not-derived
+  promotion_status: observed
+  notes: "Value judgment marker. Creator considers the effort-to-reward ratio favorable. Cannot be derived from facts alone. Keep as raw language; do not model as schema field."
+
+- phrase: "best for"
+  normalized_spelling: best for
+  occurrences: 7
+  videos: [lbdRYOk37hc, iM8Z05uoW08, 6ZZE-0FiCg8]
+  creators: [RageGamingVideos]
+  contexts:
+    - "best friend for survival"
+    - "best options"
+    - "best base pal"
+  candidate_concept: goal_relative_ranking
+  derivable_from_facts: partially — factual comparison data could determine optimal choices for defined goals
+  promotion_status: recurring
+  notes: "Goal-relative ranking ('best for X') appears in recommendations. Could eventually be modeled as 'Pal X is optimal for goal Y at stage Z'. Recommend monitoring across 20+ transcripts before schema commitment."
+
+- phrase: "first priority"
+  normalized_spelling: first priority
+  occurrences: 3
+  videos: [iM8Z05uoW08, lbdRYOk37hc]
+  creators: [RageGamingVideos]
+  contexts:
+    - "first priority"
+    - "your third priority"
+  candidate_concept: priority_ranking
+  derivable_from_facts: not-derived
+  promotion_status: observed
+  notes: "Priority ranking is creator judgment about relative importance. Cannot be derived from facts. May warrant a priority_rank field on advice records."
+
+- phrase: "as soon as possible"
+  normalized_spelling: as soon as possible
+  occurrences: 4
+  videos: [lbdRYOk37hc, iM8Z05uoW08]
+  creators: [RageGamingVideos]
+  contexts:
+    - "get a flying pal mount online as soon as possible"
+    - "as soon as you start"
+  candidate_concept: urgency_marker
+  derivable_from_facts: not-derived
+  promotion_status: observed
+  notes: "Urgency marker. Communicates that delaying the action has a meaningful cost. Cannot be derived from facts. Keep as raw language."
+
+- phrase: "from my tests"
+  normalized_spelling: from my tests
+  occurrences: 2
+  videos: [Ntf0K6RF7Tw]
+  creators: [The Pal Professor]
+  contexts:
+    - "from my tests"
+    - "I was testing it"
+  candidate_concept: evidence_claim
+  derivable_from_facts: not-derived
+  promotion_status: observed
+  notes: "Signals that the claim is based on personal testing rather than official data. Influences confidence assessment. Only 1 creator uses this. Monitor for cross-creator adoption."
+
+- phrase: "rainbow passives"
+  normalized_spelling: rainbow passives
+  occurrences: 3
+  videos: [Ntf0K6RF7Tw, Fzv4M8ArNEc]
+  creators: [The Pal Professor, Chaos Bear Gaming]
+  contexts:
+    - "new rainbow passives"
+    - "rainbow passives"
+  candidate_concept: passive_rarity_tier
+  derivable_from_facts: not-derived — community rarity label, not an official game term
+  promotion_status: observed
+  notes: "Community term for top-rarity passive skills. Two creators use it independently, suggesting community adoption. Keep as raw language; do not add to canonical glossary yet."
+
+- phrase: "mutation passives"
+  normalized_spelling: mutation passives
+  occurrences: 8
+  videos: [Ntf0K6RF7Tw]
+  creators: [The Pal Professor]
+  contexts:
+    - "mutation passives"
+    - "mutation passives when you are breeding"
+  candidate_concept: passive_acquisition_method
+  derivable_from_facts: not-derived — mechanic is new in 1.0 and not yet KB-documented
+  promotion_status: observed
+  notes: "Pal Professor only. Refers to passives obtained via random breeding mutations. Insufficient cross-creator adoption to model. Keep as creator-specific terminology."
+
+- phrase: "pro tip"
+  normalized_spelling: pro tip
+  occurrences: 3
+  videos: [lbdRYOk37hc, iM8Z05uoW08]
+  creators: [RageGamingVideos]
+  contexts:
+    - "pro tip"
+  candidate_concept: advice_label
+  derivable_from_facts: not-derived
+  promotion_status: observed
+  notes: "Meta-label used by RageGamingVideos to mark a tip as especially useful. Single-creator, no structural value. Keep as raw language."

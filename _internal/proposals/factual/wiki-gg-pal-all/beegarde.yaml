@@ -1,0 +1,160 @@
+canonical_name: Beegarde
+elements:
+- Grass
+entity_id: PW-ENT-PAL-beegarde
+evidence:
+  attack:
+    raw_value: 90
+    revision_id: 36351
+    source_label: attack
+    source_page: Beegarde
+  defense:
+    raw_value: 90
+    revision_id: 36351
+    source_label: defense
+    source_page: Beegarde
+  elements:
+    raw_value:
+    - Grass
+    revision_id: 36351
+    source_label: elements
+    source_page: Beegarde
+  hp:
+    raw_value: 80
+    revision_id: 36351
+    source_label: hp
+    source_page: Beegarde
+  nocturnal:
+    raw_value: false
+    revision_id: 36351
+    source_label: nocturnal
+    source_page: Beegarde
+  paldeck_number:
+    raw_value: '67'
+    revision_id: 36351
+    source_label: paldeck_number
+    source_page: Beegarde
+  partner_skill_description:
+    raw_value: Sometimes drops Honey when assigned to the ranch. While in team, Elizabee's
+      stats will be increased.
+    revision_id: 36351
+    source_label: partner_skill_description
+    source_page: Beegarde
+  partner_skill_name:
+    raw_value: Worker Bee
+    revision_id: 36351
+    source_label: partner_skill_name
+    source_page: Beegarde
+  ride_sprint_speed:
+    raw_value: 550
+    revision_id: 36351
+    source_label: ride_sprint_speed
+    source_page: Beegarde
+  run_speed:
+    raw_value: 450
+    revision_id: 36351
+    source_label: run_speed
+    source_page: Beegarde
+  sell_price:
+    raw_value: 188
+    revision_id: 36351
+    source_label: sell_price
+    source_page: Beegarde
+  size:
+    raw_value: Medium
+    revision_id: 36351
+    source_label: size
+    source_page: Beegarde
+  stamina:
+    raw_value: 100
+    revision_id: 36351
+    source_label: stamina
+    source_page: Beegarde
+  walk_speed:
+    raw_value: 250
+    revision_id: 36351
+    source_label: walk_speed
+    source_page: Beegarde
+  work_suitability:
+    raw_value:
+    - &id001
+      level: 0
+      type: Kindling
+    - &id002
+      level: 0
+      type: Watering
+    - &id003
+      level: 2
+      type: Planting
+    - &id004
+      level: 0
+      type: Generating Electricity
+    - &id005
+      level: 2
+      type: Handiwork
+    - &id006
+      level: 3
+      type: Gathering
+    - &id007
+      level: 2
+      type: Lumbering
+    - &id008
+      level: 0
+      type: Mining
+    - &id009
+      level: 2
+      type: Medicine Production
+    - &id010
+      level: 0
+      type: Cooling
+    - &id011
+      level: 2
+      type: Transporting
+    - &id012
+      level: 3
+      type: Farming
+    revision_id: 36351
+    source_label: work_suitability
+    source_page: Beegarde
+field_status:
+  elements: populated
+  paldeck_number: populated
+  stats.attack: populated
+  stats.defense: populated
+  stats.hp: populated
+  stats.ride_sprint_speed: populated
+  stats.run_speed: populated
+  stats.stamina: populated
+  stats.walk_speed: populated
+  work_suitability: populated
+movement:
+  ride_sprint_speed: 550
+  run_speed: 450
+  stamina: 100
+  walk_speed: 250
+paldeck_number: '67'
+parse_warnings: []
+source_document:
+  page_id: 515
+  page_title: Beegarde
+  retrieved_at: '2026-07-17T06:01:56.137227Z'
+  revision_id: 36351
+  url: https://palworld.wiki.gg/wiki/Beegarde
+stats:
+  attack: 90
+  defense: 90
+  hp: 80
+unmapped_source_fields: []
+work_suitability:
+- *id001
+- *id002
+- *id003
+- *id004
+- *id005
+- *id006
+- *id007
+- *id008
+- *id009
+- *id010
+- *id011
+- *id012

@@ -1,0 +1,164 @@
+canonical_name: Reindrix
+elements:
+- Ice
+entity_id: PW-ENT-PAL-reindrix
+evidence:
+  attack:
+    raw_value: 85
+    revision_id: 36338
+    source_label: attack
+    source_page: Reindrix
+  defense:
+    raw_value: 110
+    revision_id: 36338
+    source_label: defense
+    source_page: Reindrix
+  elements:
+    raw_value:
+    - Ice
+    revision_id: 36338
+    source_label: elements
+    source_page: Reindrix
+  hp:
+    raw_value: 100
+    revision_id: 36338
+    source_label: hp
+    source_page: Reindrix
+  nocturnal:
+    raw_value: false
+    revision_id: 36338
+    source_label: nocturnal
+    source_page: Reindrix
+  paldeck_number:
+    raw_value: '101'
+    revision_id: 36338
+    source_label: paldeck_number
+    source_page: Reindrix
+  partner_skill_description:
+    raw_value: Can be ridden . Keeps the rider cool in hot environments.
+    revision_id: 36338
+    source_label: partner_skill_description
+    source_page: Reindrix
+  partner_skill_name:
+    raw_value: Cool Body
+    revision_id: 36338
+    source_label: partner_skill_name
+    source_page: Reindrix
+  required_gear:
+    raw_value: Reindrix Saddle
+    revision_id: 36338
+    source_label: required_gear
+    source_page: Reindrix
+  ride_sprint_speed:
+    raw_value: 1070
+    revision_id: 36338
+    source_label: ride_sprint_speed
+    source_page: Reindrix
+  run_speed:
+    raw_value: 700
+    revision_id: 36338
+    source_label: run_speed
+    source_page: Reindrix
+  sell_price:
+    raw_value: 280
+    revision_id: 36338
+    source_label: sell_price
+    source_page: Reindrix
+  size:
+    raw_value: Medium
+    revision_id: 36338
+    source_label: size
+    source_page: Reindrix
+  stamina:
+    raw_value: 140
+    revision_id: 36338
+    source_label: stamina
+    source_page: Reindrix
+  walk_speed:
+    raw_value: 70
+    revision_id: 36338
+    source_label: walk_speed
+    source_page: Reindrix
+  work_suitability:
+    raw_value:
+    - &id001
+      level: 0
+      type: Kindling
+    - &id002
+      level: 0
+      type: Watering
+    - &id003
+      level: 0
+      type: Planting
+    - &id004
+      level: 0
+      type: Generating Electricity
+    - &id005
+      level: 0
+      type: Handiwork
+    - &id006
+      level: 0
+      type: Gathering
+    - &id007
+      level: 3
+      type: Lumbering
+    - &id008
+      level: 0
+      type: Mining
+    - &id009
+      level: 0
+      type: Medicine Production
+    - &id010
+      level: 3
+      type: Cooling
+    - &id011
+      level: 0
+      type: Transporting
+    - &id012
+      level: 0
+      type: Farming
+    revision_id: 36338
+    source_label: work_suitability
+    source_page: Reindrix
+field_status:
+  elements: populated
+  paldeck_number: populated
+  stats.attack: populated
+  stats.defense: populated
+  stats.hp: populated
+  stats.ride_sprint_speed: populated
+  stats.run_speed: populated
+  stats.stamina: populated
+  stats.walk_speed: populated
+  work_suitability: populated
+movement:
+  ride_sprint_speed: 1070
+  run_speed: 700
+  stamina: 140
+  walk_speed: 70
+paldeck_number: '101'
+parse_warnings: []
+source_document:
+  page_id: 740
+  page_title: Reindrix
+  retrieved_at: '2026-07-17T06:02:03.859880Z'
+  revision_id: 36338
+  url: https://palworld.wiki.gg/wiki/Reindrix
+stats:
+  attack: 85
+  defense: 110
+  hp: 100
+unmapped_source_fields: []
+work_suitability:
+- *id001
+- *id002
+- *id003
+- *id004
+- *id005
+- *id006
+- *id007
+- *id008
+- *id009
+- *id010
+- *id011
+- *id012

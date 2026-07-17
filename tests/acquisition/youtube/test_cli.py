@@ -95,6 +95,57 @@ class FakeClient:
             transcript_status="ok" if transcript is not None else "not_requested",
         )
 
+    def fetch_transcript_only(self, video_id):
+        transcript = YouTubeTranscript(
+            video_id=video_id,
+            title="Guide",
+            channel="RageGamingVideos",
+            channel_title="RageGamingVideos",
+            channel_id="UC123",
+            published_at="",
+            canonical_url=f"https://www.youtube.com/watch?v={video_id}",
+            url=f"https://www.youtube.com/watch?v={video_id}",
+            source_url=f"https://www.youtube.com/watch?v={video_id}",
+            language="en",
+            transcript_type="auto_generated",
+            fetched_at="2026-07-13T00:00:00Z",
+            segments=[
+                YouTubeTranscriptSegment(
+                    index=0,
+                    text="Nitewing is the earliest accessible flyer.",
+                    start_seconds=349.0,
+                    end_seconds=351.0,
+                    duration_seconds=2.0,
+                )
+            ],
+        )
+        transcript_path = str(Path(self.output_dir) / video_id / "normalized.json")
+        provenance = YouTubeProvenance(
+            video_id=video_id,
+            source_url=f"https://www.youtube.com/watch?v={video_id}",
+            retrieval_timestamp="2026-07-13T00:00:00Z",
+            provider="youtube_transcript_api",
+            acquisition_method="youtube_transcript_api.fetch",
+            metadata_status="not_attempted",
+            transcript_status="ok",
+        )
+        return YouTubeArtifactBundle(
+            video_id=video_id,
+            output_dir=self.output_dir,
+            metadata=None,
+            transcript=transcript,
+            provenance=provenance,
+            metadata_path="",
+            metadata_raw_path="",
+            transcript_raw_path=str(Path(self.output_dir) / video_id / "raw.json"),
+            transcript_normalized_path=transcript_path,
+            provenance_path=str(Path(self.output_dir) / video_id / "provenance.json"),
+            summary_path=str(Path(self.output_dir) / video_id / "_fetch_summary.json"),
+            status="ok",
+            metadata_status="not_attempted",
+            transcript_status="ok",
+        )
+
 
 class TestYouTubeCLI(unittest.TestCase):
     def _run(self, argv):

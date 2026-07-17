@@ -1,0 +1,164 @@
+canonical_name: Fenglope
+elements:
+- Neutral
+entity_id: PW-ENT-PAL-fenglope
+evidence:
+  attack:
+    raw_value: 110
+    revision_id: 36332
+    source_label: attack
+    source_page: Fenglope
+  defense:
+    raw_value: 90
+    revision_id: 36332
+    source_label: defense
+    source_page: Fenglope
+  elements:
+    raw_value:
+    - Neutral
+    revision_id: 36332
+    source_label: elements
+    source_page: Fenglope
+  hp:
+    raw_value: 110
+    revision_id: 36332
+    source_label: hp
+    source_page: Fenglope
+  nocturnal:
+    raw_value: false
+    revision_id: 36332
+    source_label: nocturnal
+    source_page: Fenglope
+  paldeck_number:
+    raw_value: '83'
+    revision_id: 36332
+    source_label: paldeck_number
+    source_page: Fenglope
+  partner_skill_description:
+    raw_value: Can be ridden. Can double jump while mounted.
+    revision_id: 36332
+    source_label: partner_skill_description
+    source_page: Fenglope
+  partner_skill_name:
+    raw_value: Wind and Clouds
+    revision_id: 36332
+    source_label: partner_skill_name
+    source_page: Fenglope
+  required_gear:
+    raw_value: Fenglope Saddle
+    revision_id: 36332
+    source_label: required_gear
+    source_page: Fenglope
+  ride_sprint_speed:
+    raw_value: 1050
+    revision_id: 36332
+    source_label: ride_sprint_speed
+    source_page: Fenglope
+  run_speed:
+    raw_value: 750
+    revision_id: 36332
+    source_label: run_speed
+    source_page: Fenglope
+  sell_price:
+    raw_value: 225
+    revision_id: 36332
+    source_label: sell_price
+    source_page: Fenglope
+  size:
+    raw_value: Small
+    revision_id: 36332
+    source_label: size
+    source_page: Fenglope
+  stamina:
+    raw_value: 140
+    revision_id: 36332
+    source_label: stamina
+    source_page: Fenglope
+  walk_speed:
+    raw_value: 100
+    revision_id: 36332
+    source_label: walk_speed
+    source_page: Fenglope
+  work_suitability:
+    raw_value:
+    - &id001
+      level: 0
+      type: Kindling
+    - &id002
+      level: 0
+      type: Watering
+    - &id003
+      level: 0
+      type: Planting
+    - &id004
+      level: 0
+      type: Generating Electricity
+    - &id005
+      level: 0
+      type: Handiwork
+    - &id006
+      level: 0
+      type: Gathering
+    - &id007
+      level: 3
+      type: Lumbering
+    - &id008
+      level: 0
+      type: Mining
+    - &id009
+      level: 0
+      type: Medicine Production
+    - &id010
+      level: 0
+      type: Cooling
+    - &id011
+      level: 0
+      type: Transporting
+    - &id012
+      level: 0
+      type: Farming
+    revision_id: 36332
+    source_label: work_suitability
+    source_page: Fenglope
+field_status:
+  elements: populated
+  paldeck_number: populated
+  stats.attack: populated
+  stats.defense: populated
+  stats.hp: populated
+  stats.ride_sprint_speed: populated
+  stats.run_speed: populated
+  stats.stamina: populated
+  stats.walk_speed: populated
+  work_suitability: populated
+movement:
+  ride_sprint_speed: 1050
+  run_speed: 750
+  stamina: 140
+  walk_speed: 100
+paldeck_number: '83'
+parse_warnings: []
+source_document:
+  page_id: 76
+  page_title: Fenglope
+  retrieved_at: '2026-07-17T05:30:59.242114Z'
+  revision_id: 36332
+  url: https://palworld.wiki.gg/wiki/Fenglope
+stats:
+  attack: 110
+  defense: 90
+  hp: 110
+unmapped_source_fields: []
+work_suitability:
+- *id001
+- *id002
+- *id003
+- *id004
+- *id005
+- *id006
+- *id007
+- *id008
+- *id009
+- *id010
+- *id011
+- *id012

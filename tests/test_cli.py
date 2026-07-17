@@ -71,7 +71,7 @@ class TestCLI(unittest.TestCase):
         self.assertEqual(result["result"]["match_type"], "canonical_exact")
         self.assertEqual(result["result"]["entity_id"], "PW-ENT-PAL-nitewing")
 
-    def test_resolve_nightwing(self):
+    def test_resolve_nightwing_unresolved(self):
         proc = run_cli({
             "contract_version": "palworld.cli.v1",
             "request_id": "req_test",
@@ -81,8 +81,7 @@ class TestCLI(unittest.TestCase):
         self.assertEqual(proc.returncode, 0)
         result = json.loads(proc.stdout)
         self.assertEqual(result["status"], "ok")
-        self.assertEqual(result["result"]["match_type"], "exact_alias")
-        self.assertEqual(result["result"]["entity_id"], "PW-ENT-PAL-nitewing")
+        self.assertEqual(result["result"]["match_type"], "unresolved")
 
     def test_resolve_unresolved(self):
         proc = run_cli({

@@ -7,7 +7,7 @@ entities:
     type: pal
     path: pals/nitewing.md
     tags: [pal, flying, early-game]
-    game_version: "0.x.x"
+    game_version: "1.0"
     status: needs-verification
     record_depth: 2
 
@@ -35,6 +35,15 @@ entities:
     path: pals/ragnahawk.md
     tags: [pal, flying, late-game]
     game_version: "0.x.x"
+    status: needs-verification
+    record_depth: 2
+
+  - id: PW-ENT-ITEM-nitewing-saddle
+    title: "Nitewing Saddle"
+    type: item
+    path: items/nitewing-saddle.md
+    tags: [item, saddle, pal-gear]
+    game_version: "1.0"
     status: needs-verification
     record_depth: 2
 

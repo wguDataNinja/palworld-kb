@@ -1,0 +1,165 @@
+canonical_name: Eikthyrdeer
+elements:
+- Neutral
+entity_id: PW-ENT-PAL-eikthyrdeer
+evidence:
+  attack:
+    raw_value: 80
+    revision_id: 35983
+    source_label: attack
+    source_page: Eikthyrdeer
+  defense:
+    raw_value: 80
+    revision_id: 35983
+    source_label: defense
+    source_page: Eikthyrdeer
+  elements:
+    raw_value:
+    - Neutral
+    revision_id: 35983
+    source_label: elements
+    source_page: Eikthyrdeer
+  hp:
+    raw_value: 95
+    revision_id: 35983
+    source_label: hp
+    source_page: Eikthyrdeer
+  nocturnal:
+    raw_value: false
+    revision_id: 35983
+    source_label: nocturnal
+    source_page: Eikthyrdeer
+  paldeck_number:
+    raw_value: '32'
+    revision_id: 35983
+    source_label: paldeck_number
+    source_page: Eikthyrdeer
+  partner_skill_description:
+    raw_value: Can be ridden . Can perform a double jump while mounted. Increases
+      efficiency of cutting trees.
+    revision_id: 35983
+    source_label: partner_skill_description
+    source_page: Eikthyrdeer
+  partner_skill_name:
+    raw_value: Guardian of the Forest
+    revision_id: 35983
+    source_label: partner_skill_name
+    source_page: Eikthyrdeer
+  required_gear:
+    raw_value: Eikthyrdeer Saddle
+    revision_id: 35983
+    source_label: required_gear
+    source_page: Eikthyrdeer
+  ride_sprint_speed:
+    raw_value: 900
+    revision_id: 35983
+    source_label: ride_sprint_speed
+    source_page: Eikthyrdeer
+  run_speed:
+    raw_value: 700
+    revision_id: 35983
+    source_label: run_speed
+    source_page: Eikthyrdeer
+  sell_price:
+    raw_value: 262
+    revision_id: 35983
+    source_label: sell_price
+    source_page: Eikthyrdeer
+  size:
+    raw_value: Large
+    revision_id: 35983
+    source_label: size
+    source_page: Eikthyrdeer
+  stamina:
+    raw_value: 100
+    revision_id: 35983
+    source_label: stamina
+    source_page: Eikthyrdeer
+  walk_speed:
+    raw_value: 120
+    revision_id: 35983
+    source_label: walk_speed
+    source_page: Eikthyrdeer
+  work_suitability:
+    raw_value:
+    - &id001
+      level: 0
+      type: Kindling
+    - &id002
+      level: 0
+      type: Watering
+    - &id003
+      level: 0
+      type: Planting
+    - &id004
+      level: 0
+      type: Generating Electricity
+    - &id005
+      level: 0
+      type: Handiwork
+    - &id006
+      level: 0
+      type: Gathering
+    - &id007
+      level: 2
+      type: Lumbering
+    - &id008
+      level: 0
+      type: Mining
+    - &id009
+      level: 0
+      type: Medicine Production
+    - &id010
+      level: 0
+      type: Cooling
+    - &id011
+      level: 0
+      type: Transporting
+    - &id012
+      level: 0
+      type: Farming
+    revision_id: 35983
+    source_label: work_suitability
+    source_page: Eikthyrdeer
+field_status:
+  elements: populated
+  paldeck_number: populated
+  stats.attack: populated
+  stats.defense: populated
+  stats.hp: populated
+  stats.ride_sprint_speed: populated
+  stats.run_speed: populated
+  stats.stamina: populated
+  stats.walk_speed: populated
+  work_suitability: populated
+movement:
+  ride_sprint_speed: 900
+  run_speed: 700
+  stamina: 100
+  walk_speed: 120
+paldeck_number: '32'
+parse_warnings: []
+source_document:
+  page_id: 143
+  page_title: Eikthyrdeer
+  retrieved_at: '2026-07-17T05:30:50.625668Z'
+  revision_id: 35983
+  url: https://palworld.wiki.gg/wiki/Eikthyrdeer
+stats:
+  attack: 80
+  defense: 80
+  hp: 95
+unmapped_source_fields: []
+work_suitability:
+- *id001
+- *id002
+- *id003
+- *id004
+- *id005
+- *id006
+- *id007
+- *id008
+- *id009
+- *id010
+- *id011
+- *id012

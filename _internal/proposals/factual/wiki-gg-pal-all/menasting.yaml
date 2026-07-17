@@ -1,0 +1,162 @@
+canonical_name: Menasting
+elements:
+- Dark
+- Ground
+entity_id: PW-ENT-PAL-menasting
+evidence:
+  attack:
+    raw_value: 100
+    revision_id: 36283
+    source_label: attack
+    source_page: Menasting
+  defense:
+    raw_value: 130
+    revision_id: 36283
+    source_label: defense
+    source_page: Menasting
+  elements:
+    raw_value:
+    - Dark
+    - Ground
+    revision_id: 36283
+    source_label: elements
+    source_page: Menasting
+  hp:
+    raw_value: 100
+    revision_id: 36283
+    source_label: hp
+    source_page: Menasting
+  nocturnal:
+    raw_value: true
+    revision_id: 36283
+    source_label: nocturnal
+    source_page: Menasting
+  paldeck_number:
+    raw_value: '99'
+    revision_id: 36283
+    source_label: paldeck_number
+    source_page: Menasting
+  partner_skill_description:
+    raw_value: While fighting together, increases the player's defense and Electric
+      Pals drop more items when defeated.
+    revision_id: 36283
+    source_label: partner_skill_description
+    source_page: Menasting
+  partner_skill_name:
+    raw_value: Steel Scorpion
+    revision_id: 36283
+    source_label: partner_skill_name
+    source_page: Menasting
+  ride_sprint_speed:
+    raw_value: 1200
+    revision_id: 36283
+    source_label: ride_sprint_speed
+    source_page: Menasting
+  run_speed:
+    raw_value: 1000
+    revision_id: 36283
+    source_label: run_speed
+    source_page: Menasting
+  sell_price:
+    raw_value: 705
+    revision_id: 36283
+    source_label: sell_price
+    source_page: Menasting
+  size:
+    raw_value: Large
+    revision_id: 36283
+    source_label: size
+    source_page: Menasting
+  stamina:
+    raw_value: 100
+    revision_id: 36283
+    source_label: stamina
+    source_page: Menasting
+  walk_speed:
+    raw_value: 200
+    revision_id: 36283
+    source_label: walk_speed
+    source_page: Menasting
+  work_suitability:
+    raw_value:
+    - &id001
+      level: 0
+      type: Kindling
+    - &id002
+      level: 0
+      type: Watering
+    - &id003
+      level: 0
+      type: Planting
+    - &id004
+      level: 0
+      type: Generating Electricity
+    - &id005
+      level: 0
+      type: Handiwork
+    - &id006
+      level: 0
+      type: Gathering
+    - &id007
+      level: 3
+      type: Lumbering
+    - &id008
+      level: 5
+      type: Mining
+    - &id009
+      level: 0
+      type: Medicine Production
+    - &id010
+      level: 0
+      type: Cooling
+    - &id011
+      level: 0
+      type: Transporting
+    - &id012
+      level: 0
+      type: Farming
+    revision_id: 36283
+    source_label: work_suitability
+    source_page: Menasting
+field_status:
+  elements: populated
+  paldeck_number: populated
+  stats.attack: populated
+  stats.defense: populated
+  stats.hp: populated
+  stats.ride_sprint_speed: populated
+  stats.run_speed: populated
+  stats.stamina: populated
+  stats.walk_speed: populated
+  work_suitability: populated
+movement:
+  ride_sprint_speed: 1200
+  run_speed: 1000
+  stamina: 100
+  walk_speed: 200
+paldeck_number: '99'
+parse_warnings: []
+source_document:
+  page_id: 603
+  page_title: Menasting
+  retrieved_at: '2026-07-17T06:02:31.109724Z'
+  revision_id: 36283
+  url: https://palworld.wiki.gg/wiki/Menasting
+stats:
+  attack: 100
+  defense: 130
+  hp: 100
+unmapped_source_fields: []
+work_suitability:
+- *id001
+- *id002
+- *id003
+- *id004
+- *id005
+- *id006
+- *id007
+- *id008
+- *id009
+- *id010
+- *id011
+- *id012

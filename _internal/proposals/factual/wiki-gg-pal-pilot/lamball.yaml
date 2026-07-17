@@ -1,0 +1,117 @@
+canonical_name: Lamball
+elements:
+- Neutral
+entity_id: PW-ENT-PAL-lamball
+evidence:
+  attack:
+    raw_value: 70
+    revision_id: 36203
+    source_label: attack
+    source_page: Lamball
+  defense:
+    raw_value: 70
+    revision_id: 36203
+    source_label: defense
+    source_page: Lamball
+  elements:
+    raw_value:
+    - Neutral
+    revision_id: 36203
+    source_label: elements
+    source_page: Lamball
+  hp:
+    raw_value: 70
+    revision_id: 36203
+    source_label: hp
+    source_page: Lamball
+  nocturnal:
+    raw_value: false
+    revision_id: 36203
+    source_label: nocturnal
+    source_page: Lamball
+  paldeck_number:
+    raw_value: '1'
+    revision_id: 36203
+    source_label: paldeck_number
+    source_page: Lamball
+  partner_skill_name:
+    raw_value: Fluffy Shield
+    revision_id: 36203
+    source_label: partner_skill_name
+    source_page: Lamball
+  ride_sprint_speed:
+    raw_value: 550
+    revision_id: 36203
+    source_label: ride_sprint_speed
+    source_page: Lamball
+  run_speed:
+    raw_value: 400
+    revision_id: 36203
+    source_label: run_speed
+    source_page: Lamball
+  sell_price:
+    raw_value: 100
+    revision_id: 36203
+    source_label: sell_price
+    source_page: Lamball
+  size:
+    raw_value: Extra Small
+    revision_id: 36203
+    source_label: size
+    source_page: Lamball
+  stamina:
+    raw_value: 100
+    revision_id: 36203
+    source_label: stamina
+    source_page: Lamball
+  walk_speed:
+    raw_value: 40
+    revision_id: 36203
+    source_label: walk_speed
+    source_page: Lamball
+field_status:
+  elements: populated
+  paldeck_number: populated
+  stats.attack: populated
+  stats.defense: populated
+  stats.hp: populated
+  stats.ride_sprint_speed: populated
+  stats.run_speed: populated
+  stats.stamina: populated
+  stats.walk_speed: populated
+movement:
+  ride_sprint_speed: 550
+  run_speed: 400
+  stamina: 100
+  walk_speed: 40
+paldeck_number: '1'
+parse_warnings: []
+source_document:
+  page_id: 339
+  page_title: Lamball
+  retrieved_at: '2026-07-17T00:39:52.249923Z'
+  revision_id: 36203
+  url: https://palworld.wiki.gg/wiki/Lamball
+stats:
+  attack: 70
+  defense: 70
+  hp: 70
+unmapped_source_fields:
+- partner_skill_description
+- 'Passives (Passives): This Pal does not possess any particular Natural Passive Skill
+  .'
+- 'ActiveSkillsList (ActiveSkillsList): Lv 1 Roly Poly 40 Lv 7 Air Cannon 40 Lv 15
+  Power Shot 80 Lv 22 Implode 300 Lv 30'
+- 'TrustHP (Trust Health): 5.5 ( 4.8 )'
+- 'TrustAttack (Trust Attack): 3.7'
+- 'TrustDefense (Trust Defense): 3.7'
+- 'SlowWalkSpeed (Slow Walk Speed): 23'
+- 'RidingSwimDashSpeed (Riding Swim Dash Speed): 165'
+- 'SwimSpeed (Swim Speed): 120'
+- 'TransportSpeed (Transporting Speed): 160'
+- 'ExperienceRatio (Experience Ratio): 1.0x  ( 10.0x )'
+- 'MaxHPRate (Max HP Rate): 1.0x'
+- 'ReceiveDamageRate (Receive Damage Rate): 2.0x  ( 0.48x )'
+- 'InflictDamageRate (Inflict Damage Rate): 1.0x'
+- 'CaptureRate (Capture Rate): 1.5x  ( 1.05x )'
+work_suitability: null

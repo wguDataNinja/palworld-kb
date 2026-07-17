@@ -1,0 +1,76 @@
+# Palworld KB — Items Index
+# Generated: 2026-07-16
+# Both cake and Nitewing Saddle predated this index.
+
+entities:
+  - id: PW-ENT-ITEM-cake
+    title: "Cake"
+    aliases: []
+    entity_type: item
+    game_version: unknown
+    status: needs-verification
+    confidence: unverified
+    path: cake.md
+    record_depth: 2
+    tags:
+    - item
+
+  - id: PW-ENT-ITEM-palbox
+    title: "Palbox"
+    aliases: []
+    entity_type: item
+    game_version: unknown
+    status: needs-verification
+    confidence: unverified
+    path: palbox.md
+    record_depth: 2
+    tags:
+    - item
+
+  - id: PW-ENT-ITEM-nitewing-saddle
+    title: "Nitewing Saddle"
+    aliases: []
+    entity_type: item
+    game_version: "1.0"
+    status: needs-verification
+    confidence: source_confirmed
+    path: nitewing-saddle.md
+    record_depth: 2
+    tags:
+    - item
+
+  - id: PW-ENT-ITEM-vanwyrm-saddle
+    title: "Vanwyrm Saddle"
+    aliases: []
+    entity_type: item
+    game_version: "1.0"
+    status: needs-verification
+    confidence: source_confirmed
+    path: vanwyrm-saddle.md
+    record_depth: 2
+    tags:
+    - item
+
+  - id: PW-ENT-ITEM-beakon-saddle
+    title: "Beakon Saddle"
+    aliases: []
+    entity_type: item
+    game_version: "1.0"
+    status: needs-verification
+    confidence: source_confirmed
+    path: beakon-saddle.md
+    record_depth: 2
+    tags:
+    - item
+
+  - id: PW-ENT-ITEM-ragnahawk-saddle
+    title: "Ragnahawk Saddle"
+    aliases: []
+    entity_type: item
+    game_version: "1.0"
+    status: needs-verification
+    confidence: source_confirmed
+    path: ragnahawk-saddle.md
+    record_depth: 2
+    tags:
+    - item

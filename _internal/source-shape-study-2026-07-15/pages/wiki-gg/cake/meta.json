@@ -1,0 +1,84 @@
+{
+  "page_title": "Cake",
+  "page_id": 1143,
+  "url": "https://palworld.wiki.gg/wiki/Cake",
+  "page_type": "item",
+  "retrieved_at": "2026-07-16T02:34:57Z",
+  "content_hash": "7f2eee1169ed5544",
+  "acquisition_method": "MediaWiki API",
+  "api_url": "https://palworld.wiki.gg/api.php?action=parse&page=Cake&format=json&prop=text%7Ccategories%7Clinks%7Ctemplates%7Cimages%7Csections%7Cexternallinks&maxlag=5",
+  "javascript_rendered": false,
+  "sections_count": 8,
+  "sections": [
+    {
+      "level": "2",
+      "title": "Acquisition",
+      "index": "1"
+    },
+    {
+      "level": "3",
+      "title": "Merchants",
+      "index": "2"
+    },
+    {
+      "level": "3",
+      "title": "Enemy Drops",
+      "index": "3"
+    },
+    {
+      "level": "2",
+      "title": "Crafting",
+      "index": "4"
+    },
+    {
+      "level": "3",
+      "title": "Crafted From",
+      "index": "5"
+    },
+    {
+      "level": "2",
+      "title": "Tips and Strategies",
+      "index": "6"
+    },
+    {
+      "level": "2",
+      "title": "Trivia",
+      "index": "7"
+    },
+    {
+      "level": "2",
+      "title": "History",
+      "index": "8"
+    }
+  ],
+  "categories": [
+    "Pages_using_DynamicPageList3_parser_function",
+    "Pages_with_DRUID_infoboxes",
+    "Items",
+    "Consumables",
+    "Foods",
+    "Pages_with_navboxes"
+  ],
+  "templates": [
+    "Item",
+    "R",
+    "ItemRarity",
+    "Item/Technology",
+    "Icon",
+    "Shops",
+    "Drops",
+    "Crafting Recipe",
+    "Navbox Ingredients",
+    "Clear",
+    "Navbox",
+    "Navbox DPL",
+    "Infobox",
+    "Infobox/Hooks",
+    "CargoUtil",
+    "Icon Render",
+    "ArgsUtil",
+    "Navbox/Hooks"
+  ],
+  "images_count": 29,
+  "normalized_length": 5399
+}

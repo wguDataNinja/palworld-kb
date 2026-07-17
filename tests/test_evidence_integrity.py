@@ -186,12 +186,23 @@ class TestEvidenceIntegrity(unittest.TestCase):
         self.assertIn("record_status", na)
         self.assertIn("record_confidence", na)
 
-    def test_cli_unknown_entity(self):
+    def test_cli_indexed_entity_without_record(self):
         proc = run_cli({
             "contract_version": "palworld.cli.v1",
             "request_id": "req_test",
             "operation": "answer_flight_unlock",
             "entity_id": "PW-ENT-PAL-lamball",
+        })
+        self.assertEqual(proc.returncode, 2)
+        response = json.loads(proc.stdout)
+        self.assertEqual(response["status"], "error")
+
+    def test_cli_fabricated_entity_id_rejected(self):
+        proc = run_cli({
+            "contract_version": "palworld.cli.v1",
+            "request_id": "req_test",
+            "operation": "answer_flight_unlock",
+            "entity_id": "PW-ENT-PAL-nonexistent",
         })
         self.assertEqual(proc.returncode, 2)
         response = json.loads(proc.stdout)

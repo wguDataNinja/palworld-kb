@@ -26,14 +26,29 @@ class TestRecords(unittest.TestCase):
         self.assertIsNotNone(record)
         self.assertEqual(record["title"], "Nitewing")
         self.assertEqual(record["id"], "PW-ENT-PAL-nitewing")
-        self.assertIn("Nightwing", record["aliases"])
+        self.assertEqual(record["aliases"], [])
         self.assertGreater(len(record["sections"]), 0)
 
-    def test_nitewing_has_saddle_section(self):
+    def test_nitewing_has_saddle_requirement_section(self):
         record = load_entity_record("PW-ENT-PAL-nitewing")
         sections = record["sections"]
         headings = [s["heading"] for s in sections]
-        self.assertIn("Fact: Saddle unlock", headings)
+        self.assertIn("Fact: Saddle requirement", headings)
+
+    def test_nitewing_saddle_record_loads(self):
+        record = load_entity_record("PW-ENT-ITEM-nitewing-saddle")
+        self.assertIsNotNone(record)
+        self.assertEqual(record["title"], "Nitewing Saddle")
+        self.assertEqual(record["entity_type"], "item")
+        self.assertEqual(record["id"], "PW-ENT-ITEM-nitewing-saddle")
+        self.assertGreater(len(record["sections"]), 0)
+
+    def test_nitewing_saddle_has_technology_section(self):
+        record = load_entity_record("PW-ENT-ITEM-nitewing-saddle")
+        sections = record["sections"]
+        headings = [s["heading"] for s in sections]
+        self.assertIn("Fact: Technology requirement", headings)
+        self.assertIn("Fact: Crafting", headings)
 
     def test_unknown_entity_returns_none(self):
         record = load_entity_record("PW-ENT-PAL-nonexistent")

@@ -1,0 +1,87 @@
+# Unresolved Entity/Concept Mentions
+# Study: youtube-advice-simulation (2026-07-16)
+# Status: study-only
+
+# Entities or concepts referenced in transcripts that cannot be confidently
+# mapped to existing KB entities at this time.
+
+- video_id: iM8Z05uoW08
+  timestamp_start: 160
+  timestamp_end: 175
+  raw_text: "Tier 1 HandiCraft pals"
+  candidate_entity_ids: []
+  candidate_concepts: [Work Suitability, Handiwork]
+  reason_unresolved: "Generic reference to a Work Suitability level, not a specific Pal. Multiple Pals have Handiwork Lv1. The creator's 'Tier 1' maps to Work Suitability Lv1 but the KB has no entity for 'Pal with Work Suitability X' queries."
+  review_needed: "Define whether 'Tier 1 Handiwork' should resolve generically to Work Suitability concept, or require a specific Pal entity."
+
+- video_id: iM8Z05uoW08
+  timestamp_start: 604
+  timestamp_end: 615
+  raw_text: "raid pal"
+  candidate_entity_ids: []
+  candidate_concepts: [Pal role category]
+  reason_unresolved: "Creator term for Pals used during base raid events. Not a game-system concept. Direhowl is given as an example but 'raid pal' is a use-case category, not a Pal type."
+  review_needed: "Decide whether 'raid pal' can be derived from Pal stats/abilities or is purely advisory."
+
+- video_id: iM8Z05uoW08
+  timestamp_start: 540
+  timestamp_end: 550
+  raw_text: "dungeons"
+  candidate_entity_ids: []
+  candidate_concepts: [Location, Activity type]
+  reason_unresolved: "Generic location/activity reference. KB has no location entity type populated. 'Dungeons' may warrant a Location entity or a mechanic record for dungeon rewards."
+  review_needed: "Determine whether dungeons need a KB entity or are referenced adequately in prose."
+
+- video_id: 6ZZE-0FiCg8
+  timestamp_start: 380
+  timestamp_end: 395
+  raw_text: "Pal with Mining Lv3"
+  candidate_entity_ids: []
+  candidate_concepts: [Work Suitability, Pal recommendation]
+  reason_unresolved: "Mining Lv3 reference to Work Suitability level. Specific Pals with Mining Lv3 exist (e.g., Digtoise) but are not named. The creator may have specific Pals in mind but does not name them."
+  review_needed: "Cross-reference known Pals with Mining Lv3 against creator intent. Decide whether to resolve to specific Pals or keep as generic WS query."
+
+- video_id: 6ZZE-0FiCg8
+  timestamp_start: 250
+  timestamp_end: 262
+  raw_text: "applied handbooks for manually raising work suitability"
+  candidate_entity_ids: []
+  candidate_concepts: [Item, Work Suitability mechanic]
+  reason_unresolved: "Item type not registered in KB. Exact item name unknown — 'Work Suitability Handbook' vs 'Applied Handbook' vs other. Game8 may list this item. Needs item registration."
+  review_needed: "Determine correct canonical item name. Register as item entity if frequently referenced."
+
+- video_id: Ntf0K6RF7Tw
+  timestamp_start: 50
+  timestamp_end: 70
+  raw_text: "mutation passives"
+  candidate_entity_ids: []
+  candidate_concepts: [Passive Skill acquisition method]
+  reason_unresolved: "Creator-coined term for a 1.0 mechanic. Not documented in KB. The Pal Professor describes it as random passives appearing on bred Pals. Needs verification against patch notes or wiki.gg."
+  review_needed: "Verify whether 'mutation passives' is a community term or describes an official mechanic. Register in glossary if confirmed."
+
+- video_id: Ntf0K6RF7Tw
+  timestamp_start: 145
+  timestamp_end: 160
+  raw_text: "Diamond Body"
+  candidate_entity_ids: []
+  candidate_concepts: [Passive Skill]
+  reason_unresolved: "Passive skill name. Not yet registered in KB. Diamond Body's 1.0 change (knockback immunity) is a factual claim needing verification."
+  review_needed: "Register Diamond Body passive skill. Verify knockback immunity claim against patch notes or wiki.gg."
+
+- video_id: Fzv4M8ArNEc
+  timestamp_start: 440
+  timestamp_end: 455
+  raw_text: "rainbow passives"
+  candidate_entity_ids: []
+  candidate_concepts: [Passive Skill rarity tier]
+  reason_unresolved: "Community rarity label. Not an official game term. Two creators use it independently. May map to 'Legendary' or 'Rainbow' passive tier but this is not confirmed."
+  review_needed: "Determine whether 'rainbow passives' is a recognized community tier label. If so, add as alias on Passive Skill mechanic or glossary term."
+
+- video_id: Fzv4M8ArNEc
+  timestamp_start: 350
+  timestamp_end: 365
+  raw_text: "new dash replace the backflip"
+  candidate_entity_ids: []
+  candidate_concepts: [Player mechanic, Combat dodge]
+  reason_unresolved: "Player dodge mechanic changed in 1.0. Not registered in KB. The creator compares old backflip to new dash but does not name the mechanic formally."
+  review_needed: "Determine canonical name for the dodge mechanic. Decide if it warrants a KB mechanic record."

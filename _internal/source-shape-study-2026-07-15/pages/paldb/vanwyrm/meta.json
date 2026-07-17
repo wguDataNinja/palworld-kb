@@ -1,0 +1,13 @@
+{
+  "title": "Vanwyrm - Palworld Database Wiki",
+  "url": "https://paldb.cc/en/Vanwyrm",
+  "retrieved_at": "2026-07-15T21:35:00Z",
+  "acquisition_method": "Hermes browser",
+  "javascript_rendered": true,
+  "page_type": "pal",
+  "has_active_skills": true,
+  "has_drops": true,
+  "has_spawners": true,
+  "element_count": 2,
+  "notes": "PalDB Vanwyrm page has Active Skills, Drops, Passive Skills, Tribes/Spawning sections not visible on Nitewing page"
+}

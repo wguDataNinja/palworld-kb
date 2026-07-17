@@ -1,12 +1,9 @@
 from palworld_kb import EVIDENCE_CONTRACT_VERSION
 from palworld_kb.errors import InvalidInput, RepositoryDataInvalid
 from palworld_kb.paths import ENTITY_PATTERN, validate_safe_id
-from palworld_kb.records import load_entity_record
+from palworld_kb.records import load_entity_index, load_entity_record
 from palworld_kb.sources import get_source as load_source_doc
 from palworld_kb.transcripts import get_segments
-
-
-ALLOWED_ENTITIES = {"PW-ENT-PAL-nitewing"}
 
 NITEWING_SADDLE_SOURCE = "doc-wiki-gg-nitewing-saddle"
 RIDEABLE_PALS_SOURCE = "doc-wiki-gg-rideable-pals"
@@ -315,13 +312,21 @@ def _build_uncertainty():
     }
 
 
+def _validate_entity_exists(entity_id: str) -> None:
+    index = load_entity_index()
+    for entry in index:
+        if entry.get("id") == entity_id:
+            return
+    raise InvalidInput(f"Entity not found in index: {entity_id}")
+
 def answer_flight_unlock(entity_id, game_version="1.0", request_id=None):
     validate_safe_id("entity_id", entity_id, pattern=ENTITY_PATTERN)
-    if entity_id not in ALLOWED_ENTITIES:
-        raise InvalidInput(f"Flight unlock evidence only supports Nitewing (PW-ENT-PAL-nitewing), got: {entity_id}")
+    _validate_entity_exists(entity_id)
     record = load_entity_record(entity_id)
     if record is None:
-        raise InvalidInput(f"Entity record not found: {entity_id}")
+        raise InvalidInput(f"Entity not found in index: {entity_id}")
+    if not record.get("has_full_record"):
+        raise InvalidInput(f"Entity record requires a Level 2+ Markdown file (indexed at Level 1): {entity_id}")
     saddle_source = _load_source(NITEWING_SADDLE_SOURCE)
     rideable_source = _load_source(RIDEABLE_PALS_SOURCE)
     yt_source = _load_source(YOUTUBE_DAY1_SOURCE)

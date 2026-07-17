@@ -1,0 +1,159 @@
+canonical_name: Vaelet
+elements:
+- Grass
+entity_id: PW-ENT-PAL-vaelet
+evidence:
+  attack:
+    raw_value: 100
+    revision_id: 36388
+    source_label: attack
+    source_page: Vaelet
+  defense:
+    raw_value: 120
+    revision_id: 36388
+    source_label: defense
+    source_page: Vaelet
+  elements:
+    raw_value:
+    - Grass
+    revision_id: 36388
+    source_label: elements
+    source_page: Vaelet
+  hp:
+    raw_value: 100
+    revision_id: 36388
+    source_label: hp
+    source_page: Vaelet
+  nocturnal:
+    raw_value: false
+    revision_id: 36388
+    source_label: nocturnal
+    source_page: Vaelet
+  paldeck_number:
+    raw_value: '66'
+    revision_id: 36388
+    source_label: paldeck_number
+    source_page: Vaelet
+  partner_skill_description:
+    raw_value: While fighting together, Ground Pals drop more items when defeated.
+    revision_id: 36388
+    source_label: partner_skill_description
+    source_page: Vaelet
+  partner_skill_name:
+    raw_value: Purification of Gaia
+    revision_id: 36388
+    source_label: partner_skill_name
+    source_page: Vaelet
+  ride_sprint_speed:
+    raw_value: 550
+    revision_id: 36388
+    source_label: ride_sprint_speed
+    source_page: Vaelet
+  run_speed:
+    raw_value: 400
+    revision_id: 36388
+    source_label: run_speed
+    source_page: Vaelet
+  sell_price:
+    raw_value: 196
+    revision_id: 36388
+    source_label: sell_price
+    source_page: Vaelet
+  size:
+    raw_value: Medium
+    revision_id: 36388
+    source_label: size
+    source_page: Vaelet
+  stamina:
+    raw_value: 100
+    revision_id: 36388
+    source_label: stamina
+    source_page: Vaelet
+  walk_speed:
+    raw_value: 150
+    revision_id: 36388
+    source_label: walk_speed
+    source_page: Vaelet
+  work_suitability:
+    raw_value:
+    - &id001
+      level: 0
+      type: Kindling
+    - &id002
+      level: 0
+      type: Watering
+    - &id003
+      level: 3
+      type: Planting
+    - &id004
+      level: 0
+      type: Generating Electricity
+    - &id005
+      level: 3
+      type: Handiwork
+    - &id006
+      level: 3
+      type: Gathering
+    - &id007
+      level: 0
+      type: Lumbering
+    - &id008
+      level: 0
+      type: Mining
+    - &id009
+      level: 3
+      type: Medicine Production
+    - &id010
+      level: 0
+      type: Cooling
+    - &id011
+      level: 2
+      type: Transporting
+    - &id012
+      level: 2
+      type: Farming
+    revision_id: 36388
+    source_label: work_suitability
+    source_page: Vaelet
+field_status:
+  elements: populated
+  paldeck_number: populated
+  stats.attack: populated
+  stats.defense: populated
+  stats.hp: populated
+  stats.ride_sprint_speed: populated
+  stats.run_speed: populated
+  stats.stamina: populated
+  stats.walk_speed: populated
+  work_suitability: populated
+movement:
+  ride_sprint_speed: 550
+  run_speed: 400
+  stamina: 100
+  walk_speed: 150
+paldeck_number: '66'
+parse_warnings: []
+source_document:
+  page_id: 336
+  page_title: Vaelet
+  retrieved_at: '2026-07-17T06:02:15.522783Z'
+  revision_id: 36388
+  url: https://palworld.wiki.gg/wiki/Vaelet
+stats:
+  attack: 100
+  defense: 120
+  hp: 100
+unmapped_source_fields: []
+work_suitability:
+- *id001
+- *id002
+- *id003
+- *id004
+- *id005
+- *id006
+- *id007
+- *id008
+- *id009
+- *id010
+- *id011
+- *id012

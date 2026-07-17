@@ -18,11 +18,9 @@ class TestAliases(unittest.TestCase):
         self.assertEqual(result["canonical_title"], "Nitewing")
         self.assertEqual(result["entity_id"], "PW-ENT-PAL-nitewing")
 
-    def test_nightwing_alias(self):
+    def test_nightwing_is_unresolved(self):
         result = resolve_entity("Nightwing", alias_index=self.index)
-        self.assertEqual(result["match_type"], "exact_alias")
-        self.assertEqual(result["canonical_title"], "Nitewing")
-        self.assertEqual(result["entity_id"], "PW-ENT-PAL-nitewing")
+        self.assertEqual(result["match_type"], "unresolved")
 
     def test_nitewing_case_insensitive(self):
         result = resolve_entity("nitewing", alias_index=self.index)

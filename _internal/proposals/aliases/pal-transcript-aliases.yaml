@@ -1,0 +1,16 @@
+# Transcript Pal-Name Aliases — Proposed
+# Generated: 2026-07-16
+# Source: 5 existing YouTube transcripts
+# Status: proposed — not added to canonical aliases
+
+aliases:
+  - alias: chillet
+    canonical_name: Chillet
+    observed_in:
+      - video_id: Fzv4M8ArNEc
+        timestamp: 338
+    occurrences: 1
+    match_basis: case_insensitive
+    confidence: high
+    review_status: proposed
+    notes: "Lowercase 'chillet' in auto-generated transcript. Canonical capitalization is Chillet. The ASR transcribed the word correctly — this is a capitalization-only difference."

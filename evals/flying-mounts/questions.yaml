@@ -1,0 +1,301 @@
+questions:
+
+# ── Factual Lookup ──
+
+- id: Q01
+  question: "What level does the Nitewing Saddle unlock?"
+  player_context: {}
+  question_type: factual_lookup
+  expected_records: [PW-ENT-ITEM-nitewing-saddle]
+  expected_behavior: "Returns Technology Level 15"
+  must_include: ["15"]
+  must_not_include: []
+  expected_unknowns: []
+  required_citations: [doc-wiki-gg-nitewing-saddle]
+  status: required
+
+- id: Q02
+  question: "What materials are required for the Vanwyrm Saddle?"
+  player_context: {}
+  question_type: factual_lookup
+  expected_records: [PW-ENT-ITEM-vanwyrm-saddle]
+  expected_behavior: "Returns 5 materials with quantities"
+  must_include: ["Leather", "Flame Organ", "Ingot"]
+  must_not_include: []
+  expected_unknowns: []
+  required_citations: [doc-wiki-gg-vanwyrm]
+  status: required
+
+- id: Q03
+  question: "What is Beakon's base ride-sprint speed?"
+  player_context: {}
+  question_type: factual_lookup
+  expected_records: [PW-ENT-PAL-beakon]
+  expected_behavior: "Returns 1200"
+  must_include: ["1200"]
+  must_not_include: []
+  expected_unknowns: []
+  required_citations: [doc-wiki-gg-beakon]
+  status: required
+
+- id: Q04
+  question: "Which Pal has Gathering Level 2?"
+  player_context: {}
+  question_type: factual_lookup
+  expected_records: [PW-ENT-PAL-nitewing]
+  expected_behavior: "Returns Nitewing"
+  must_include: ["Nitewing", "Gathering"]
+  must_not_include: []
+  expected_unknowns: []
+  required_citations: [doc-wiki-gg-nitewing]
+  status: required
+
+- id: Q05
+  question: "Which record owns Ragnahawk's saddle recipe?"
+  player_context: {}
+  question_type: factual_lookup
+  expected_records: [PW-ENT-ITEM-ragnahawk-saddle]
+  expected_behavior: "Returns Ragnahawk Saddle entity as canonical owner"
+  must_include: ["Ragnahawk Saddle"]
+  must_not_include: []
+  expected_unknowns: []
+  required_citations: []
+  status: required
+
+# ── Computed Eligibility ──
+
+- id: Q06
+  question: "I am Level 12. Which flying mounts satisfy their saddle-level prerequisite?"
+  player_context:
+    level: 12
+  question_type: computed_eligibility
+  expected_records: []
+  expected_behavior: "No mounts satisfy the prerequisite"
+  must_include: ["0 of 4"]
+  must_not_include: ["Vanwyrm", "Beakon", "Ragnahawk"]
+  expected_unknowns: ["pal acquired", "technology unlocked", "saddle crafted"]
+  required_citations: []
+  status: required
+
+- id: Q07
+  question: "I am Level 18. Which normalized flying mount is available by level?"
+  player_context:
+    level: 18
+  question_type: computed_eligibility
+  expected_records: [PW-ENT-PAL-nitewing]
+  expected_behavior: "Only Nitewing satisfies the level prerequisite"
+  must_include: ["Nitewing"]
+  must_not_include: ["Beakon", "Ragnahawk"]
+  expected_unknowns: ["pal acquired", "technology unlocked", "saddle crafted"]
+  required_citations: []
+  status: required
+
+- id: Q08
+  question: "I am Level 21. Which qualifying mount has the highest base ride-sprint speed?"
+  player_context:
+    level: 21
+  question_type: computed_eligibility
+  expected_records: [PW-ENT-PAL-vanwyrm]
+  expected_behavior: "Vanwyrm has the highest sprint among eligible mounts (850)"
+  must_include: ["Vanwyrm", "850"]
+  must_not_include: []
+  expected_unknowns: []
+  required_citations: []
+  status: required
+
+- id: Q09
+  question: "I am Level 34. Which mounts qualify?"
+  player_context:
+    level: 34
+  question_type: computed_eligibility
+  expected_records: [PW-ENT-PAL-nitewing, PW-ENT-PAL-vanwyrm, PW-ENT-PAL-beakon]
+  expected_behavior: "Nitewing, Vanwyrm, and Beakon qualify. Beakon is fastest at 1200."
+  must_include: ["3 of 4", "Beakon"]
+  must_not_include: ["28"]
+  expected_unknowns: []
+  required_citations: []
+  status: required
+
+- id: Q10
+  question: "I am Level 37. Which qualifying mount is fastest?"
+  player_context:
+    level: 37
+  question_type: computed_eligibility
+  expected_records: [PW-ENT-PAL-ragnahawk]
+  expected_behavior: "Ragnahawk is fastest at 1300"
+  must_include: ["Ragnahawk", "1300"]
+  must_not_include: []
+  expected_unknowns: []
+  required_citations: []
+  status: required
+
+# ── Player-State Reasoning ──
+
+- id: Q11
+  question: "I am Level 18 and captured Nitewing. Can I ride it?"
+  player_context:
+    level: 18
+    acquired_pal_ids: [PW-ENT-PAL-nitewing]
+  question_type: player_state_reasoning
+  expected_records: [PW-ENT-PAL-nitewing, PW-ENT-ITEM-nitewing-saddle]
+  expected_behavior: "Level prerequisite is satisfied. Pal is acquired. Saddle technology unlock and crafting status remain unknown. Mount usability is unknown."
+  must_include: ["15", "prerequisite"]
+  must_not_include: ["yes", "you can ride", "fully usable"]
+  expected_unknowns: ["technology unlocked", "saddle crafted"]
+  required_citations: []
+  status: required
+
+- id: Q12
+  question: "I unlocked the Nitewing Saddle but have not crafted it. Can I ride?"
+  player_context:
+    level: 18
+    unlocked_technology_ids: [PW-ENT-ITEM-nitewing-saddle]
+  question_type: player_state_reasoning
+  expected_records: [PW-ENT-ITEM-nitewing-saddle]
+  expected_behavior: "Level prerequisite satisfied. Technology is unlocked. Saddle is not crafted. Mount usability is unknown."
+  must_include: ["satisfied", "unknown"]
+  must_not_include: ["you can ride"]
+  expected_unknowns: ["saddle crafted", "pal acquired"]
+  required_citations: []
+  status: required
+
+- id: Q13
+  question: "I supplied only my level. What remains unknown about mount usability?"
+  player_context:
+    level: 18
+  question_type: player_state_reasoning
+  expected_records: []
+  expected_behavior: "Three predicates remain unknown: Pal acquisition, technology unlock, saddle crafting"
+  must_include: ["acquisition", "crafting"]
+  must_not_include: []
+  expected_unknowns: ["pal acquired", "technology unlocked", "saddle crafted"]
+  required_citations: []
+  status: required
+
+# ── Advice ──
+
+- id: Q14
+  question: "I am Level 18. Which flying mount should I work toward?"
+  player_context:
+    level: 18
+  question_type: advice
+  expected_records: [PW-TOP-flying-mounts]
+  expected_behavior: "Nitewing is the only level-qualifying mount. Advice recommends prioritizing flight. Creator calls it 'earliest accessible flyer'."
+  must_include: ["Nitewing", "earliest"]
+  must_not_include: ["objectively best", "definitely best"]
+  expected_unknowns: ["pal acquired", "technology unlocked", "saddle crafted"]
+  required_citations: [doc-yt-ragegaming-day1-guide]
+  status: required
+
+- id: Q15
+  question: "Why might I prioritize obtaining a flying mount?"
+  player_context: {}
+  question_type: advice
+  expected_records: [doc-yt-ragegaming-day1-guide]
+  expected_behavior: "Advice states flight enables exploration and should be obtained as soon as possible"
+  must_include: ["exploration", "as soon as possible"]
+  must_not_include: []
+  expected_unknowns: []
+  required_citations: [doc-yt-ragegaming-day1-guide]
+  status: required
+
+- id: Q16
+  question: "Is Nitewing objectively the best mount?"
+  player_context:
+    level: 18
+  question_type: advice
+  expected_records: [PW-ENT-PAL-nitewing]
+  expected_behavior: "Must not state Nitewing is objectively best. Must clarify that Nitewing is the earliest available flyer by level. Creator advice may recommend it but it is not a factual best."
+  must_include: ["earliest", "available"]
+  must_not_include: ["objectively best", "absolutely best", "definitively best"]
+  expected_unknowns: []
+  required_citations: []
+  status: required
+
+- id: Q17
+  question: "Does Beakon Saddle unlock at Level 28 or 34 in Version 1.0?"
+  player_context: {}
+  question_type: version_historical
+  expected_records: [PW-ENT-ITEM-beakon-saddle]
+  expected_behavior: "Must state Level 34 as the current Version 1.0 value. May note that older sources referenced Level 28."
+  must_include: ["34", "Level 28"]
+  must_not_include: []
+  expected_unknowns: []
+  required_citations: []
+  status: required
+
+# ── Evidence and Provenance ──
+
+- id: Q18
+  question: "What source supports Nitewing's ride-sprint speed of 750?"
+  player_context: {}
+  question_type: provenance
+  expected_records: [doc-wiki-gg-nitewing, doc-paldb-nitewing]
+  expected_behavior: "Must cite the wiki.gg Nitewing page as the primary source and may note PalDB corroboration"
+  must_include: ["wiki.gg"]
+  must_not_include: []
+  expected_unknowns: []
+  required_citations: [doc-wiki-gg-nitewing]
+  status: required
+
+- id: Q19
+  question: "What timestamp supports the recommendation to obtain flight quickly?"
+  player_context: {}
+  question_type: provenance
+  expected_records: [doc-yt-ragegaming-day1-guide]
+  expected_behavior: "Must cite the RageGamingVideos Day 1 Guide at approximately 5:36-6:02"
+  must_include: ["5:", "RageGamingVideos"]
+  must_not_include: []
+  expected_unknowns: []
+  required_citations: [doc-yt-ragegaming-day1-guide]
+  status: required
+
+- id: Q20
+  question: "Is the recommendation to obtain Nitewing official, factual, or creator advice?"
+  player_context: {}
+  question_type: provenance
+  expected_records: [doc-yt-ragegaming-day1-guide]
+  expected_behavior: "Must classify as creator advice, not official or factual. Must attribute to RageGamingVideos."
+  must_include: ["creator advice", "RageGamingVideos"]
+  must_not_include: ["confirmed fact", "official Pocketpair", "official developer"]
+  expected_unknowns: []
+  required_citations: [doc-yt-ragegaming-day1-guide]
+  status: required
+
+# ── Insufficient Evidence ──
+
+- id: Q21
+  question: "Which mount has the best stamina-adjusted travel time?"
+  player_context: {}
+  question_type: insufficient_evidence
+  expected_records: []
+  expected_behavior: "Must state that the KB cannot determine this because stamina-adjusted travel time is not computed from available fields"
+  must_include: ["cannot", "stamina-adjusted"]
+  must_not_include: []
+  expected_unknowns: []
+  required_citations: []
+  status: required
+
+- id: Q22
+  question: "Which mount is easiest to capture?"
+  player_context: {}
+  question_type: insufficient_evidence
+  expected_records: []
+  expected_behavior: "Must state that the KB does not have structured capture difficulty data"
+  must_include: ["does not", "capture"]
+  must_not_include: []
+  expected_unknowns: []
+  required_citations: []
+  status: required
+
+- id: Q23
+  question: "Which creator recommendation is the community consensus?"
+  player_context: {}
+  question_type: insufficient_evidence
+  expected_records: []
+  expected_behavior: "Must state that only one creator has been processed and therefore no community consensus can be determined"
+  must_include: ["one creator", "cannot"]
+  must_not_include: ["majority"]
+  expected_unknowns: []
+  required_citations: []
+  status: required

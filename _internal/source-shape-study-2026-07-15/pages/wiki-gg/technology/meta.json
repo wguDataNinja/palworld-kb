@@ -1,0 +1,46 @@
+{
+  "page_title": "Technology",
+  "page_id": 810,
+  "url": "https://palworld.wiki.gg/wiki/Technology",
+  "page_type": "mechanic",
+  "retrieved_at": "2026-07-16T02:34:57Z",
+  "content_hash": "d64ddc97f86ccd2b",
+  "acquisition_method": "MediaWiki API",
+  "api_url": "https://palworld.wiki.gg/api.php?action=parse&page=Technology&format=json&prop=text%7Ccategories%7Clinks%7Ctemplates%7Cimages%7Csections%7Cexternallinks&maxlag=5",
+  "javascript_rendered": false,
+  "sections_count": 3,
+  "sections": [
+    {
+      "level": "2",
+      "title": "Tech Tree",
+      "index": "1"
+    },
+    {
+      "level": "2",
+      "title": "History",
+      "index": "2"
+    },
+    {
+      "level": "2",
+      "title": "Trivia",
+      "index": "3"
+    }
+  ],
+  "categories": [
+    "Technology",
+    "Gameplay"
+  ],
+  "templates": [
+    "I",
+    "Icon",
+    "Technology/header",
+    "Technology",
+    "Technology/ancient",
+    "Technology/footer",
+    "Icon Render",
+    "ArgsUtil",
+    "Technology/Tree"
+  ],
+  "images_count": 563,
+  "normalized_length": 12685
+}
