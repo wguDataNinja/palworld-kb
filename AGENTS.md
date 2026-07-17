@@ -143,3 +143,18 @@ The 115 base Pal wiki.gg acquisition is **complete**. Do not re-fetch or re-norm
 - Do not commit unless explicitly instructed.
 - Conventional commit prefixes: `feat:`, `fix:`, `docs:`, `chore:`, `data:`.
 - Never commit secrets, `.env`, or credentials.
+
+## Work Tracking
+
+Palworld KB follows the Ivy portfolio work protocol (`docs/REPOSITORY_WORK_PROTOCOL.md` at ivy-control-vps) with local path conventions:
+
+- **Governing protocol:** Ivy portfolio work protocol
+- **Current planning authority:** `docs/knowledge-flow-specification.md` (architecture + roadmap)
+- **Task-prompt location:** `_inbox/` (discovered/, extracted/ subdirectories)
+- **Task-result location:** `agent-reports/` (subdirectories by type: design/, implementation/, analysis/, evaluation/, ingestion/, decisions/)
+- **Session record:** `logs/agent-log.md` (chronological, append-oriented)
+- **Canonical project authority:** `docs/knowledge-flow-specification.md`
+- **Git writer:** OpenCode via explicit instruction (no autonomous Git operations)
+- **Closeout requirements:** Result report in `agent-reports/`, log entry in `logs/agent-log.md`, Git commit if authorized
+
+The `_inbox/` directory is git-ignored. Task prompts are private working material and are never committed.

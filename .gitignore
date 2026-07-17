@@ -10,6 +10,9 @@ tokens.json
 client_secret*.json
 data/raw/youtube/transcripts/
 
+# Task prompts (private working material)
+_inbox/
+
 # Workspace artifacts (not part of repo structure)
 docs/
 

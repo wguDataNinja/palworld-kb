@@ -629,3 +629,17 @@ Completed the full 115-base-Pal acquisition batch, ran transcript Pal-name audit
 - Updated README.md with acquisition handoff entry pointing to canonical Pal list, proposals, and transcript matching guidance
 
 **Validation:** 280 tests pass, validator passes
+
+## 2026-07-16 (Session Closeout — Documentation Reconciliation)
+**Summary**
+Performed repository-wide documentation reconciliation. Updated README.md, index.md, TODO.md, AGENTS.md, and .gitignore to reflect post-acquisition state. All changes committed as `3991fba` "chore: repository documentation reconciliation" and pushed to origin/main.
+
+**Changes**
+- README.md: Updated repository structure (added palworld_kb/, tests/, evals/, generated/, _internal/proposals/). Updated "Current Reality" with actual counts. Updated "Adding Knowledge" with wiki.gg pipeline and acquisition-completeness note.
+- TODO.md: Replaced 16-phase plan with ARCHIVED banner + short post-acquisition roadmap.
+- index.md: Complete rewrite with Flying Mounts comparison table, saddle entity entries, advice/eval sections.
+- AGENTS.md: Added wiki.gg proposal pipeline. Added acquisition-completeness directive.
+- .gitignore: Added _inbox/ (task prompts are private working material).
+- agent-reports/analysis/session-closeout-docs-and-git-audit.md: Full audit report.
+
+**Git:** `3991fba` pushed to origin/main. Clean working tree. Acquisition phase formally closed.
