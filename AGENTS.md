@@ -108,8 +108,10 @@ See `schemas/canonical.schema.yaml` for all available fields per record type.
 
 ## Reporting Discipline
 
-- Reusable instructions and task prompts belong under `prompts/`.
-- Completed agent findings, status reports, and ingestion records belong under `agent-reports/`.
+- Every Codex and OpenCode session must create a tracked prompt in `agent/inbox/` and a tracked durable report in `agent/reports/`, using the templates in `agent/templates/`. Update `agent/INDEX.md` and run `python3 scripts/validate_agent_outputs.py` before closeout.
+- `agent/` is operational evidence, not project authority. Authority remains with the documents identified in this file and the architecture specification.
+- Durable reports must not be written only to ignored `_internal/` paths. `_internal/` remains for private logs, recordings, caches, sensitive diagnostics, and temporary outputs.
+- Historical `prompts/` and `agent-reports/` remain readable project material; new session prompts and durable reports use `agent/`.
 - Significant implementation history belongs in `logs/agent-log.md`.
 - Reports should describe evidence, reasoning, state, decisions, and remaining work.
 - Reports should not silently become implementation authority until reviewed.
@@ -150,11 +152,22 @@ Palworld KB follows the Ivy portfolio work protocol (`docs/REPOSITORY_WORK_PROTO
 
 - **Governing protocol:** Ivy portfolio work protocol
 - **Current planning authority:** `docs/knowledge-flow-specification.md` (architecture + roadmap)
-- **Task-prompt location:** `_inbox/` (discovered/, extracted/ subdirectories)
-- **Task-result location:** `agent-reports/` (subdirectories by type: design/, implementation/, analysis/, evaluation/, ingestion/, decisions/)
+- **Task-prompt location:** `agent/inbox/` for tracked agent sessions; `_inbox/` remains private working material for knowledge drafts
+- **Task-result location:** `agent/reports/` for tracked agent-session evidence
 - **Session record:** `logs/agent-log.md` (chronological, append-oriented)
+- **Repository journal:** `agent-reports/SESSION_JOURNAL.md`
 - **Canonical project authority:** `docs/knowledge-flow-specification.md`
 - **Git writer:** OpenCode via explicit instruction (no autonomous Git operations)
-- **Closeout requirements:** Result report in `agent-reports/`, log entry in `logs/agent-log.md`, Git commit if authorized
+- **Closeout requirements:** Result report in `agent-reports/`, journal entry in `agent-reports/SESSION_JOURNAL.md`, log entry in `logs/agent-log.md`, Git commit if authorized
 
-The `_inbox/` directory is git-ignored. Task prompts are private working material and are never committed.
+### Journal workflow
+
+1. Before starting a new substantial task, write the journal entry supplied by GPT for the previous reviewed result.
+2. Link the journal row to the previous result report.
+3. Preserve GPT's acceptance status, summary, issues, and follow-up faithfully.
+4. Write the final journal row during closeout when there is no next task.
+5. Maintain detailed session records separately — the journal is a navigation summary.
+6. Do not treat the journal as architecture or implementation authority.
+7. Journal and report artifacts are tracked evidence. `_inbox/` prompt material is private and must not be staged.
+
+The `_inbox/` directory is private working material for knowledge drafts. It is never the sole durable record of a session. Tracked prompt artifacts use `agent/inbox/`.
