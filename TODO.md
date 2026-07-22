@@ -1,47 +1,41 @@
-# Palworld KB — Historical Plan (Archived)
+# Palworld KB — Promotion Foundation Phase Complete
 
-> **⚠️ ARCHIVED — This document contains a superseded 16-phase plan from an earlier project stage.**
->
-> **Do not use this as current guidance.**
->
-> The authoritative roadmap is in `docs/knowledge-flow-specification.md` §18.
-> The current repository state and acquisition handoff are in `README.md`.
+The repository now has a complete promotion foundation for canonical ingestion.
 
----
+## Current State
 
-## Current Roadmap (Post-Acquisition)
+The 115 base Pal acquisition is **complete**. The **promotion foundation** is now implemented and validated.
 
-The 115 base Pal acquisition is **complete**. The next phase is **canonical promotion design**.
+### Completed promotion foundation
 
-### Immediate next milestone
-
-1. **Design proposal-to-canonical promotion workflow** — Define how reviewed proposals become `kb/` records while preserving provenance, review history, and rollback capability.
-2. **Promote 10-20 representative Pals** as a pilot of the promotion workflow.
-3. **Create Vanwyrm/Beakon/Ragnahawk saddle entities** following the Nitewing Saddle pattern.
-4. **Build conflict detection** between wiki.gg and PalDB for numeric fields.
-5. **Expand advice layer** with additional YouTube transcripts.
+- ✅ Versioned schemas: proposal.v1, decision.v1, manifest.v1, audit.v1
+- ✅ Schema validators for all four record types
+- ✅ Raw snapshot retention manifest with content-addressable hashing
+- ✅ Snapshot binding and hash verification (prevents promotion on missing/mismatched snapshots)
+- ✅ Deterministic promotion planner (repeated plan === identical output)
+- ✅ Human-readable field-level diff generation
+- ✅ Accept/reject/defer decision gating (only accepted decisions can plan)
+- ✅ Stale-target rejection (hash preconditions)
+- ✅ Missing/unbound snapshot rejection
+- ✅ Atomic apply with before/after hash capture
+- ✅ Backup-based failure recovery
+- ✅ Manifest-driven rollback with conflict detection
+- ✅ Append-only audit log with linked-head chain
+- ✅ CLI: `proposal-validate`, `proposal-diff`, `plan`, `apply`, `rollback`, `history`, `snapshot-verify`, `snapshot-bind`, `validate-decision`
+- ✅ Pilot fixture set (10 proposals, 5 decisions, canonical pre-states, raw snapshots, snapshot manifest)
+- ✅ 59 promotion acceptance tests (339 total, all passing)
+- ✅ Dry-run produces no mutations
+- ✅ Idempotent reruns (same manifest applied twice succeeds)
+- ✅ No bulk promotion capability (pilot-bounded)
 
 ### Explicitly deferred
 
+- Bulk canonical promotion (all 159 Pals) — blocked on human review decisions
+- KB review UI — separate task
 - Reddit ingestion (no timeline)
 - Game8 acquisition (no timeline)
 - PalDB enrichment scripts (no timeline)
-- All 159 Pal canonical promotion (blocked on review workflow)
 - Breeding/Cake/Base-Building vertical slices (not started)
-
-### Completed
-
-- ✅ Entity index (159 entries, Level 1)
-- ✅ Index-driven record resolution
-- ✅ 4 Flying Mount Pal/saddle pairs (structured frontmatter)
-- ✅ Mount mechanic record
-- ✅ wiki.gg acquisition pipeline (client, parser, normalizer)
-- ✅ 115 base Pal proposals
-- ✅ Technology index generator
-- ✅ Advice integration (6 reviewed records, Flying Mounts)
-- ✅ 23-question Q&A evaluation (100% pass)
-- ✅ Transcript Pal-name audit
-- ✅ 280 tests passing, validator clean
 
 ---
 

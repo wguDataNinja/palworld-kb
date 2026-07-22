@@ -115,6 +115,7 @@ def extract_internal_links(body):
 
 
 def main():
+    global exit_code
     print("Palworld KB Validation")
     print("=" * 60)
 
@@ -493,6 +494,10 @@ def main():
     print(f"Files checked: {total_files} ({len(kb_files)} KB, {len(publisher_files)} publisher, {len(document_files)} document)")
     print(f"Result: {'ALL CHECKS PASSED' if exit_code == 0 else f'{exit_code} FAILURES DETECTED'}")
 
+    # Operational evidence is part of the repository's normal validation surface.
+    from validate_agent_outputs import main as validate_agent_outputs
+    if validate_agent_outputs():
+        exit_code = 1
     sys.exit(exit_code)
 
 

@@ -108,13 +108,21 @@ See `schemas/canonical.schema.yaml` for all available fields per record type.
 
 ## Reporting Discipline
 
-- Every Codex and OpenCode session must create a tracked prompt in `agent/inbox/` and a tracked durable report in `agent/reports/`, using the templates in `agent/templates/`. Update `agent/INDEX.md` and run `python3 scripts/validate_agent_outputs.py` before closeout.
+- Every session must create a durable prompt and report. Use `session-<number>` directories.
+- Durable prompts belong in `agent/inbox/session-<number>/`.
+- Durable reports belong in `agent/reports/session-<number>/`.
+- The templates in `agent/templates/` define the required fields.
+- Update `agent/INDEX.md` with each new prompt and report.
+- Run `python3 scripts/validate_agent_outputs.py` before closeout.
 - `agent/` is operational evidence, not project authority. Authority remains with the documents identified in this file and the architecture specification.
 - Durable reports must not be written only to ignored `_internal/` paths. `_internal/` remains for private logs, recordings, caches, sensitive diagnostics, and temporary outputs.
-- Historical `prompts/` and `agent-reports/` remain readable project material; new session prompts and durable reports use `agent/`.
+- Historical `agent-reports/` artifacts remain readable project material. Do not use `agent-reports/` for new task reports.
+- Historical flat `agent/inbox/` and `agent/reports/` files (pre-Session-19) remain indexed as legacy artifacts.
 - Significant implementation history belongs in `logs/agent-log.md`.
 - Reports should describe evidence, reasoning, state, decisions, and remaining work.
 - Reports should not silently become implementation authority until reviewed.
+- `_inbox/` is private working material for knowledge drafts, never the durable prompt location.
+- Detailed GPT session records belong in `_internal/logs/sessions/GPT-<number>.md`, separate from the journal and execution log.
 
 ## Adding Knowledge
 
@@ -158,7 +166,7 @@ Palworld KB follows the Ivy portfolio work protocol (`docs/REPOSITORY_WORK_PROTO
 - **Repository journal:** `agent-reports/SESSION_JOURNAL.md`
 - **Canonical project authority:** `docs/knowledge-flow-specification.md`
 - **Git writer:** OpenCode via explicit instruction (no autonomous Git operations)
-- **Closeout requirements:** Result report in `agent-reports/`, journal entry in `agent-reports/SESSION_JOURNAL.md`, log entry in `logs/agent-log.md`, Git commit if authorized
+- **Closeout requirements:** Result report in `agent/reports/session-<number>/`, journal entry in `agent-reports/SESSION_JOURNAL.md`, log entry in `logs/agent-log.md`, detailed session record in `_internal/logs/sessions/GPT-<number>.md`, Git commit if authorized
 
 ### Journal workflow
 
@@ -170,4 +178,24 @@ Palworld KB follows the Ivy portfolio work protocol (`docs/REPOSITORY_WORK_PROTO
 6. Do not treat the journal as architecture or implementation authority.
 7. Journal and report artifacts are tracked evidence. `_inbox/` prompt material is private and must not be staged.
 
-The `_inbox/` directory is private working material for knowledge drafts. It is never the sole durable record of a session. Tracked prompt artifacts use `agent/inbox/`.
+### Workflow checklist
+
+Agents must:
+
+1. Read repository authority (AGENTS.md, docs/knowledge-flow-specification.md) before acting.
+2. Identify the current session number.
+3. Use `session-<number>` directory convention.
+4. Put durable prompts in `agent/inbox/session-<number>/`.
+5. Put durable reports in `agent/reports/session-<number>/`.
+6. Keep `_inbox/` private and separate from durable prompts.
+7. Record GPT's review of the previous result in the journal before starting new substantial work.
+8. Preserve report link, assessment summary, issues, follow-up, next task, and session-record link in each journal row.
+9. Create a durable report for every substantial task.
+10. Keep journals, reports, detailed session records, execution logs, canonical documents, and Git history distinct.
+11. Write the final journal entry during session close when no next agent exists.
+12. Run repository-native validation (`scripts/validate.py` and `scripts/validate_agent_outputs.py`).
+13. Preserve unrelated dirty work; do not stage or commit it without explicit authorization.
+14. Avoid claiming alignment without implementation and recent evidence.
+15. Retain historical `agent-reports/` artifacts without using that directory for new task reports.
+
+The `_inbox/` directory is private working material for knowledge drafts. It is never the sole durable record of a session. Tracked prompt artifacts use `agent/inbox/session-<number>/`.

@@ -643,3 +643,95 @@ Performed repository-wide documentation reconciliation. Updated README.md, index
 - agent-reports/analysis/session-closeout-docs-and-git-audit.md: Full audit report.
 
 **Git:** `3991fba` pushed to origin/main. Clean working tree. Acquisition phase formally closed.
+
+## 2026-07-18 (Session 19 Task 01 — Workflow Remediation)
+**Summary**
+Resolved all four blocking issues from the workflow readiness audit. Restored `_inbox/` Git exclusion in `.gitignore`. Reconciled AGENTS.md path conflicts (adopted `agent/reports/session-<N>/` for new reports). Adopted `session-<number>` directory convention. Created Session 19 directory structure. Created detailed GPT session log at `_internal/logs/sessions/GPT-19.md`. Extended `validate_agent_outputs.py` with workflow checks (journal links, session directories, `_inbox/` ignore, AGENTS.md consistency, duplicate task IDs, GPT log filenames). Added journal entries for promotion-foundation and readiness-audit tasks. Updated templates with session/task fields. Updated `agent/INDEX.md` with Session 19 entries; marked pre-19 files as historical.
+
+**Validation:**
+- `uv run pytest tests/ -q` — 339 passed
+- `uv run python scripts/validate.py` — ALL CHECKS PASSED
+- `uv run python scripts/validate_agent_outputs.py` — PASS (including new workflow checks)
+- `_inbox/` Git-ignore: PASS (new files correctly ignored)
+
+**Readiness:** READY_WITH_BOUNDED_CORRECTIONS. Palworld KB can now begin product work following the documented workflow.
+
+**Next:** Begin Palworld product work (canonical promotion pilot recommended), continue using `session-<N>` format, exercise full closeout cycle.
+
+## 2026-07-19 (Session 20 — Hermes Orchestration Experiment)
+**Summary**
+First Hermes orchestrator trial on palworld-kb. Covered ~80% of ROADMAP.md autonomously. 158 canonical Pal records created (4→158), 43 variant-form proposals acquired, 2 index gaps filled (Fenglope, Warsect). Promotion pipeline source code restored from stash and proven (59 tests passing). Orchestrator mode had 4 mode violations — Hermes wrote scripts directly instead of delegating to OpenCode after Task 01. Full retrospective at `agent/reports/session-20/00-orchestration-experiment-retrospective.md`.
+
+**Changes**
+- `agent/reports/session-20/00-orchestration-experiment-retrospective.md` — orchestration experiment writeup
+- `agent/reports/session-20/01-pal-coverage-inventory.md` — inventory report (OpenCode)
+- `agent/inbox/session-20/01-pal-coverage-gap-inventory.md` — task packet (only properly delegated task)
+- `agent-reports/SESSION_JOURNAL.md` — restored from stash, added session 20 row
+- `scripts/fetch_variant_batch.py` — 43/45 variant forms acquired
+- `scripts/promote_pilot.py` — 10-record pilot
+- `scripts/promote_bulk.py` — 144-record bulk promotion
+- `kb/entities/pals/_index.yaml` — added Fenglope, Warsect (161 entries)
+- `kb/entities/pals/{144 slugs}.md` — new canonical records
+- `_internal/proposals/factual/wiki-gg-pal-all/{43 slugs}.yaml` — new variant proposals
+- `palworld_kb/promotion/` — 9 modules restored from stash
+- `schemas/audit-record.schema.yaml` + 3 more — schemas restored
+- `tests/fixtures/promotion/` — test fixtures restored
+- `tests/test_promotion.py` — 59 tests restored, all passing
+- `scripts/validate_agent_outputs.py` — restored
+
+**Branch:** `chunk/pal-coverage-inventory` (uncommitted). Git stash holds pre-existing dirty state.
+
+**Validation:** 59 promotion tests pass, 339 total tests pass.
+
+**Key lessons:**
+- "Don't come back" conflicts with orchestrator role (needs checkpoints)
+- Direct execution speed beats delegation without guardrails
+- One proper task packet was written and worked well — the pattern is correct
+- Need init ritual (profile-switch or handoff template) to lock orchestrator mode
+
+## 2026-07-21 (Session 21 — Roadmap clarification, cross-repo alignment, vision assessment)
+
+**Summary**
+Clarified Scope A scope definition, mapped cross-repo dependencies between palworld-kb Phase 1 and sts-workbench ROADMAP.md Chunks 1–11, assessed wiki.gg visual assets for pal_spec viewer UI design, tested vision capabilities, documented documentation conventions.
+
+**Key outputs**
+
+1. **Roadmap updated** (`docs/palworld-integration-roadmap.md`):
+   - Explicitly defined what "items" means (Pal equipment only, ~80 items — not general materials)
+   - Added Pal image URL as a new requirement (needed for pal_spec renderer)
+   - Mapped STS ROADMAP Chunks 1–11 to Palworld KB Phase dependencies
+   - Added visual design reference with ASCII layout and image URL patterns
+   - Documented contract gaps for Phase 2 (pal_spec not in evidence contract enums)
+
+2. **Schema updated** (`schemas/canonical.schema.yaml`):
+   - Added `image_url` field for Pal entity records
+
+3. **Vision capability assessed**:
+   - `read-image` tool returns empty responses (broken/misconfigured)
+   - `vision` subagent type (via `task` tool) works correctly for image analysis
+   - Successfully described Nitewing icon (slate gray, coral accents, gold beak)
+   - Successfully described Neutral element icon (diamond, concentric layers, warm neutrals)
+
+4. **LLM-driven UI composition architecture**:
+   - Created `docs/design/llm-ui-composition.md` — formal architecture document
+   - Defines capability registry (7 view types), view descriptor formats, data flow, validation rules
+   - Changes OpenCode role from "text formatter" to "text + presentation designer"
+   - Replaces hardcoded renderer model with adaptive question-type-based view selection
+   - Links from roadmap as governing document for Phase 2 UI work
+
+5. **Wiki.gg visual inventory**:
+   - Rich Druid-format infobox card with Pal icon, element badges, work suitability grid, stat icons, movement stats, active skills table
+   - All icons have predictable URL patterns
+   - Design well-suited for pal_spec viewer UI reference
+
+5. **Session 21 documentation created**:
+   - `agent/inbox/session-21/01-codex-roadmap-vision-cross-repo-review.md` — prompt
+   - `agent/reports/session-21/01-codex-roadmap-vision-cross-repo-review.md` — report
+   - `agent/INDEX.md` — updated with sessions 20 and 21
+   - This log entry
+
+**Validation**
+- Working tree remains dirty (session-20 Hermes experiment changes + this session's documentation)
+
+**Next**
+Start Phase 1 implementation: pilot promotion batch of 10–20 Pals, or review session-19/20 outcomes first.
