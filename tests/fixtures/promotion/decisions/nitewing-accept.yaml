@@ -1,0 +1,11 @@
+schema_version: decision.v1
+decision_id: dec-nitewing-stats-accept
+proposal_id: prop-nitewing-stats
+proposal_hash: sha256:b432d12374453ef0c1aeac34a710bb2a053f7f6b78a87ac203d7d5aa1c6feceb
+disposition: accept
+reviewer: test-operator
+timestamp: 2026-07-17T12:00:00Z
+reason: "All stats verified against wiki.gg revision 36008. Values match canonical record."
+selected_operations: null
+excluded_operations: []
+conflict_dispositions: {}

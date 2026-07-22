@@ -1,0 +1,186 @@
+schema_name: proposal
+schema_version: proposal.v1
+status: active
+description: >
+  Schema for versioned factual proposals intended for canonical promotion.
+  A proposal binds a generated factual extraction to an immutable raw source
+  snapshot and declares field-level operations to apply to a canonical target.
+
+required_fields:
+  - schema_version
+  - proposal_id
+  - target_entity_id
+  - target_canonical_path
+  - source_document_id
+  - source_locator
+  - source_revision
+  - retained_snapshot_path
+  - retained_snapshot_hash
+  - generator_name
+  - generator_version
+  - generated_timestamp
+  - input_hash
+  - game_version
+  - operations
+  - expected_target_hash
+  - validation_state
+
+field_definitions:
+  schema_version:
+    type: string
+    required: true
+    allowed: [proposal.v1]
+    description: Schema version identifier for forward compatibility.
+
+  proposal_id:
+    type: string
+    required: true
+    pattern: "^prop-[a-z0-9-]+$"
+    description: Unique proposal identifier.
+
+  target_entity_id:
+    type: string
+    required: true
+    pattern: "^PW-(TOP|MECH|PROC|ENT-PAL|ENT-ITEM|ENT-LOC|TROUBLE|VER)-[a-z0-9-]+$"
+    description: Canonical entity ID the proposal targets.
+
+  target_canonical_path:
+    type: string
+    required: true
+    description: Relative repository path to the canonical target file.
+
+  source_document_id:
+    type: string
+    required: true
+    pattern: "^doc-[a-z0-9-]+$"
+    description: Source document record ID.
+
+  source_locator:
+    type: string
+    required: true
+    description: Direct URL or locator to the source material.
+
+  source_revision:
+    type: string
+    required: true
+    description: Source revision or version identifier at time of extraction.
+
+  retained_snapshot_path:
+    type: string
+    required: true
+    description: Relative path to the retained immutable raw snapshot.
+
+  retained_snapshot_hash:
+    type: string
+    required: true
+    pattern: "^sha256:[a-f0-9]{64}$"
+    description: SHA-256 content hash of the retained snapshot.
+
+  generator_name:
+    type: string
+    required: true
+    description: Name of the tool that generated this proposal.
+
+  generator_version:
+    type: string
+    required: true
+    description: Version of the generator tool.
+
+  generated_timestamp:
+    type: string
+    required: true
+    pattern: "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"
+    description: ISO 8601 timestamp of proposal generation.
+
+  input_hash:
+    type: string
+    required: true
+    pattern: "^sha256:[a-f0-9]{64}$"
+    description: SHA-256 hash of the generator's inputs for reproducibility.
+
+  game_version:
+    type: string
+    required: true
+    description: Game version at time of extraction.
+
+  operations:
+    type: array
+    required: true
+    description: Ordered list of field-level operations.
+    items:
+      type: object
+      required:
+        - field
+        - op
+        - value
+      properties:
+        field:
+          type: string
+          description: Dot-notation field path (e.g. stats.hp).
+        op:
+          type: string
+          allowed: [set, unset, append, remove, replace]
+          description: Operation type.
+        value:
+          description: New value (null for unset).
+        provenance:
+          type: object
+          description: Source evidence for this specific operation.
+          properties:
+            source_label:
+              type: string
+            revision_id:
+              type: string
+            source_page:
+              type: string
+
+  expected_target_hash:
+    type:
+      - string
+      - "null"
+    pattern: "^sha256:[a-f0-9]{64}$"
+    nullable: true
+    description: >
+      Expected SHA-256 hash of the canonical target before applying.
+      Null for new targets that do not yet exist.
+
+  uncertainty:
+    type: array
+    description: Statements about known uncertainty in this proposal.
+    items:
+      type: object
+      properties:
+        field:
+          type: string
+        note:
+          type: string
+
+  conflict_candidates:
+    type: array
+    description: Known or suspected conflicting sources.
+    items:
+      type: object
+      properties:
+        source_document_id:
+          type: string
+        field:
+          type: string
+        value:
+          description: Conflicting value from this source.
+
+  validation_state:
+    type: string
+    required: true
+    allowed: [valid, invalid, unvalidated]
+    description: Schema-level validation state.
+
+  provenance:
+    type: object
+    description: Per-operation provenance mapping.
+    properties:
+      source_label:
+        type: string
+      revision_id:
+        type: string
+      source_page:
+        type: string

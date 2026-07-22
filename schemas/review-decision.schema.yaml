@@ -1,0 +1,89 @@
+schema_name: review_decision
+schema_version: decision.v1
+status: active
+description: >
+  Schema for human or automated review decisions on proposals.
+  A decision selects which operations to apply and resolves conflicts.
+  The original proposal is not mutated by the decision.
+
+required_fields:
+  - schema_version
+  - decision_id
+  - proposal_id
+  - proposal_hash
+  - disposition
+  - reviewer
+  - timestamp
+  - reason
+
+field_definitions:
+  schema_version:
+    type: string
+    required: true
+    allowed: [decision.v1]
+    description: Schema version identifier.
+
+  decision_id:
+    type: string
+    required: true
+    pattern: "^dec-[a-z0-9-]+$"
+    description: Unique decision identifier.
+
+  proposal_id:
+    type: string
+    required: true
+    description: The proposal this decision applies to.
+
+  proposal_hash:
+    type: string
+    required: true
+    pattern: "^sha256:[a-f0-9]{64}$"
+    description: >
+      Hash of the proposal at time of review. Prevents applying a decision
+      to a modified proposal.
+
+  disposition:
+    type: string
+    required: true
+    allowed: [accept, reject, defer]
+    description: >
+      accept = apply all or selected operations;
+      reject = do not apply;
+      defer = postpone decision.
+
+  reviewer:
+    type: string
+    required: true
+    description: Identifier of the human or automated reviewer.
+
+  timestamp:
+    type: string
+    required: true
+    pattern: "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"
+    description: ISO 8601 timestamp of the decision.
+
+  reason:
+    type: string
+    required: true
+    description: Human-readable justification for the decision.
+
+  selected_operations:
+    type:
+      - array
+      - "null"
+    nullable: true
+    description: >
+      List of field paths to apply when disposing accept. Null means all
+      operations in the proposal.
+
+  excluded_operations:
+    type: array
+    default: []
+    description: Field paths explicitly rejected or excluded from acceptance.
+
+  conflict_dispositions:
+    type: object
+    default: {}
+    description: >
+      Map of field path to resolution string, e.g.
+      {"stats.hp": "accept_proposal", "movement.run_speed": "accept_conflict_source"}.

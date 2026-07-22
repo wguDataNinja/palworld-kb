@@ -1,0 +1,91 @@
+schema_name: audit_record
+schema_version: audit.v1
+status: active
+description: >
+  Schema for append-only audit records in the promotion audit log.
+  Every promotion action (plan, apply, rollback, validate) produces
+  one immutable audit record.
+
+required_fields:
+  - schema_version
+  - audit_id
+  - action
+  - actor
+  - timestamp
+  - success
+
+field_definitions:
+  schema_version:
+    type: string
+    required: true
+    allowed: [audit.v1]
+    description: Schema version identifier.
+
+  audit_id:
+    type: string
+    required: true
+    pattern: "^aud-[a-z0-9-]+$"
+    description: Unique audit record identifier.
+
+  action:
+    type: string
+    required: true
+    allowed: [plan, apply, rollback, validate, reject]
+    description: The action that produced this record.
+
+  actor:
+    type: string
+    required: true
+    description: Human or automated actor identifier.
+
+  timestamp:
+    type: string
+    required: true
+    pattern: "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"
+    description: ISO 8601 timestamp.
+
+  proposal_id:
+    type: string
+    required: false
+    description: Related proposal ID if applicable.
+
+  decision_id:
+    type: string
+    required: false
+    description: Related decision ID if applicable.
+
+  manifest_id:
+    type: string
+    required: false
+    description: Related manifest ID if applicable.
+
+  repository_commit:
+    type: string
+    required: false
+    description: Git commit SHA at time of action, if available.
+
+  prior_audit_head:
+    type:
+      - string
+      - "null"
+    nullable: true
+    description: Audit ID of the previous head record. Null for the first record.
+
+  resulting_audit_head:
+    type:
+      - string
+      - "null"
+    nullable: true
+    description: Audit ID of this record (the new head). Null on failure.
+
+  success:
+    type: boolean
+    required: true
+    description: Whether the action completed successfully.
+
+  error_details:
+    type:
+      - string
+      - "null"
+    nullable: true
+    description: Error details on failure. Must not contain secrets.
