@@ -16,6 +16,7 @@ class Encounter:
     elements: list[str] = field(default_factory=list)
     location: str = ""
     coordinates: str = ""
+    coordinate_precision: str = "approximate"
     capturable: bool = True
     repeatable: bool = True
     prerequisites: str = ""
@@ -33,6 +34,7 @@ class Encounter:
             "elements": self.elements,
             "location": self.location,
             "coordinates": self.coordinates,
+            "coordinate_precision": self.coordinate_precision,
             "capturable": self.capturable,
             "repeatable": self.repeatable,
             "prerequisites": self.prerequisites,
@@ -47,6 +49,7 @@ ENCOUNTERS: dict[str, Encounter] = {
         level=11, elements=["Ice", "Dragon"],
         location="East of the Ravine Entrance, SE of Fort Ruins",
         coordinates="-133, -481",
+        coordinate_precision="approximate",
         capturable=True, repeatable=True,
         rewards="Chillet capture, Technology Points, XP",
     ),

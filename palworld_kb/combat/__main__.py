@@ -59,7 +59,8 @@ def cmd_encounter(args):
     else:
         print(f"{enc.name} (Lv{enc.level})")
         print(f"  Type: {enc.encounter_type}, Elements: {', '.join(enc.elements)}")
-        print(f"  Location: {enc.location} ({enc.coordinates})")
+        print(f"  Location: {enc.location}")
+        print(f"  Coordinates: {enc.coordinates} ({enc.coordinate_precision})")
         print(f"  Capturable: {enc.capturable}, Repeatable: {enc.repeatable}")
         if enc.prerequisites:
             print(f"  Prerequisites: {enc.prerequisites}")
@@ -67,9 +68,10 @@ def cmd_encounter(args):
 
 def cmd_plan(args):
     available = [p.strip() for p in args.available_pals.split(",")] if args.available_pals else None
+    current_team = [p.strip() for p in args.current_team.split(",")] if args.current_team else None
     plan = plan_team(args.encounter, available_pals=available,
                      team_size=args.team_size, optimize=args.optimize,
-                     objective=args.objective)
+                     objective=args.objective, current_team=current_team)
     if args.json:
         print(json.dumps(plan.to_dict(), indent=2))
     else:
@@ -77,6 +79,10 @@ def cmd_plan(args):
         print(f"Elements: {plan.encounter.elements if plan.encounter else '?'}")
         print(f"Objective: {args.objective}, Criterion: {plan.criterion}")
         print(f"Elemental advantages: {plan.elemental_advantages}, disadvantages: {plan.elemental_disadvantages}")
+        if plan.roster_changes > 0:
+            print(f"Roster changes: {plan.roster_changes}")
+            for d in plan.roster_changes_detail:
+                print(f"  {d}")
         print()
         if plan.team:
             print("Team:")
@@ -150,8 +156,10 @@ def main():
     p.add_argument("--available-pals")
     p.add_argument("--team-size", type=int, default=5)
     p.add_argument("--optimize", choices=["balanced", "elemental_coverage",
-                   "offensive", "survivability"], default="balanced")
+                   "offensive", "survivability", "minimum_roster_changes"],
+                   default="balanced")
     p.add_argument("--objective", choices=["defeat", "capture"], default="defeat")
+    p.add_argument("--current-team", help="Current team slugs (comma-separated)")
     p.add_argument("--json", action="store_true")
     p.set_defaults(func=cmd_plan)
 

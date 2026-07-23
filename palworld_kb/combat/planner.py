@@ -134,6 +134,9 @@ class CombatPlan:
     missing_coverage: list[str] = field(default_factory=list)
     warnings: list[str] = field(default_factory=list)
     criterion: str = "balanced"
+    current_team: Optional[list[str]] = None
+    roster_changes: int = 0
+    roster_changes_detail: list[str] = field(default_factory=list)
 
     def to_dict(self) -> dict:
         return {
@@ -147,6 +150,8 @@ class CombatPlan:
             "missing_coverage": self.missing_coverage,
             "warnings": self.warnings,
             "criterion": self.criterion,
+            "roster_changes": self.roster_changes,
+            "roster_changes_detail": self.roster_changes_detail,
         }
 
 
@@ -157,6 +162,7 @@ def plan_team(
     optimize: str = "balanced",
     objective: str = "defeat",
     excluded_pals: Optional[list[str]] = None,
+    current_team: Optional[list[str]] = None,
 ) -> CombatPlan:
     enc = get_encounter(encounter_id)
     if not enc:
@@ -196,6 +202,8 @@ def plan_team(
             score = adv * 10 - disadv * 5 + (p["stats"].get("attack") or 50) * 0.5
         elif optimize == "survivability":
             score = -disadv * 10 + (p["stats"].get("defense") or 50) * 0.5 + (p["stats"].get("hp") or 50) * 0.3
+        elif optimize == "minimum_roster_changes":
+            score = adv * 10 - disadv * 8
         else:  # balanced
             score = adv * 8 - disadv * 6 + (p["stats"].get("attack") or 50) * 0.3 + (p["stats"].get("defense") or 50) * 0.2
 
@@ -242,6 +250,18 @@ def plan_team(
 
     if objective == "capture" and not enc.capturable:
         plan.warnings.append(f"{enc.name} cannot be captured")
+
+    if current_team:
+        plan.current_team = list(current_team)
+        current_slugs = {p.replace("PW-ENT-PAL-", "") for p in current_team}
+        new_slugs = {m["slug"] for m in plan.team}
+        removed = current_slugs - new_slugs
+        added = new_slugs - current_slugs
+        plan.roster_changes = len(removed) + len(added)
+        if removed:
+            plan.roster_changes_detail.append(f"Removed: {', '.join(sorted(removed))}")
+        if added:
+            plan.roster_changes_detail.append(f"Added: {', '.join(sorted(added))}")
 
     return plan
 

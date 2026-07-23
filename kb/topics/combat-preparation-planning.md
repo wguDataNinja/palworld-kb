@@ -68,6 +68,16 @@ When attacker or defender has multiple elements, check each matchup independentl
 | Legendary | ✅ Yes | ❌ Limited | Jetragon (Lv50), Frostallion (Lv50) |
 | Tower Boss | ❌ No | ✅ Yes | Zoe & Grizzbolt (Lv10) |
 
+## Optimization modes
+
+| Mode | Description |
+|------|-------------|
+| elemental_coverage | Maximize elemental advantages minus disadvantages |
+| offensive | Prioritize attack stat and elemental advantage |
+| survivability | Prioritize defense, HP, and elemental resistance |
+| balanced | Combine all factors equally |
+| minimum_roster_changes | Minimize team changes when a current team is provided |
+
 ## CLI usage
 
 ```bash
@@ -77,9 +87,14 @@ python3 -m palworld_kb.combat elements --attacker fire --defender grass
 # Encounter details
 python3 -m palworld_kb.combat encounter --id jetragon-legendary
 
-# Plan a team
+# Plan a team (all modes)
 python3 -m palworld_kb.combat plan --encounter anubis-field-boss \
   --available-pals penking,bushi,azurobe --team-size 4
+
+# Minimal roster changes
+python3 -m palworld_kb.combat plan --encounter anubis-field-boss \
+  --available-pals anubis,beakon,lamball,cattiva --current-team lamball,cattiva \
+  --optimize minimum_roster_changes
 
 # Roster gap analysis
 python3 -m palworld_kb.combat roster --encounter jetragon-legendary \
@@ -118,6 +133,6 @@ Given limited Pals, the planner identifies the missing elemental coverage and re
 1. **Active skills** are only available as frontmatter for a subset of Pals (the original Flying Mounts records). Most bulk-generated records have skills in prose sections only.
 2. **Passive skill effects** on combat performance are not modeled.
 3. **Exact damage calculations** are not available — the planner uses relative scoring.
-4. **Equipment stats** use tier estimates rather than exact game values.
-5. **Encounter coordinates** are approximate and should be confirmed in-game.
+4. **Equipment stats** use **heuristic tier estimates** rather than exact game values. No canonical weapon/armor item records exist. The preparation system's equipment recommendations (Crossbow, Musket, Assault Rifle, armor, spheres) are heuristic tiers, not exact canonical items. Exact item recommendations require canonical item records.
+5. **Encounter coordinates** are **approximate** (no precision label) and should be confirmed in-game. They come from community knowledge, not verified source documents.
 6. **Tower boss mechanics** (phases, special attacks) are not modeled in detail.
