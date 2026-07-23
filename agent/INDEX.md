@@ -72,6 +72,7 @@
 ### Prompts
 
 - [02 — Pilot Pal promotion workflow](inbox/session-23/02-pilot-pal-promotion-workflow.md)
+- [07 — Build unified progression planner](inbox/session-23/07-build-unified-player-progression-planner.md)
 
 ### Reports
 
@@ -80,3 +81,5 @@
 - [03 — Build trusted mount knowledge slice](reports/session-23/03-build-trusted-mount-knowledge-slice.md)
 - [04 — Build breeding planning system](reports/session-23/04-build-breeding-planning-system.md)
 - [05 — Build base operations planner](reports/session-23/05-build-base-operations-planner.md)
+- [06 — Build combat preparation planner](reports/session-23/06-build-combat-preparation-planner.md)
+- [07 — Build unified progression planner](reports/session-23/07-build-unified-player-progression-planner.md)
