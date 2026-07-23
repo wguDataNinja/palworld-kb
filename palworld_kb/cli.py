@@ -32,6 +32,9 @@ ALLOWED_OPERATIONS = {
     "get_source",
     "get_transcript_segment",
     "answer_flight_unlock",
+    "progression_assess",
+    "progression_plan",
+    "progression_next",
 }
 
 SUPPORTED_CONTRACT_VERSIONS = {"palworld.cli.v1"}
@@ -237,6 +240,12 @@ def _dispatch(request):
         return _handle_get_transcript_segment(request)
     elif operation == "answer_flight_unlock":
         return _handle_answer_flight_unlock(request)
+    elif operation == "progression_assess":
+        return _handle_progression_assess(request)
+    elif operation == "progression_plan":
+        return _handle_progression_plan(request)
+    elif operation == "progression_next":
+        return _handle_progression_next(request)
     else:
         raise UnsupportedOperation(operation)
 
@@ -319,6 +328,57 @@ def _handle_answer_flight_unlock(request):
     game_version = context.get("game_version", "1.0") if isinstance(context, dict) else "1.0"
     result = answer_flight_unlock(entity_id, game_version=game_version, request_id=request_id)
     return result
+
+
+def _handle_progression_assess(request):
+    from palworld_kb.progression.state import load_player_state
+    from palworld_kb.progression.planner import ProgressionPlanner
+    state_data = request.get("state", {})
+    state = load_player_state(state_data)
+    planner = ProgressionPlanner()
+    assessment = planner.assess(state)
+    return assessment.to_dict()
+
+
+def _handle_progression_plan(request):
+    from palworld_kb.progression.state import load_player_state
+    from palworld_kb.progression.capabilities import Goal, GoalType
+    from palworld_kb.progression.planner import ProgressionPlanner
+    state_data = request.get("state", {})
+    state = load_player_state(state_data)
+    goal_type = request.get("goal_type", "general_progression")
+    target = request.get("target", "")
+    max_depth = request.get("max_depth", 5)
+    max_actions = request.get("max_actions", 10)
+    optimization = request.get("optimization", "balanced")
+    goal = Goal(
+        goal_type=GoalType(goal_type),
+        target=target,
+        planning_depth=max_depth,
+        max_actions=max_actions,
+        optimization=optimization,
+    )
+    planner = ProgressionPlanner()
+    plan = planner.plan(state, goal=goal, max_depth=max_depth, max_actions=max_actions)
+    return plan.to_dict()
+
+
+def _handle_progression_next(request):
+    from palworld_kb.progression.state import load_player_state
+    from palworld_kb.progression.capabilities import Goal, GoalType
+    from palworld_kb.progression.planner import ProgressionPlanner
+    state_data = request.get("state", {})
+    state = load_player_state(state_data)
+    limit = request.get("limit", 5)
+    goal_type = request.get("goal_type", "general_progression")
+    planner = ProgressionPlanner()
+    goal = Goal(goal_type=GoalType(goal_type), max_actions=limit)
+    plan = planner.plan(state, goal=goal, max_depth=1, max_actions=limit)
+    return {
+        "state_level": state.player_level,
+        "actions": [a.to_dict() for a in plan.immediate_actions],
+        "stop_reason": plan.stop_reason,
+    }
 
 
 if __name__ == "__main__":
