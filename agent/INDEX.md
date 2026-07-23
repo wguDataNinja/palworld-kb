@@ -1,0 +1,66 @@
+# Agent evidence index
+
+`agent/` is operational evidence, not project authority.
+
+## Historical artifacts (pre-Session-19, flat layout)
+
+### Prompts
+
+- [2026-07-17 Codex UI and ingestion-readiness review](inbox/2026-07-17-codex-ui-ingestion-readiness-review.md)
+- [2026-07-17 Codex promotion foundation](inbox/2026-07-17-codex-promotion-foundation.md)
+- [2026-07-18 Codex Palworld workflow readiness audit](inbox/2026-07-18-codex-palworld-workflow-readiness-audit.md)
+
+### Reports
+
+- [2026-07-17 Codex UI and ingestion-readiness review](reports/2026-07-17-codex-ui-ingestion-readiness-review.md)
+- [2026-07-17 Codex promotion foundation](reports/2026-07-17-codex-promotion-foundation.md)
+- [2026-07-18 Codex Palworld workflow readiness audit](reports/2026-07-18-codex-palworld-workflow-readiness-audit.md)
+
+## Session 19
+
+### Prompts
+
+- [01 — Palworld workflow remediation](inbox/session-19/01-codex-palworld-workflow-remediation.md)
+
+### Reports
+
+- [01 — Palworld workflow remediation](reports/session-19/01-codex-palworld-workflow-remediation.md)
+
+## Session 20 (Hermes orchestration experiment)
+
+### Prompts
+
+- [01 — Pal coverage gap inventory](inbox/session-20/01-pal-coverage-gap-inventory.md)
+
+### Reports
+
+- [00 — Orchestration experiment retrospective](reports/session-20/00-orchestration-experiment-retrospective.md)
+- [01 — Pal coverage inventory](reports/session-20/01-pal-coverage-inventory.md)
+
+## Session 21
+
+### Prompts
+
+- [01 — Roadmap, vision, cross-repo review](inbox/session-21/01-codex-roadmap-vision-cross-repo-review.md)
+
+### Reports
+
+- [01 — Roadmap, vision, cross-repo review](reports/session-21/01-codex-roadmap-vision-cross-repo-review.md)
+
+## Session 22
+
+### Prompts
+
+- [01 — Repository state reconciliation](inbox/session-22/01-codex-repository-state-reconciliation.md)
+- [02 — Recover promotion and workflow state](inbox/session-22/02-codex-recover-promotion-and-workflow-state.md)
+- [03 — Bulk source provenance recovery](inbox/session-22/03-codex-bulk-source-provenance-recovery.md)
+- [04 — Finalize bulk Pal records](inbox/session-22/04-codex-finalize-bulk-pal-records.md)
+- [05 — Agent evidence and YouTube recovery](inbox/session-22/05-codex-agent-evidence-and-youtube-recovery.md)
+
+### Reports
+
+- [01 — Repository state reconciliation](reports/session-22/01-codex-repository-state-reconciliation.md)
+- [02 — Recover promotion and workflow state](reports/session-22/02-codex-recover-promotion-and-workflow-state.md)
+- [03 — Bulk source provenance recovery](reports/session-22/03-codex-bulk-source-provenance-recovery.md)
+- [04 — Finalize bulk Pal records](reports/session-22/04-codex-finalize-bulk-pal-records.md)
+- [05 — Agent evidence and YouTube recovery](reports/session-22/05-codex-agent-evidence-and-youtube-recovery.md)
