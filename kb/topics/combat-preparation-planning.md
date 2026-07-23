@@ -39,7 +39,7 @@ Palworld has 9 elements with offensive strengths and weaknesses:
 | Dark | Neutral, Dark | Dragon |
 | Dragon | Dark | Ice, Dragon |
 
-{source: wiki-gg-elemental-chart}
+{source: doc-wiki-gg-rideable-pals}
 {confidence: cross_referenced}
 
 ### Dual-element interactions
