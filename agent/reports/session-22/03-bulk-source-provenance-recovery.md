@@ -2,7 +2,7 @@
 id: agent-report-session-22-03-bulk-source-provenance-recovery
 title: Bulk Source Provenance Recovery
 date: 2026-07-22
-agent_type: codex
+agent_type: opencode
 session: session-22
 task: 03
 status: complete

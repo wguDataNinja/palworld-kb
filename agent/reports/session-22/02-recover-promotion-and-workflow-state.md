@@ -2,7 +2,7 @@
 id: agent-report-session-22-02-recover-promotion-and-workflow-state
 title: Recover Promotion and Workflow State
 date: 2026-07-22
-agent_type: codex
+agent_type: opencode
 session: session-22
 task: 02
 status: complete

@@ -2,12 +2,12 @@
 id: agent-prompt-session-22-02-recover-promotion-and-workflow-state
 title: Recover promotion and workflow state
 date: 2026-07-22
-agent_type: codex
+agent_type: opencode
 status: complete
 repository: palworld-kb
 session: session-22
 task: 02
-report: ../../reports/session-22/02-codex-recover-promotion-and-workflow-state.md
+report: ../../reports/session-22/02-recover-promotion-and-workflow-state.md
 mode: recovery-implementation
 ---
 

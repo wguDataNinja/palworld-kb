@@ -2,12 +2,12 @@
 id: agent-prompt-session-22-04-finalize-bulk-pal-records
 title: Finalize bulk Pal records
 date: 2026-07-23
-agent_type: codex
+agent_type: opencode
 status: complete
 repository: palworld-kb
 session: session-22
 task: 04
-report: ../../reports/session-22/04-codex-finalize-bulk-pal-records.md
+report: ../../reports/session-22/04-finalize-bulk-pal-records.md
 mode: implementation
 ---
 

@@ -2,7 +2,7 @@
 id: agent-report-session-22-04-finalize-bulk-pal-records
 title: Finalize Bulk Pal Records
 date: 2026-07-23
-agent_type: codex
+agent_type: opencode
 session: session-22
 task: 04
 status: complete

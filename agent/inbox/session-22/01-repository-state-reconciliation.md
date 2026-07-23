@@ -2,12 +2,12 @@
 id: agent-prompt-session-22-01-repository-state-reconciliation
 title: Reconcile Palworld repository state before further feature work
 date: 2026-07-22
-agent_type: codex
+agent_type: opencode
 status: complete
 repository: palworld-kb
 session: session-22
 task: 01
-report: ../../reports/session-22/01-codex-repository-state-reconciliation.md
+report: ../../reports/session-22/01-repository-state-reconciliation.md
 mode: recovery
 ---
 

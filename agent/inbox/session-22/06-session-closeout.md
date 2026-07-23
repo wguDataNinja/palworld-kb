@@ -2,12 +2,12 @@
 id: agent-prompt-session-22-06-session-closeout
 title: Session 22 Closeout
 date: 2026-07-23
-agent_type: codex
+agent_type: opencode
 status: active
 repository: palworld-kb
 session: session-22
 task: 06
-report: ../../reports/session-22/06-codex-session-closeout.md
+report: ../../reports/session-22/06-session-closeout.md
 mode: closeout
 ---
 

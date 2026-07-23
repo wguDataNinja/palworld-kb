@@ -2,12 +2,12 @@
 id: agent-prompt-session-22-03-bulk-source-provenance-recovery
 title: Recover provenance for bulk Pal records
 date: 2026-07-22
-agent_type: codex
+agent_type: opencode
 status: complete
 repository: palworld-kb
 session: session-22
 task: 03
-report: ../../reports/session-22/03-codex-bulk-source-provenance-recovery.md
+report: ../../reports/session-22/03-bulk-source-provenance-recovery.md
 mode: implementation
 ---
 

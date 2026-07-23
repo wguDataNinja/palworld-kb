@@ -2,7 +2,7 @@
 id: agent-report-session-22-01-repository-state-reconciliation
 title: Repository State Reconciliation
 date: 2026-07-22
-agent_type: codex
+agent_type: opencode
 session: session-22
 task: 01
 status: complete
@@ -178,12 +178,12 @@ YOUTUBE_ENV              — youtube_transcript_api version mismatch (environmen
 
 | Path | Referenced by | Status |
 |------|---------------|--------|
-| `agent/inbox/2026-07-17-codex-promotion-foundation.md` | Staged agent/INDEX.md | **MISSING** |
-| `agent/reports/2026-07-17-codex-promotion-foundation.md` | Staged agent/INDEX.md | **MISSING** |
-| `agent/inbox/2026-07-17-codex-ui-ingestion-readiness-review.md` | Staged agent/INDEX.md | **MISSING** |
-| `agent/reports/2026-07-17-codex-ui-ingestion-readiness-review.md` | Staged agent/INDEX.md | **MISSING** |
-| `agent/inbox/2026-07-18-codex-palworld-workflow-readiness-audit.md` | Staged agent/INDEX.md | **MISSING** |
-| `agent/reports/2026-07-18-codex-palworld-workflow-readiness-audit.md` | Staged agent/INDEX.md | **MISSING** |
+| `agent/inbox/2026-07-17-promotion-foundation.md` | Staged agent/INDEX.md | **MISSING** |
+| `agent/reports/2026-07-17-promotion-foundation.md` | Staged agent/INDEX.md | **MISSING** |
+| `agent/inbox/2026-07-17-ui-ingestion-readiness-review.md` | Staged agent/INDEX.md | **MISSING** |
+| `agent/reports/2026-07-17-ui-ingestion-readiness-review.md` | Staged agent/INDEX.md | **MISSING** |
+| `agent/inbox/2026-07-18-palworld-workflow-readiness-audit.md` | Staged agent/INDEX.md | **MISSING** |
+| `agent/reports/2026-07-18-palworld-workflow-readiness-audit.md` | Staged agent/INDEX.md | **MISSING** |
 | `agent/inbox/session-19/` files | Staged agent/INDEX.md | **MISSING** (directories don't exist) |
 | `agent/reports/session-19/` files | Staged agent/INDEX.md | **MISSING** (directories don't exist) |
 
@@ -556,7 +556,7 @@ The project uses `uv` for virtual environment management (`uv sync` creates `.ve
 ### ROADMAP.md Assessment
 
 ROADMAP.md (153 lines visible, 190 total) contains:
-1. A "Critique of Fast Codex" section criticizing vague planning — this is meta-commentary
+1. A "Critique of Fast OpenCode" section criticizing vague planning — this is meta-commentary
 2. A "Repository Roadmap" section with North Star, Current State, Workstreams (8), and Execution Chunks (9)
 3. High Reasoning Gates, Agent Assignment Model, Completion Criteria, Risks
 
@@ -572,7 +572,7 @@ Session 21 created:
 - `docs/palworld-integration-roadmap.md` — cross-repo dependency map with sts-workbench
 - `docs/design/llm-ui-composition.md` — UI architecture (Phase 2 work)
 - `schemas/canonical.schema.yaml` — `image_url` field addition
-- `agent/reports/session-21/01-codex-roadmap-vision-cross-repo-review.md`
+- `agent/reports/session-21/01-roadmap-vision-cross-repo-review.md`
 
 These were not approved as roadmap changes — they were documented as analysis and design. The `image_url` field was not reviewed as a schema change.
 
@@ -925,4 +925,4 @@ Untracked: unchanged (~212 files)
 
 ---
 
-*Report generated as `agent/reports/session-22/01-codex-repository-state-reconciliation.md`*
+*Report generated as `agent/reports/session-22/01-repository-state-reconciliation.md`*
