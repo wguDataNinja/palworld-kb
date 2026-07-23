@@ -19,7 +19,7 @@ INBOX = ROOT / "_inbox"
 GITIGNORE = ROOT / ".gitignore"
 
 FLAT_NAME = re.compile(r"^\d{4}-\d{2}-\d{2}-(codex|opencode)-[a-z0-9-]+\.md$")
-SESSION_NAME = re.compile(r"^\d{2}-(codex|opencode)-[a-z0-9-]+\.md$")
+SESSION_NAME = re.compile(r"^\d{2}-(?:codex-|opencode-)?[a-z0-9-]+\.md$")
 SESSION_DIR = re.compile(r"^session-\d+$")
 GPT_LOG = re.compile(r"^GPT-\d+\.md$")
 
