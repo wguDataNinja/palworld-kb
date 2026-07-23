@@ -2,7 +2,7 @@
 # Generated: 2026-07-11
 # Primary source: https://palworld.wiki.gg/wiki/Palpedia
 # Corroborating source: https://paldb.cc/en/Pals
-# Total entries: 159
+# Total entries: 161
 #
 # Entity-type: pal
 # Record depth: 1 (index-only, no Markdown files)
@@ -2751,5 +2751,40 @@ entities:
   - doc-paldb-pals-list
   path: null
   record_depth: 1
+  tags:
+  - pal
+- id: PW-ENT-PAL-fenglope
+  title: Fenglope
+  aliases: []
+  entity_type: pal
+  elements:
+  - Neutral
+  paldeck_number: '83'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: fenglope.md
+  record_depth: 2
+  tags:
+  - pal
+- id: PW-ENT-PAL-warsect
+  title: Warsect
+  aliases: []
+  entity_type: pal
+  elements:
+  - Ground
+  - Grass
+  paldeck_number: '113'
+  game_version: unknown
+  status: needs-verification
+  confidence: unverified
+  source_ids:
+  - doc-wiki-gg-palpedia
+  - doc-paldb-pals-list
+  path: warsect.md
+  record_depth: 2
   tags:
   - pal
