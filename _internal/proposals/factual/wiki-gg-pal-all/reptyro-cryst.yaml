@@ -1,0 +1,182 @@
+canonical_name: Reptyro Cryst
+elements:
+- Ice
+- Ground
+entity_id: PW-ENT-PAL-reptyro-cryst
+evidence:
+  attack:
+    raw_value: 105
+    revision_id: 36296
+    source_label: attack
+    source_page: Reptyro Cryst
+  defense:
+    raw_value: 130
+    revision_id: 36296
+    source_label: defense
+    source_page: Reptyro Cryst
+  elements:
+    raw_value:
+    - Ice
+    - Ground
+    revision_id: 36296
+    source_label: elements
+    source_page: Reptyro Cryst
+  hp:
+    raw_value: 110
+    revision_id: 36296
+    source_label: hp
+    source_page: Reptyro Cryst
+  nocturnal:
+    raw_value: false
+    revision_id: 36296
+    source_label: nocturnal
+    source_page: Reptyro Cryst
+  paldeck_number:
+    raw_value: '129'
+    revision_id: 36296
+    source_label: paldeck_number
+    source_page: Reptyro Cryst
+  partner_skill_description:
+    raw_value: Can be ridden. Improves efficiency of mining ores while mounted.
+    revision_id: 36296
+    source_label: partner_skill_description
+    source_page: Reptyro Cryst
+  partner_skill_name:
+    raw_value: Ice-Loving Beast
+    revision_id: 36296
+    source_label: partner_skill_name
+    source_page: Reptyro Cryst
+  required_gear:
+    raw_value: Reptyro Cryst Saddle
+    revision_id: 36296
+    source_label: required_gear
+    source_page: Reptyro Cryst
+  ride_sprint_speed:
+    raw_value: 1000
+    revision_id: 36296
+    source_label: ride_sprint_speed
+    source_page: Reptyro Cryst
+  run_speed:
+    raw_value: 550
+    revision_id: 36296
+    source_label: run_speed
+    source_page: Reptyro Cryst
+  sell_price:
+    raw_value: 738
+    revision_id: 36296
+    source_label: sell_price
+    source_page: Reptyro Cryst
+  size:
+    raw_value: Large
+    revision_id: 36296
+    source_label: size
+    source_page: Reptyro Cryst
+  stamina:
+    raw_value: 220
+    revision_id: 36296
+    source_label: stamina
+    source_page: Reptyro Cryst
+  walk_speed:
+    raw_value: 80
+    revision_id: 36296
+    source_label: walk_speed
+    source_page: Reptyro Cryst
+  work_suitability:
+    raw_value:
+    - &id001
+      level: 0
+      type: Kindling
+    - &id002
+      level: 0
+      type: Watering
+    - &id003
+      level: 0
+      type: Planting
+    - &id004
+      level: 0
+      type: Generating Electricity
+    - &id005
+      level: 0
+      type: Handiwork
+    - &id006
+      level: 0
+      type: Gathering
+    - &id007
+      level: 0
+      type: Lumbering
+    - &id008
+      level: 3
+      type: Mining
+    - &id009
+      level: 0
+      type: Medicine Production
+    - &id010
+      level: 3
+      type: Cooling
+    - &id011
+      level: 0
+      type: Transporting
+    - &id012
+      level: 0
+      type: Farming
+    revision_id: 36296
+    source_label: work_suitability
+    source_page: Reptyro Cryst
+field_status:
+  elements: populated
+  paldeck_number: populated
+  stats.attack: populated
+  stats.defense: populated
+  stats.hp: populated
+  stats.ride_sprint_speed: populated
+  stats.run_speed: populated
+  stats.stamina: populated
+  stats.walk_speed: populated
+  work_suitability: populated
+movement:
+  ride_sprint_speed: 1000
+  run_speed: 550
+  stamina: 220
+  walk_speed: 80
+paldeck_number: '129'
+parse_warnings: []
+source_document:
+  page_id: 798
+  page_title: Reptyro Cryst
+  retrieved_at: '2026-07-19T11:52:38.951898Z'
+  revision_id: 36296
+  url: https://palworld.wiki.gg/wiki/Reptyro_Cryst
+stats:
+  attack: 105
+  defense: 130
+  hp: 110
+unmapped_source_fields:
+- 'Passives (Passives): This Pal does not possess any particular Natural Passive Skill
+  .'
+- 'ActiveSkillsList (ActiveSkillsList): Lv 1 Ice Missile 40 Lv 7 Stone Blast 80 Lv
+  15 Iceberg 120 Lv 22 Crystal Breath 1'
+- 'TrustHP (Trust Health): 3.5 ( 2.4 )'
+- 'TrustAttack (Trust Attack): 2.3'
+- 'TrustDefense (Trust Defense): 1.3'
+- 'SlowWalkSpeed (Slow Walk Speed): 50'
+- 'RidingSwimDashSpeed (Riding Swim Dash Speed): 1000'
+- 'SwimSpeed (Swim Speed): 550'
+- 'TransportSpeed (Transporting Speed): 235'
+- 'ExperienceRatio (Experience Ratio): 1.0x  ( 10.0x )'
+- 'MaxHPRate (Max HP Rate): 1.0x'
+- 'ReceiveDamageRate (Receive Damage Rate): 1.0x  ( 0.24x )'
+- 'InflictDamageRate (Inflict Damage Rate): 1.0x'
+- 'CaptureRate (Capture Rate): 1.0x  ( 0.7x )'
+work_suitability:
+- *id001
+- *id002
+- *id003
+- *id004
+- *id005
+- *id006
+- *id007
+- *id008
+- *id009
+- *id010
+- *id011
+- *id012

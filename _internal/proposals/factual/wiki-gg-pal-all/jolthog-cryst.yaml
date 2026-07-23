@@ -1,0 +1,181 @@
+canonical_name: Jolthog Cryst
+elements:
+- Ice
+entity_id: PW-ENT-PAL-jolthog-cryst
+evidence:
+  attack:
+    raw_value: 75
+    revision_id: 35961
+    source_label: attack
+    source_page: Jolthog Cryst
+  defense:
+    raw_value: 80
+    revision_id: 35961
+    source_label: defense
+    source_page: Jolthog Cryst
+  elements:
+    raw_value:
+    - Ice
+    revision_id: 35961
+    source_label: elements
+    source_page: Jolthog Cryst
+  hp:
+    raw_value: 70
+    revision_id: 35961
+    source_label: hp
+    source_page: Jolthog Cryst
+  nocturnal:
+    raw_value: false
+    revision_id: 35961
+    source_label: nocturnal
+    source_page: Jolthog Cryst
+  paldeck_number:
+    raw_value: '15'
+    revision_id: 35961
+    source_label: paldeck_number
+    source_page: Jolthog Cryst
+  partner_skill_description:
+    raw_value: When activated, equips Jolthog Cryst to the player's hand. When thrown
+      at an enemy, causes an icy explosion upon impact.
+    revision_id: 35961
+    source_label: partner_skill_description
+    source_page: Jolthog Cryst
+  partner_skill_name:
+    raw_value: Cold Bomb
+    revision_id: 35961
+    source_label: partner_skill_name
+    source_page: Jolthog Cryst
+  required_gear:
+    raw_value: Jolthog Cryst's Gloves
+    revision_id: 35961
+    source_label: required_gear
+    source_page: Jolthog Cryst
+  ride_sprint_speed:
+    raw_value: 550
+    revision_id: 35961
+    source_label: ride_sprint_speed
+    source_page: Jolthog Cryst
+  run_speed:
+    raw_value: 400
+    revision_id: 35961
+    source_label: run_speed
+    source_page: Jolthog Cryst
+  sell_price:
+    raw_value: 107
+    revision_id: 35961
+    source_label: sell_price
+    source_page: Jolthog Cryst
+  size:
+    raw_value: Extra Small
+    revision_id: 35961
+    source_label: size
+    source_page: Jolthog Cryst
+  stamina:
+    raw_value: 100
+    revision_id: 35961
+    source_label: stamina
+    source_page: Jolthog Cryst
+  walk_speed:
+    raw_value: 60
+    revision_id: 35961
+    source_label: walk_speed
+    source_page: Jolthog Cryst
+  work_suitability:
+    raw_value:
+    - &id001
+      level: 0
+      type: Kindling
+    - &id002
+      level: 0
+      type: Watering
+    - &id003
+      level: 0
+      type: Planting
+    - &id004
+      level: 0
+      type: Generating Electricity
+    - &id005
+      level: 0
+      type: Handiwork
+    - &id006
+      level: 0
+      type: Gathering
+    - &id007
+      level: 0
+      type: Lumbering
+    - &id008
+      level: 0
+      type: Mining
+    - &id009
+      level: 0
+      type: Medicine Production
+    - &id010
+      level: 1
+      type: Cooling
+    - &id011
+      level: 0
+      type: Transporting
+    - &id012
+      level: 0
+      type: Farming
+    revision_id: 35961
+    source_label: work_suitability
+    source_page: Jolthog Cryst
+field_status:
+  elements: populated
+  paldeck_number: populated
+  stats.attack: populated
+  stats.defense: populated
+  stats.hp: populated
+  stats.ride_sprint_speed: populated
+  stats.run_speed: populated
+  stats.stamina: populated
+  stats.walk_speed: populated
+  work_suitability: populated
+movement:
+  ride_sprint_speed: 550
+  run_speed: 400
+  stamina: 100
+  walk_speed: 60
+paldeck_number: '15'
+parse_warnings: []
+source_document:
+  page_id: 715
+  page_title: Jolthog Cryst
+  retrieved_at: '2026-07-19T11:52:04.545589Z'
+  revision_id: 35961
+  url: https://palworld.wiki.gg/wiki/Jolthog_Cryst
+stats:
+  attack: 75
+  defense: 80
+  hp: 70
+unmapped_source_fields:
+- 'Passives (Passives): This Pal does not possess any particular Natural Passive Skill
+  .'
+- 'ActiveSkillsList (ActiveSkillsList): Lv 1 Ice Missile 40 Lv 7 Power Shot 80 Lv
+  15 Iceberg 120 Lv 22 Power Bomb 120 Lv'
+- 'TrustHP (Trust Health): 5.5 ( 4.8 )'
+- 'TrustAttack (Trust Attack): 3.5'
+- 'TrustDefense (Trust Defense): 3.3'
+- 'SlowWalkSpeed (Slow Walk Speed): 30'
+- 'RidingSwimDashSpeed (Riding Swim Dash Speed): 165'
+- 'SwimSpeed (Swim Speed): 120'
+- 'TransportSpeed (Transporting Speed): 215'
+- 'ExperienceRatio (Experience Ratio): 1.0x  ( 10.0x )'
+- 'MaxHPRate (Max HP Rate): 1.0x'
+- 'ReceiveDamageRate (Receive Damage Rate): 1.0x  ( 0.24x )'
+- 'InflictDamageRate (Inflict Damage Rate): 1.0x'
+- 'CaptureRate (Capture Rate): 1.0x  ( 0.7x )'
+work_suitability:
+- *id001
+- *id002
+- *id003
+- *id004
+- *id005
+- *id006
+- *id007
+- *id008
+- *id009
+- *id010
+- *id011
+- *id012

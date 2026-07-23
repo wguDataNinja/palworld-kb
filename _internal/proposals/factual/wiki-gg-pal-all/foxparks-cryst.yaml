@@ -1,0 +1,180 @@
+canonical_name: Foxparks Cryst
+elements:
+- Ice
+entity_id: PW-ENT-PAL-foxparks-cryst
+evidence:
+  attack:
+    raw_value: 80
+    revision_id: 35879
+    source_label: attack
+    source_page: Foxparks Cryst
+  defense:
+    raw_value: 70
+    revision_id: 35879
+    source_label: defense
+    source_page: Foxparks Cryst
+  elements:
+    raw_value:
+    - Ice
+    revision_id: 35879
+    source_label: elements
+    source_page: Foxparks Cryst
+  hp:
+    raw_value: 65
+    revision_id: 35879
+    source_label: hp
+    source_page: Foxparks Cryst
+  nocturnal:
+    raw_value: false
+    revision_id: 35879
+    source_label: nocturnal
+    source_page: Foxparks Cryst
+  paldeck_number:
+    raw_value: '29'
+    revision_id: 35879
+    source_label: paldeck_number
+    source_page: Foxparks Cryst
+  partner_skill_description:
+    raw_value: When activated, equips to the player and attacks using frigid air.
+    revision_id: 35879
+    source_label: partner_skill_description
+    source_page: Foxparks Cryst
+  partner_skill_name:
+    raw_value: Huggy Frost
+    revision_id: 35879
+    source_label: partner_skill_name
+    source_page: Foxparks Cryst
+  required_gear:
+    raw_value: Foxparks Cryst's Harness
+    revision_id: 35879
+    source_label: required_gear
+    source_page: Foxparks Cryst
+  ride_sprint_speed:
+    raw_value: 550
+    revision_id: 35879
+    source_label: ride_sprint_speed
+    source_page: Foxparks Cryst
+  run_speed:
+    raw_value: 400
+    revision_id: 35879
+    source_label: run_speed
+    source_page: Foxparks Cryst
+  sell_price:
+    raw_value: 141
+    revision_id: 35879
+    source_label: sell_price
+    source_page: Foxparks Cryst
+  size:
+    raw_value: Extra Small
+    revision_id: 35879
+    source_label: size
+    source_page: Foxparks Cryst
+  stamina:
+    raw_value: 100
+    revision_id: 35879
+    source_label: stamina
+    source_page: Foxparks Cryst
+  walk_speed:
+    raw_value: 80
+    revision_id: 35879
+    source_label: walk_speed
+    source_page: Foxparks Cryst
+  work_suitability:
+    raw_value:
+    - &id001
+      level: 0
+      type: Kindling
+    - &id002
+      level: 0
+      type: Watering
+    - &id003
+      level: 0
+      type: Planting
+    - &id004
+      level: 0
+      type: Generating Electricity
+    - &id005
+      level: 0
+      type: Handiwork
+    - &id006
+      level: 0
+      type: Gathering
+    - &id007
+      level: 0
+      type: Lumbering
+    - &id008
+      level: 0
+      type: Mining
+    - &id009
+      level: 0
+      type: Medicine Production
+    - &id010
+      level: 2
+      type: Cooling
+    - &id011
+      level: 0
+      type: Transporting
+    - &id012
+      level: 0
+      type: Farming
+    revision_id: 35879
+    source_label: work_suitability
+    source_page: Foxparks Cryst
+field_status:
+  elements: populated
+  paldeck_number: populated
+  stats.attack: populated
+  stats.defense: populated
+  stats.hp: populated
+  stats.ride_sprint_speed: populated
+  stats.run_speed: populated
+  stats.stamina: populated
+  stats.walk_speed: populated
+  work_suitability: populated
+movement:
+  ride_sprint_speed: 550
+  run_speed: 400
+  stamina: 100
+  walk_speed: 80
+paldeck_number: '29'
+parse_warnings: []
+source_document:
+  page_id: 5814
+  page_title: Foxparks Cryst
+  retrieved_at: '2026-07-19T11:51:50.603248Z'
+  revision_id: 35879
+  url: https://palworld.wiki.gg/wiki/Foxparks_Cryst
+stats:
+  attack: 80
+  defense: 70
+  hp: 65
+unmapped_source_fields:
+- 'Passives (Passives): This Pal does not possess any particular Natural Passive Skill
+  .'
+- 'ActiveSkillsList (ActiveSkillsList): Lv 1 Ice Missile 40 Lv 7 Hydro Jet 40 Lv 15
+  Icicle Cutter 80 Lv 22 Iceberg 120 L'
+- 'TrustHP (Trust Health): 5.8 ( 5.1 )'
+- 'TrustAttack (Trust Attack): 3.3'
+- 'TrustDefense (Trust Defense): 3.7'
+- 'SlowWalkSpeed (Slow Walk Speed): 40 ( 75 )'
+- 'RidingSwimDashSpeed (Riding Swim Dash Speed): 165 ( 150 )'
+- 'SwimSpeed (Swim Speed): 120 ( 150 )'
+- 'TransportSpeed (Transporting Speed): 240'
+- 'ExperienceRatio (Experience Ratio): 1.0x  ( 10.0x )'
+- 'MaxHPRate (Max HP Rate): 1.0x'
+- 'ReceiveDamageRate (Receive Damage Rate): 1.3x  ( 0.24x )'
+- 'InflictDamageRate (Inflict Damage Rate): 1.0x'
+- 'CaptureRate (Capture Rate): 1.1x  ( 0.77x )'
+work_suitability:
+- *id001
+- *id002
+- *id003
+- *id004
+- *id005
+- *id006
+- *id007
+- *id008
+- *id009
+- *id010
+- *id011
+- *id012

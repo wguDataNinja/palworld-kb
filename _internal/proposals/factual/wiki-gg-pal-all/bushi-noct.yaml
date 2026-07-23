@@ -1,0 +1,177 @@
+canonical_name: Bushi Noct
+elements:
+- Fire
+- Dark
+entity_id: PW-ENT-PAL-bushi-noct
+evidence:
+  attack:
+    raw_value: 130
+    revision_id: 36395
+    source_label: attack
+    source_page: Bushi Noct
+  defense:
+    raw_value: 80
+    revision_id: 36395
+    source_label: defense
+    source_page: Bushi Noct
+  elements:
+    raw_value:
+    - Fire
+    - Dark
+    revision_id: 36395
+    source_label: elements
+    source_page: Bushi Noct
+  hp:
+    raw_value: 80
+    revision_id: 36395
+    source_label: hp
+    source_page: Bushi Noct
+  nocturnal:
+    raw_value: true
+    revision_id: 36395
+    source_label: nocturnal
+    source_page: Bushi Noct
+  paldeck_number:
+    raw_value: '85'
+    revision_id: 36395
+    source_label: paldeck_number
+    source_page: Bushi Noct
+  partner_skill_description:
+    raw_value: When activated, attacks targeted enemy with a powerful Iaigiri .
+    revision_id: 36395
+    source_label: partner_skill_description
+    source_page: Bushi Noct
+  partner_skill_name:
+    raw_value: Flash Blade
+    revision_id: 36395
+    source_label: partner_skill_name
+    source_page: Bushi Noct
+  ride_sprint_speed:
+    raw_value: 900
+    revision_id: 36395
+    source_label: ride_sprint_speed
+    source_page: Bushi Noct
+  run_speed:
+    raw_value: 600
+    revision_id: 36395
+    source_label: run_speed
+    source_page: Bushi Noct
+  sell_price:
+    raw_value: 452
+    revision_id: 36395
+    source_label: sell_price
+    source_page: Bushi Noct
+  size:
+    raw_value: Medium
+    revision_id: 36395
+    source_label: size
+    source_page: Bushi Noct
+  stamina:
+    raw_value: 100
+    revision_id: 36395
+    source_label: stamina
+    source_page: Bushi Noct
+  walk_speed:
+    raw_value: 160
+    revision_id: 36395
+    source_label: walk_speed
+    source_page: Bushi Noct
+  work_suitability:
+    raw_value:
+    - &id001
+      level: 2
+      type: Kindling
+    - &id002
+      level: 0
+      type: Watering
+    - &id003
+      level: 0
+      type: Planting
+    - &id004
+      level: 0
+      type: Generating Electricity
+    - &id005
+      level: 2
+      type: Handiwork
+    - &id006
+      level: 1
+      type: Gathering
+    - &id007
+      level: 5
+      type: Lumbering
+    - &id008
+      level: 0
+      type: Mining
+    - &id009
+      level: 0
+      type: Medicine Production
+    - &id010
+      level: 0
+      type: Cooling
+    - &id011
+      level: 2
+      type: Transporting
+    - &id012
+      level: 0
+      type: Farming
+    revision_id: 36395
+    source_label: work_suitability
+    source_page: Bushi Noct
+field_status:
+  elements: populated
+  paldeck_number: populated
+  stats.attack: populated
+  stats.defense: populated
+  stats.hp: populated
+  stats.ride_sprint_speed: populated
+  stats.run_speed: populated
+  stats.stamina: populated
+  stats.walk_speed: populated
+  work_suitability: populated
+movement:
+  ride_sprint_speed: 900
+  run_speed: 600
+  stamina: 100
+  walk_speed: 160
+paldeck_number: '85'
+parse_warnings: []
+source_document:
+  page_id: 4280
+  page_title: Bushi Noct
+  retrieved_at: '2026-07-19T11:51:34.611041Z'
+  revision_id: 36395
+  url: https://palworld.wiki.gg/wiki/Bushi_Noct
+stats:
+  attack: 130
+  defense: 80
+  hp: 80
+unmapped_source_fields:
+- 'Passives (Passives): This Pal does not possess any particular Natural Passive Skill
+  .'
+- 'ActiveSkillsList (ActiveSkillsList): Lv 1 Spirit Fire 80 Lv 7 Umbral Surge 40 Lv
+  15 Dark Cannon 70 Lv 18 Iaigiri 65 L'
+- 'TrustHP (Trust Health): 5.0 ( 4.2 )'
+- 'TrustAttack (Trust Attack): 1.3'
+- 'TrustDefense (Trust Defense): 3.3'
+- 'SlowWalkSpeed (Slow Walk Speed): 80'
+- 'RidingSwimDashSpeed (Riding Swim Dash Speed): 50'
+- 'SwimSpeed (Swim Speed): 50'
+- 'TransportSpeed (Transporting Speed): 320'
+- 'ExperienceRatio (Experience Ratio): 1.0x  ( 10.0x )'
+- 'MaxHPRate (Max HP Rate): 1.0x'
+- 'ReceiveDamageRate (Receive Damage Rate): 1.0x  ( 0.24x )'
+- 'InflictDamageRate (Inflict Damage Rate): 1.0x'
+- 'CaptureRate (Capture Rate): 1.0x  ( 0.7x )'
+work_suitability:
+- *id001
+- *id002
+- *id003
+- *id004
+- *id005
+- *id006
+- *id007
+- *id008
+- *id009
+- *id010
+- *id011
+- *id012

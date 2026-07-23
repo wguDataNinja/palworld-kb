@@ -1,0 +1,183 @@
+canonical_name: Mammorest Cryst
+elements:
+- Ice
+- Ground
+entity_id: PW-ENT-PAL-mammorest-cryst
+evidence:
+  attack:
+    raw_value: 85
+    revision_id: 36275
+    source_label: attack
+    source_page: Mammorest Cryst
+  defense:
+    raw_value: 90
+    revision_id: 36275
+    source_label: defense
+    source_page: Mammorest Cryst
+  elements:
+    raw_value:
+    - Ice
+    - Ground
+    revision_id: 36275
+    source_label: elements
+    source_page: Mammorest Cryst
+  hp:
+    raw_value: 150
+    revision_id: 36275
+    source_label: hp
+    source_page: Mammorest Cryst
+  nocturnal:
+    raw_value: false
+    revision_id: 36275
+    source_label: nocturnal
+    source_page: Mammorest Cryst
+  paldeck_number:
+    raw_value: '87'
+    revision_id: 36275
+    source_label: paldeck_number
+    source_page: Mammorest Cryst
+  partner_skill_description:
+    raw_value: Can be ridden. Improves efficiency of cutting trees and mining ores
+      while mounted.
+    revision_id: 36275
+    source_label: partner_skill_description
+    source_page: Mammorest Cryst
+  partner_skill_name:
+    raw_value: Ice Crusher
+    revision_id: 36275
+    source_label: partner_skill_name
+    source_page: Mammorest Cryst
+  required_gear:
+    raw_value: Mammorest Cryst Saddle
+    revision_id: 36275
+    source_label: required_gear
+    source_page: Mammorest Cryst
+  ride_sprint_speed:
+    raw_value: 1030
+    revision_id: 36275
+    source_label: ride_sprint_speed
+    source_page: Mammorest Cryst
+  run_speed:
+    raw_value: 600
+    revision_id: 36275
+    source_label: run_speed
+    source_page: Mammorest Cryst
+  sell_price:
+    raw_value: 958
+    revision_id: 36275
+    source_label: sell_price
+    source_page: Mammorest Cryst
+  size:
+    raw_value: Extra Large
+    revision_id: 36275
+    source_label: size
+    source_page: Mammorest Cryst
+  stamina:
+    raw_value: 180
+    revision_id: 36275
+    source_label: stamina
+    source_page: Mammorest Cryst
+  walk_speed:
+    raw_value: 135
+    revision_id: 36275
+    source_label: walk_speed
+    source_page: Mammorest Cryst
+  work_suitability:
+    raw_value:
+    - &id001
+      level: 0
+      type: Kindling
+    - &id002
+      level: 0
+      type: Watering
+    - &id003
+      level: 0
+      type: Planting
+    - &id004
+      level: 0
+      type: Generating Electricity
+    - &id005
+      level: 0
+      type: Handiwork
+    - &id006
+      level: 0
+      type: Gathering
+    - &id007
+      level: 5
+      type: Lumbering
+    - &id008
+      level: 4
+      type: Mining
+    - &id009
+      level: 0
+      type: Medicine Production
+    - &id010
+      level: 5
+      type: Cooling
+    - &id011
+      level: 0
+      type: Transporting
+    - &id012
+      level: 0
+      type: Farming
+    revision_id: 36275
+    source_label: work_suitability
+    source_page: Mammorest Cryst
+field_status:
+  elements: populated
+  paldeck_number: populated
+  stats.attack: populated
+  stats.defense: populated
+  stats.hp: populated
+  stats.ride_sprint_speed: populated
+  stats.run_speed: populated
+  stats.stamina: populated
+  stats.walk_speed: populated
+  work_suitability: populated
+movement:
+  ride_sprint_speed: 1030
+  run_speed: 600
+  stamina: 180
+  walk_speed: 135
+paldeck_number: '87'
+parse_warnings: []
+source_document:
+  page_id: 790
+  page_title: Mammorest Cryst
+  retrieved_at: '2026-07-19T11:52:24.972421Z'
+  revision_id: 36275
+  url: https://palworld.wiki.gg/wiki/Mammorest_Cryst
+stats:
+  attack: 85
+  defense: 90
+  hp: 150
+unmapped_source_fields:
+- 'Passives (Passives): This Pal does not possess any particular Natural Passive Skill
+  .'
+- 'ActiveSkillsList (ActiveSkillsList): Lv 1 Stone Cannon 120 Lv 7 Icicle Cutter 80
+  Lv 15 Power Bomb 120 Lv 22 Iceberg 1'
+- 'TrustHP (Trust Health): 1.5 ( 0.1 )'
+- 'TrustAttack (Trust Attack): 3.1'
+- 'TrustDefense (Trust Defense): 2.9'
+- 'SlowWalkSpeed (Slow Walk Speed): 100'
+- 'RidingSwimDashSpeed (Riding Swim Dash Speed): 309'
+- 'SwimSpeed (Swim Speed): 180'
+- 'TransportSpeed (Transporting Speed): 282'
+- 'ExperienceRatio (Experience Ratio): 1.0x  ( 10.0x )'
+- 'MaxHPRate (Max HP Rate): 1.0x'
+- 'ReceiveDamageRate (Receive Damage Rate): 1.0x  ( 0.24x )'
+- 'InflictDamageRate (Inflict Damage Rate): 1.0x'
+- 'CaptureRate (Capture Rate): 1.0x  ( 0.7x )'
+work_suitability:
+- *id001
+- *id002
+- *id003
+- *id004
+- *id005
+- *id006
+- *id007
+- *id008
+- *id009
+- *id010
+- *id011
+- *id012

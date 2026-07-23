@@ -1,0 +1,232 @@
+batch: variant-forms
+date: '2026-07-19T11:52:57Z'
+failed: 2
+passed: 43
+results:
+- field_count: 7
+  page_title: Azurobe Cryst
+  proposal_path: /Users/buddy/projects/palworld-kb/_internal/proposals/factual/wiki-gg-pal-all/azurobe-cryst.yaml
+  status: ok
+  warnings: []
+- field_count: 7
+  page_title: Blazehowl Noct
+  proposal_path: /Users/buddy/projects/palworld-kb/_internal/proposals/factual/wiki-gg-pal-all/blazehowl-noct.yaml
+  status: ok
+  warnings: []
+- field_count: 7
+  page_title: Broncherry Aqua
+  proposal_path: /Users/buddy/projects/palworld-kb/_internal/proposals/factual/wiki-gg-pal-all/broncherry-aqua.yaml
+  status: ok
+  warnings: []
+- field_count: 6
+  page_title: Bushi Noct
+  proposal_path: /Users/buddy/projects/palworld-kb/_internal/proposals/factual/wiki-gg-pal-all/bushi-noct.yaml
+  status: ok
+  warnings: []
+- field_count: 6
+  page_title: Caprity Noct
+  proposal_path: /Users/buddy/projects/palworld-kb/_internal/proposals/factual/wiki-gg-pal-all/caprity-noct.yaml
+  status: ok
+  warnings: []
+- field_count: 7
+  page_title: Celaray Lux
+  proposal_path: /Users/buddy/projects/palworld-kb/_internal/proposals/factual/wiki-gg-pal-all/celaray-lux.yaml
+  status: ok
+  warnings: []
+- field_count: 7
+  page_title: Chillet Ignis
+  proposal_path: /Users/buddy/projects/palworld-kb/_internal/proposals/factual/wiki-gg-pal-all/chillet-ignis.yaml
+  status: ok
+  warnings: []
+- field_count: 7
+  page_title: Dazzi Noct
+  proposal_path: /Users/buddy/projects/palworld-kb/_internal/proposals/factual/wiki-gg-pal-all/dazzi-noct.yaml
+  status: ok
+  warnings: []
+- field_count: 7
+  page_title: Dinossom Lux
+  proposal_path: /Users/buddy/projects/palworld-kb/_internal/proposals/factual/wiki-gg-pal-all/dinossom-lux.yaml
+  status: ok
+  warnings: []
+- field_count: 7
+  page_title: Eikthyrdeer Terra
+  proposal_path: /Users/buddy/projects/palworld-kb/_internal/proposals/factual/wiki-gg-pal-all/eikthyrdeer-terra.yaml
+  status: ok
+  warnings: []
+- field_count: 7
+  page_title: Elphidran Aqua
+  proposal_path: /Users/buddy/projects/palworld-kb/_internal/proposals/factual/wiki-gg-pal-all/elphidran-aqua.yaml
+  status: ok
+  warnings: []
+- field_count: 7
+  page_title: Foxparks Cryst
+  proposal_path: /Users/buddy/projects/palworld-kb/_internal/proposals/factual/wiki-gg-pal-all/foxparks-cryst.yaml
+  status: ok
+  warnings: []
+- field_count: 7
+  page_title: Frostallion Noct
+  proposal_path: /Users/buddy/projects/palworld-kb/_internal/proposals/factual/wiki-gg-pal-all/frostallion-noct.yaml
+  status: ok
+  warnings: []
+- field_count: 6
+  page_title: Fuack Ignis
+  proposal_path: /Users/buddy/projects/palworld-kb/_internal/proposals/factual/wiki-gg-pal-all/fuack-ignis.yaml
+  status: ok
+  warnings: []
+- field_count: 6
+  page_title: Gobfin Ignis
+  proposal_path: /Users/buddy/projects/palworld-kb/_internal/proposals/factual/wiki-gg-pal-all/gobfin-ignis.yaml
+  status: ok
+  warnings: []
+- field_count: 6
+  page_title: Gorirat Terra
+  proposal_path: /Users/buddy/projects/palworld-kb/_internal/proposals/factual/wiki-gg-pal-all/gorirat-terra.yaml
+  status: ok
+  warnings: []
+- field_count: 7
+  page_title: Hangyu Cryst
+  proposal_path: /Users/buddy/projects/palworld-kb/_internal/proposals/factual/wiki-gg-pal-all/hangyu-cryst.yaml
+  status: ok
+  warnings: []
+- field_count: 6
+  page_title: Incineram Noct
+  proposal_path: /Users/buddy/projects/palworld-kb/_internal/proposals/factual/wiki-gg-pal-all/incineram-noct.yaml
+  status: ok
+  warnings: []
+- field_count: 7
+  page_title: Jolthog Cryst
+  proposal_path: /Users/buddy/projects/palworld-kb/_internal/proposals/factual/wiki-gg-pal-all/jolthog-cryst.yaml
+  status: ok
+  warnings: []
+- field_count: 7
+  page_title: Jormuntide Ignis
+  proposal_path: /Users/buddy/projects/palworld-kb/_internal/proposals/factual/wiki-gg-pal-all/jormuntide-ignis.yaml
+  status: ok
+  warnings: []
+- field_count: 6
+  page_title: Katress Ignis
+  proposal_path: /Users/buddy/projects/palworld-kb/_internal/proposals/factual/wiki-gg-pal-all/katress-ignis.yaml
+  status: ok
+  warnings: []
+- field_count: 6
+  page_title: Kelpsea Ignis
+  proposal_path: /Users/buddy/projects/palworld-kb/_internal/proposals/factual/wiki-gg-pal-all/kelpsea-ignis.yaml
+  status: ok
+  warnings: []
+- field_count: 7
+  page_title: Killamari Primo
+  proposal_path: /Users/buddy/projects/palworld-kb/_internal/proposals/factual/wiki-gg-pal-all/killamari-primo.yaml
+  status: ok
+  warnings: []
+- field_count: 7
+  page_title: Kingpaca Cryst
+  proposal_path: /Users/buddy/projects/palworld-kb/_internal/proposals/factual/wiki-gg-pal-all/kingpaca-cryst.yaml
+  status: ok
+  warnings: []
+- field_count: 7
+  page_title: Kitsun Noct
+  proposal_path: /Users/buddy/projects/palworld-kb/_internal/proposals/factual/wiki-gg-pal-all/kitsun-noct.yaml
+  status: ok
+  warnings: []
+- field_count: 6
+  page_title: Leezpunk Ignis
+  proposal_path: /Users/buddy/projects/palworld-kb/_internal/proposals/factual/wiki-gg-pal-all/leezpunk-ignis.yaml
+  status: ok
+  warnings: []
+- field_count: 6
+  page_title: Loupmoon Cryst
+  proposal_path: /Users/buddy/projects/palworld-kb/_internal/proposals/factual/wiki-gg-pal-all/loupmoon-cryst.yaml
+  status: ok
+  warnings: []
+- field_count: 6
+  page_title: Lyleen Noct
+  proposal_path: /Users/buddy/projects/palworld-kb/_internal/proposals/factual/wiki-gg-pal-all/lyleen-noct.yaml
+  status: ok
+  warnings: []
+- field_count: 7
+  page_title: Mammorest Cryst
+  proposal_path: /Users/buddy/projects/palworld-kb/_internal/proposals/factual/wiki-gg-pal-all/mammorest-cryst.yaml
+  status: ok
+  warnings: []
+- field_count: 6
+  page_title: Mau Cryst
+  proposal_path: /Users/buddy/projects/palworld-kb/_internal/proposals/factual/wiki-gg-pal-all/mau-cryst.yaml
+  status: ok
+  warnings: []
+- field_count: 7
+  page_title: Mossanda Lux
+  proposal_path: /Users/buddy/projects/palworld-kb/_internal/proposals/factual/wiki-gg-pal-all/mossanda-lux.yaml
+  status: ok
+  warnings: []
+- field_count: 7
+  page_title: Pengullet Lux
+  proposal_path: /Users/buddy/projects/palworld-kb/_internal/proposals/factual/wiki-gg-pal-all/pengullet-lux.yaml
+  status: ok
+  warnings: []
+- field_count: 6
+  page_title: Penking Lux
+  proposal_path: /Users/buddy/projects/palworld-kb/_internal/proposals/factual/wiki-gg-pal-all/penking-lux.yaml
+  status: ok
+  warnings: []
+- field_count: 7
+  page_title: Pyrin Noct
+  proposal_path: /Users/buddy/projects/palworld-kb/_internal/proposals/factual/wiki-gg-pal-all/pyrin-noct.yaml
+  status: ok
+  warnings: []
+- field_count: 7
+  page_title: Relaxaurus Lux
+  proposal_path: /Users/buddy/projects/palworld-kb/_internal/proposals/factual/wiki-gg-pal-all/relaxaurus-lux.yaml
+  status: ok
+  warnings: []
+- field_count: 7
+  page_title: Reptyro Cryst
+  proposal_path: /Users/buddy/projects/palworld-kb/_internal/proposals/factual/wiki-gg-pal-all/reptyro-cryst.yaml
+  status: ok
+  warnings: []
+- field_count: 6
+  page_title: Ribbuny Botan
+  proposal_path: /Users/buddy/projects/palworld-kb/_internal/proposals/factual/wiki-gg-pal-all/ribbuny-botan.yaml
+  status: ok
+  warnings: []
+- field_count: 6
+  page_title: Robinquill Terra
+  proposal_path: /Users/buddy/projects/palworld-kb/_internal/proposals/factual/wiki-gg-pal-all/robinquill-terra.yaml
+  status: ok
+  warnings: []
+- field_count: 7
+  page_title: Surfent Terra
+  proposal_path: /Users/buddy/projects/palworld-kb/_internal/proposals/factual/wiki-gg-pal-all/surfent-terra.yaml
+  status: ok
+  warnings: []
+- field_count: 7
+  page_title: Suzaku Aqua
+  proposal_path: /Users/buddy/projects/palworld-kb/_internal/proposals/factual/wiki-gg-pal-all/suzaku-aqua.yaml
+  status: ok
+  warnings: []
+- field_count: 0
+  page_title: Univolt Cryst
+  proposal_path: ''
+  status: fetch_failed
+  warnings: []
+- field_count: 0
+  page_title: Vaelet Cryst
+  proposal_path: ''
+  status: fetch_failed
+  warnings: []
+- field_count: 7
+  page_title: Vanwyrm Cryst
+  proposal_path: /Users/buddy/projects/palworld-kb/_internal/proposals/factual/wiki-gg-pal-all/vanwyrm-cryst.yaml
+  status: ok
+  warnings: []
+- field_count: 6
+  page_title: Wixen Noct
+  proposal_path: /Users/buddy/projects/palworld-kb/_internal/proposals/factual/wiki-gg-pal-all/wixen-noct.yaml
+  status: ok
+  warnings: []
+- field_count: 6
+  page_title: Woolipop Terra
+  proposal_path: /Users/buddy/projects/palworld-kb/_internal/proposals/factual/wiki-gg-pal-all/woolipop-terra.yaml
+  status: ok
+  warnings:
+  - Cannot parse sellprice from 'Unknown'
+total: 45

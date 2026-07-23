@@ -1,0 +1,183 @@
+canonical_name: Vanwyrm Cryst
+elements:
+- Ice
+- Dark
+entity_id: PW-ENT-PAL-vanwyrm-cryst
+evidence:
+  attack:
+    raw_value: 120
+    revision_id: 36026
+    source_label: attack
+    source_page: Vanwyrm Cryst
+  defense:
+    raw_value: 95
+    revision_id: 36026
+    source_label: defense
+    source_page: Vanwyrm Cryst
+  elements:
+    raw_value:
+    - Ice
+    - Dark
+    revision_id: 36026
+    source_label: elements
+    source_page: Vanwyrm Cryst
+  hp:
+    raw_value: 90
+    revision_id: 36026
+    source_label: hp
+    source_page: Vanwyrm Cryst
+  nocturnal:
+    raw_value: true
+    revision_id: 36026
+    source_label: nocturnal
+    source_page: Vanwyrm Cryst
+  paldeck_number:
+    raw_value: '64'
+    revision_id: 36026
+    source_label: paldeck_number
+    source_page: Vanwyrm Cryst
+  partner_skill_description:
+    raw_value: Can be ridden as a flying mount. Increases damage player deals to enemy
+      weak points while mounted.
+    revision_id: 36026
+    source_label: partner_skill_description
+    source_page: Vanwyrm Cryst
+  partner_skill_name:
+    raw_value: Aerial Marauder
+    revision_id: 36026
+    source_label: partner_skill_name
+    source_page: Vanwyrm Cryst
+  required_gear:
+    raw_value: Vanwyrm Cryst Saddle
+    revision_id: 36026
+    source_label: required_gear
+    source_page: Vanwyrm Cryst
+  ride_sprint_speed:
+    raw_value: 850
+    revision_id: 36026
+    source_label: ride_sprint_speed
+    source_page: Vanwyrm Cryst
+  run_speed:
+    raw_value: 700
+    revision_id: 36026
+    source_label: run_speed
+    source_page: Vanwyrm Cryst
+  sell_price:
+    raw_value: 461
+    revision_id: 36026
+    source_label: sell_price
+    source_page: Vanwyrm Cryst
+  size:
+    raw_value: Large
+    revision_id: 36026
+    source_label: size
+    source_page: Vanwyrm Cryst
+  stamina:
+    raw_value: 150
+    revision_id: 36026
+    source_label: stamina
+    source_page: Vanwyrm Cryst
+  walk_speed:
+    raw_value: 350
+    revision_id: 36026
+    source_label: walk_speed
+    source_page: Vanwyrm Cryst
+  work_suitability:
+    raw_value:
+    - &id001
+      level: 0
+      type: Kindling
+    - &id002
+      level: 0
+      type: Watering
+    - &id003
+      level: 0
+      type: Planting
+    - &id004
+      level: 0
+      type: Generating Electricity
+    - &id005
+      level: 0
+      type: Handiwork
+    - &id006
+      level: 0
+      type: Gathering
+    - &id007
+      level: 0
+      type: Lumbering
+    - &id008
+      level: 0
+      type: Mining
+    - &id009
+      level: 0
+      type: Medicine Production
+    - &id010
+      level: 2
+      type: Cooling
+    - &id011
+      level: 3
+      type: Transporting
+    - &id012
+      level: 0
+      type: Farming
+    revision_id: 36026
+    source_label: work_suitability
+    source_page: Vanwyrm Cryst
+field_status:
+  elements: populated
+  paldeck_number: populated
+  stats.attack: populated
+  stats.defense: populated
+  stats.hp: populated
+  stats.ride_sprint_speed: populated
+  stats.run_speed: populated
+  stats.stamina: populated
+  stats.walk_speed: populated
+  work_suitability: populated
+movement:
+  ride_sprint_speed: 850
+  run_speed: 700
+  stamina: 150
+  walk_speed: 350
+paldeck_number: '64'
+parse_warnings: []
+source_document:
+  page_id: 775
+  page_title: Vanwyrm Cryst
+  retrieved_at: '2026-07-19T11:52:52.387911Z'
+  revision_id: 36026
+  url: https://palworld.wiki.gg/wiki/Vanwyrm_Cryst
+stats:
+  attack: 120
+  defense: 95
+  hp: 90
+unmapped_source_fields:
+- 'Passives (Passives): This Pal does not possess any particular Natural Passive Skill
+  .'
+- 'ActiveSkillsList (ActiveSkillsList): Lv 1 Air Cannon 40 Lv 7 Ice Missile 40 Lv
+  15 Icicle Cutter 80 Lv 22 Crystal Brea'
+- 'TrustHP (Trust Health): 4.5 ( 3.6 )'
+- 'TrustAttack (Trust Attack): 1.7'
+- 'TrustDefense (Trust Defense): 2.7'
+- 'SlowWalkSpeed (Slow Walk Speed): 100'
+- 'RidingSwimDashSpeed (Riding Swim Dash Speed): 700'
+- 'SwimSpeed (Swim Speed): 700'
+- 'TransportSpeed (Transporting Speed): 475'
+- 'ExperienceRatio (Experience Ratio): 1.0x  ( 10.0x )'
+- 'MaxHPRate (Max HP Rate): 1.0x'
+- 'ReceiveDamageRate (Receive Damage Rate): 1.0x  ( 0.24x )'
+- 'InflictDamageRate (Inflict Damage Rate): 1.0x'
+- 'CaptureRate (Capture Rate): 1.0x  ( 0.7x )'
+work_suitability:
+- *id001
+- *id002
+- *id003
+- *id004
+- *id005
+- *id006
+- *id007
+- *id008
+- *id009
+- *id010
+- *id011
+- *id012

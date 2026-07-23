@@ -1,0 +1,183 @@
+canonical_name: Azurobe Cryst
+elements:
+- Ice
+- Dragon
+entity_id: PW-ENT-PAL-azurobe-cryst
+evidence:
+  attack:
+    raw_value: 105
+    revision_id: 36348
+    source_label: attack
+    source_page: Azurobe Cryst
+  defense:
+    raw_value: 105
+    revision_id: 36348
+    source_label: defense
+    source_page: Azurobe Cryst
+  elements:
+    raw_value:
+    - Ice
+    - Dragon
+    revision_id: 36348
+    source_label: elements
+    source_page: Azurobe Cryst
+  hp:
+    raw_value: 115
+    revision_id: 36348
+    source_label: hp
+    source_page: Azurobe Cryst
+  nocturnal:
+    raw_value: false
+    revision_id: 36348
+    source_label: nocturnal
+    source_page: Azurobe Cryst
+  paldeck_number:
+    raw_value: '41'
+    revision_id: 36348
+    source_label: paldeck_number
+    source_page: Azurobe Cryst
+  partner_skill_description:
+    raw_value: Can be ridden to travel on water.  Changes the player's attack type
+      to Ice while mounted.
+    revision_id: 36348
+    source_label: partner_skill_description
+    source_page: Azurobe Cryst
+  partner_skill_name:
+    raw_value: Icewing Dance
+    revision_id: 36348
+    source_label: partner_skill_name
+    source_page: Azurobe Cryst
+  required_gear:
+    raw_value: Azurobe Cryst Saddle
+    revision_id: 36348
+    source_label: required_gear
+    source_page: Azurobe Cryst
+  ride_sprint_speed:
+    raw_value: 900
+    revision_id: 36348
+    source_label: ride_sprint_speed
+    source_page: Azurobe Cryst
+  run_speed:
+    raw_value: 600
+    revision_id: 36348
+    source_label: run_speed
+    source_page: Azurobe Cryst
+  sell_price:
+    raw_value: 672
+    revision_id: 36348
+    source_label: sell_price
+    source_page: Azurobe Cryst
+  size:
+    raw_value: Large
+    revision_id: 36348
+    source_label: size
+    source_page: Azurobe Cryst
+  stamina:
+    raw_value: 160
+    revision_id: 36348
+    source_label: stamina
+    source_page: Azurobe Cryst
+  walk_speed:
+    raw_value: 150
+    revision_id: 36348
+    source_label: walk_speed
+    source_page: Azurobe Cryst
+  work_suitability:
+    raw_value:
+    - &id001
+      level: 0
+      type: Kindling
+    - &id002
+      level: 0
+      type: Watering
+    - &id003
+      level: 0
+      type: Planting
+    - &id004
+      level: 0
+      type: Generating Electricity
+    - &id005
+      level: 0
+      type: Handiwork
+    - &id006
+      level: 0
+      type: Gathering
+    - &id007
+      level: 0
+      type: Lumbering
+    - &id008
+      level: 0
+      type: Mining
+    - &id009
+      level: 0
+      type: Medicine Production
+    - &id010
+      level: 4
+      type: Cooling
+    - &id011
+      level: 0
+      type: Transporting
+    - &id012
+      level: 0
+      type: Farming
+    revision_id: 36348
+    source_label: work_suitability
+    source_page: Azurobe Cryst
+field_status:
+  elements: populated
+  paldeck_number: populated
+  stats.attack: populated
+  stats.defense: populated
+  stats.hp: populated
+  stats.ride_sprint_speed: populated
+  stats.run_speed: populated
+  stats.stamina: populated
+  stats.walk_speed: populated
+  work_suitability: populated
+movement:
+  ride_sprint_speed: 900
+  run_speed: 600
+  stamina: 160
+  walk_speed: 150
+paldeck_number: '41'
+parse_warnings: []
+source_document:
+  page_id: 6042
+  page_title: Azurobe Cryst
+  retrieved_at: '2026-07-19T11:51:28.504344Z'
+  revision_id: 36348
+  url: https://palworld.wiki.gg/wiki/Azurobe_Cryst
+stats:
+  attack: 105
+  defense: 105
+  hp: 115
+unmapped_source_fields:
+- 'Passives (Passives): This Pal does not possess any particular Natural Passive Skill
+  .'
+- 'ActiveSkillsList (ActiveSkillsList): Lv 1 Ice Missile 40 Lv 7 Dragon Burst 55 Lv
+  15 Iceberg 120 Lv 22 Draconic Breath'
+- 'TrustHP (Trust Health): 3.3 ( 2.1 )'
+- 'TrustAttack (Trust Attack): 2.3'
+- 'TrustDefense (Trust Defense): 2.3'
+- 'SlowWalkSpeed (Slow Walk Speed): 75'
+- 'RidingSwimDashSpeed (Riding Swim Dash Speed): 920'
+- 'SwimSpeed (Swim Speed): 920'
+- 'TransportSpeed (Transporting Speed): 350'
+- 'ExperienceRatio (Experience Ratio): 1.0x  ( 10.0x )'
+- 'MaxHPRate (Max HP Rate): 1.0x'
+- 'ReceiveDamageRate (Receive Damage Rate): 1.0x  ( 0.24x )'
+- 'InflictDamageRate (Inflict Damage Rate): 1.0x'
+- 'CaptureRate (Capture Rate): 1.0x  ( 0.7x )'
+work_suitability:
+- *id001
+- *id002
+- *id003
+- *id004
+- *id005
+- *id006
+- *id007
+- *id008
+- *id009
+- *id010
+- *id011
+- *id012

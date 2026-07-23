@@ -1,0 +1,177 @@
+canonical_name: Katress Ignis
+elements:
+- Dark
+- Fire
+entity_id: PW-ENT-PAL-katress-ignis
+evidence:
+  attack:
+    raw_value: 105
+    revision_id: 36392
+    source_label: attack
+    source_page: Katress Ignis
+  defense:
+    raw_value: 90
+    revision_id: 36392
+    source_label: defense
+    source_page: Katress Ignis
+  elements:
+    raw_value:
+    - Dark
+    - Fire
+    revision_id: 36392
+    source_label: elements
+    source_page: Katress Ignis
+  hp:
+    raw_value: 95
+    revision_id: 36392
+    source_label: hp
+    source_page: Katress Ignis
+  nocturnal:
+    raw_value: true
+    revision_id: 36392
+    source_label: nocturnal
+    source_page: Katress Ignis
+  paldeck_number:
+    raw_value: '79'
+    revision_id: 36392
+    source_label: paldeck_number
+    source_page: Katress Ignis
+  partner_skill_description:
+    raw_value: While fighting together, Grass Pals drop more items when defeated.
+    revision_id: 36392
+    source_label: partner_skill_description
+    source_page: Katress Ignis
+  partner_skill_name:
+    raw_value: Botanical Atlas
+    revision_id: 36392
+    source_label: partner_skill_name
+    source_page: Katress Ignis
+  ride_sprint_speed:
+    raw_value: 620
+    revision_id: 36392
+    source_label: ride_sprint_speed
+    source_page: Katress Ignis
+  run_speed:
+    raw_value: 440
+    revision_id: 36392
+    source_label: run_speed
+    source_page: Katress Ignis
+  sell_price:
+    raw_value: 412
+    revision_id: 36392
+    source_label: sell_price
+    source_page: Katress Ignis
+  size:
+    raw_value: Medium
+    revision_id: 36392
+    source_label: size
+    source_page: Katress Ignis
+  stamina:
+    raw_value: 100
+    revision_id: 36392
+    source_label: stamina
+    source_page: Katress Ignis
+  walk_speed:
+    raw_value: 145
+    revision_id: 36392
+    source_label: walk_speed
+    source_page: Katress Ignis
+  work_suitability:
+    raw_value:
+    - &id001
+      level: 3
+      type: Kindling
+    - &id002
+      level: 0
+      type: Watering
+    - &id003
+      level: 0
+      type: Planting
+    - &id004
+      level: 0
+      type: Generating Electricity
+    - &id005
+      level: 3
+      type: Handiwork
+    - &id006
+      level: 0
+      type: Gathering
+    - &id007
+      level: 0
+      type: Lumbering
+    - &id008
+      level: 0
+      type: Mining
+    - &id009
+      level: 3
+      type: Medicine Production
+    - &id010
+      level: 0
+      type: Cooling
+    - &id011
+      level: 2
+      type: Transporting
+    - &id012
+      level: 0
+      type: Farming
+    revision_id: 36392
+    source_label: work_suitability
+    source_page: Katress Ignis
+field_status:
+  elements: populated
+  paldeck_number: populated
+  stats.attack: populated
+  stats.defense: populated
+  stats.hp: populated
+  stats.ride_sprint_speed: populated
+  stats.run_speed: populated
+  stats.stamina: populated
+  stats.walk_speed: populated
+  work_suitability: populated
+movement:
+  ride_sprint_speed: 620
+  run_speed: 440
+  stamina: 100
+  walk_speed: 145
+paldeck_number: '79'
+parse_warnings: []
+source_document:
+  page_id: 4134
+  page_title: Katress Ignis
+  retrieved_at: '2026-07-19T11:52:09.055661Z'
+  revision_id: 36392
+  url: https://palworld.wiki.gg/wiki/Katress_Ignis
+stats:
+  attack: 105
+  defense: 90
+  hp: 95
+unmapped_source_fields:
+- 'Passives (Passives): This Pal does not possess any particular Natural Passive Skill
+  .'
+- 'ActiveSkillsList (ActiveSkillsList): Lv 1 Ignis Blast 40 Lv 7 Dark Cannon 70 Lv
+  15 Flare Arrow 120 Lv 22 Flare Storm '
+- 'TrustHP (Trust Health): 4.3 ( 3.3 )'
+- 'TrustAttack (Trust Attack): 2.3'
+- 'TrustDefense (Trust Defense): 2.9'
+- 'SlowWalkSpeed (Slow Walk Speed): 70'
+- 'RidingSwimDashSpeed (Riding Swim Dash Speed): 620'
+- 'SwimSpeed (Swim Speed): 440'
+- 'TransportSpeed (Transporting Speed): 292'
+- 'ExperienceRatio (Experience Ratio): 1.0x  ( 10.0x )'
+- 'MaxHPRate (Max HP Rate): 1.0x'
+- 'ReceiveDamageRate (Receive Damage Rate): 1.0x  ( 0.24x )'
+- 'InflictDamageRate (Inflict Damage Rate): 1.0x'
+- 'CaptureRate (Capture Rate): 1.0x  ( 0.7x )'
+work_suitability:
+- *id001
+- *id002
+- *id003
+- *id004
+- *id005
+- *id006
+- *id007
+- *id008
+- *id009
+- *id010
+- *id011
+- *id012

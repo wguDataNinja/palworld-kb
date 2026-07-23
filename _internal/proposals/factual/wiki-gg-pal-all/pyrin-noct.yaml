@@ -1,0 +1,182 @@
+canonical_name: Pyrin Noct
+elements:
+- Fire
+- Dark
+entity_id: PW-ENT-PAL-pyrin-noct
+evidence:
+  attack:
+    raw_value: 95
+    revision_id: 36355
+    source_label: attack
+    source_page: Pyrin Noct
+  defense:
+    raw_value: 90
+    revision_id: 36355
+    source_label: defense
+    source_page: Pyrin Noct
+  elements:
+    raw_value:
+    - Fire
+    - Dark
+    revision_id: 36355
+    source_label: elements
+    source_page: Pyrin Noct
+  hp:
+    raw_value: 100
+    revision_id: 36355
+    source_label: hp
+    source_page: Pyrin Noct
+  nocturnal:
+    raw_value: true
+    revision_id: 36355
+    source_label: nocturnal
+    source_page: Pyrin Noct
+  paldeck_number:
+    raw_value: '93'
+    revision_id: 36355
+    source_label: paldeck_number
+    source_page: Pyrin Noct
+  partner_skill_description:
+    raw_value: Can be ridden. Changes the player's attack type to Dark while mounted.
+    revision_id: 36355
+    source_label: partner_skill_description
+    source_page: Pyrin Noct
+  partner_skill_name:
+    raw_value: Black Hare
+    revision_id: 36355
+    source_label: partner_skill_name
+    source_page: Pyrin Noct
+  required_gear:
+    raw_value: Pyrin Noct Saddle
+    revision_id: 36355
+    source_label: required_gear
+    source_page: Pyrin Noct
+  ride_sprint_speed:
+    raw_value: 1300
+    revision_id: 36355
+    source_label: ride_sprint_speed
+    source_page: Pyrin Noct
+  run_speed:
+    raw_value: 850
+    revision_id: 36355
+    source_label: run_speed
+    source_page: Pyrin Noct
+  sell_price:
+    raw_value: 727
+    revision_id: 36355
+    source_label: sell_price
+    source_page: Pyrin Noct
+  size:
+    raw_value: Large
+    revision_id: 36355
+    source_label: size
+    source_page: Pyrin Noct
+  stamina:
+    raw_value: 100
+    revision_id: 36355
+    source_label: stamina
+    source_page: Pyrin Noct
+  walk_speed:
+    raw_value: 150
+    revision_id: 36355
+    source_label: walk_speed
+    source_page: Pyrin Noct
+  work_suitability:
+    raw_value:
+    - &id001
+      level: 4
+      type: Kindling
+    - &id002
+      level: 0
+      type: Watering
+    - &id003
+      level: 0
+      type: Planting
+    - &id004
+      level: 0
+      type: Generating Electricity
+    - &id005
+      level: 0
+      type: Handiwork
+    - &id006
+      level: 0
+      type: Gathering
+    - &id007
+      level: 3
+      type: Lumbering
+    - &id008
+      level: 0
+      type: Mining
+    - &id009
+      level: 0
+      type: Medicine Production
+    - &id010
+      level: 0
+      type: Cooling
+    - &id011
+      level: 0
+      type: Transporting
+    - &id012
+      level: 0
+      type: Farming
+    revision_id: 36355
+    source_label: work_suitability
+    source_page: Pyrin Noct
+field_status:
+  elements: populated
+  paldeck_number: populated
+  stats.attack: populated
+  stats.defense: populated
+  stats.hp: populated
+  stats.ride_sprint_speed: populated
+  stats.run_speed: populated
+  stats.stamina: populated
+  stats.walk_speed: populated
+  work_suitability: populated
+movement:
+  ride_sprint_speed: 1300
+  run_speed: 850
+  stamina: 100
+  walk_speed: 150
+paldeck_number: '93'
+parse_warnings: []
+source_document:
+  page_id: 573
+  page_title: Pyrin Noct
+  retrieved_at: '2026-07-19T11:52:34.851069Z'
+  revision_id: 36355
+  url: https://palworld.wiki.gg/wiki/Pyrin_Noct
+stats:
+  attack: 95
+  defense: 90
+  hp: 100
+unmapped_source_fields:
+- 'Passives (Passives): This Pal does not possess any particular Natural Passive Skill
+  .'
+- 'ActiveSkillsList (ActiveSkillsList): Lv 1 Ignis Blast 40 Lv 7 Shadow Burst 80 Lv
+  15 Ignis Breath 160 Lv 22 Spirit Fla'
+- 'TrustHP (Trust Health): 4.0 ( 3.0 )'
+- 'TrustAttack (Trust Attack): 2.7'
+- 'TrustDefense (Trust Defense): 2.9'
+- 'SlowWalkSpeed (Slow Walk Speed): 100'
+- 'RidingSwimDashSpeed (Riding Swim Dash Speed): 390'
+- 'SwimSpeed (Swim Speed): 255'
+- 'TransportSpeed (Transporting Speed): 500'
+- 'ExperienceRatio (Experience Ratio): 1.0x  ( 10.0x )'
+- 'MaxHPRate (Max HP Rate): 1.0x'
+- 'ReceiveDamageRate (Receive Damage Rate): 1.0x  ( 0.24x )'
+- 'InflictDamageRate (Inflict Damage Rate): 1.0x'
+- 'CaptureRate (Capture Rate): 1.0x  ( 0.7x )'
+work_suitability:
+- *id001
+- *id002
+- *id003
+- *id004
+- *id005
+- *id006
+- *id007
+- *id008
+- *id009
+- *id010
+- *id011
+- *id012

@@ -1,0 +1,183 @@
+canonical_name: Killamari Primo
+elements:
+- Neutral
+- Water
+entity_id: PW-ENT-PAL-killamari-primo
+evidence:
+  attack:
+    raw_value: 60
+    revision_id: 35981
+    source_label: attack
+    source_page: Killamari Primo
+  defense:
+    raw_value: 70
+    revision_id: 35981
+    source_label: defense
+    source_page: Killamari Primo
+  elements:
+    raw_value:
+    - Neutral
+    - Water
+    revision_id: 35981
+    source_label: elements
+    source_page: Killamari Primo
+  hp:
+    raw_value: 70
+    revision_id: 35981
+    source_label: hp
+    source_page: Killamari Primo
+  nocturnal:
+    raw_value: false
+    revision_id: 35981
+    source_label: nocturnal
+    source_page: Killamari Primo
+  paldeck_number:
+    raw_value: '30'
+    revision_id: 35981
+    source_label: paldeck_number
+    source_page: Killamari Primo
+  partner_skill_description:
+    raw_value: While in team, modifies the performance of the equipped glider.  Enables
+      gentle floating while gliding for an extended time.
+    revision_id: 35981
+    source_label: partner_skill_description
+    source_page: Killamari Primo
+  partner_skill_name:
+    raw_value: Fried Killamari
+    revision_id: 35981
+    source_label: partner_skill_name
+    source_page: Killamari Primo
+  required_gear:
+    raw_value: Killamari Primo's Gloves
+    revision_id: 35981
+    source_label: required_gear
+    source_page: Killamari Primo
+  ride_sprint_speed:
+    raw_value: 550
+    revision_id: 35981
+    source_label: ride_sprint_speed
+    source_page: Killamari Primo
+  run_speed:
+    raw_value: 400
+    revision_id: 35981
+    source_label: run_speed
+    source_page: Killamari Primo
+  sell_price:
+    raw_value: 144
+    revision_id: 35981
+    source_label: sell_price
+    source_page: Killamari Primo
+  size:
+    raw_value: Extra Small
+    revision_id: 35981
+    source_label: size
+    source_page: Killamari Primo
+  stamina:
+    raw_value: 100
+    revision_id: 35981
+    source_label: stamina
+    source_page: Killamari Primo
+  walk_speed:
+    raw_value: 120
+    revision_id: 35981
+    source_label: walk_speed
+    source_page: Killamari Primo
+  work_suitability:
+    raw_value:
+    - &id001
+      level: 0
+      type: Kindling
+    - &id002
+      level: 1
+      type: Watering
+    - &id003
+      level: 0
+      type: Planting
+    - &id004
+      level: 0
+      type: Generating Electricity
+    - &id005
+      level: 0
+      type: Handiwork
+    - &id006
+      level: 1
+      type: Gathering
+    - &id007
+      level: 0
+      type: Lumbering
+    - &id008
+      level: 0
+      type: Mining
+    - &id009
+      level: 0
+      type: Medicine Production
+    - &id010
+      level: 0
+      type: Cooling
+    - &id011
+      level: 2
+      type: Transporting
+    - &id012
+      level: 0
+      type: Farming
+    revision_id: 35981
+    source_label: work_suitability
+    source_page: Killamari Primo
+field_status:
+  elements: populated
+  paldeck_number: populated
+  stats.attack: populated
+  stats.defense: populated
+  stats.hp: populated
+  stats.ride_sprint_speed: populated
+  stats.run_speed: populated
+  stats.stamina: populated
+  stats.walk_speed: populated
+  work_suitability: populated
+movement:
+  ride_sprint_speed: 550
+  run_speed: 400
+  stamina: 100
+  walk_speed: 120
+paldeck_number: '30'
+parse_warnings: []
+source_document:
+  page_id: 6034
+  page_title: Killamari Primo
+  retrieved_at: '2026-07-19T11:52:13.229211Z'
+  revision_id: 35981
+  url: https://palworld.wiki.gg/wiki/Killamari_Primo
+stats:
+  attack: 60
+  defense: 70
+  hp: 70
+unmapped_source_fields:
+- 'Passives (Passives): This Pal does not possess any particular Natural Passive Skill
+  .'
+- 'ActiveSkillsList (ActiveSkillsList): Lv 1 Air Cannon 40 Lv 7 Power Shot 80 Lv 15
+  Bubble Blast 80 Lv 22 Power Bomb 120'
+- 'TrustHP (Trust Health): 5.5 ( 4.8 )'
+- 'TrustAttack (Trust Attack): 4.1'
+- 'TrustDefense (Trust Defense): 3.7'
+- 'SlowWalkSpeed (Slow Walk Speed): 60'
+- 'RidingSwimDashSpeed (Riding Swim Dash Speed): 400'
+- 'SwimSpeed (Swim Speed): 400'
+- 'TransportSpeed (Transporting Speed): 260'
+- 'ExperienceRatio (Experience Ratio): 1.0x  ( 10.0x )'
+- 'MaxHPRate (Max HP Rate): 1.0x'
+- 'ReceiveDamageRate (Receive Damage Rate): 1.0x  ( 0.24x )'
+- 'InflictDamageRate (Inflict Damage Rate): 1.0x'
+- 'CaptureRate (Capture Rate): 1.0x  ( 0.7x )'
+work_suitability:
+- *id001
+- *id002
+- *id003
+- *id004
+- *id005
+- *id006
+- *id007
+- *id008
+- *id009
+- *id010
+- *id011
+- *id012

@@ -1,0 +1,175 @@
+canonical_name: Mau Cryst
+elements:
+- Ice
+entity_id: PW-ENT-PAL-mau-cryst
+evidence:
+  attack:
+    raw_value: 65
+    revision_id: 36789
+    source_label: attack
+    source_page: Mau Cryst
+  defense:
+    raw_value: 70
+    revision_id: 36789
+    source_label: defense
+    source_page: Mau Cryst
+  elements:
+    raw_value:
+    - Ice
+    revision_id: 36789
+    source_label: elements
+    source_page: Mau Cryst
+  hp:
+    raw_value: 70
+    revision_id: 36789
+    source_label: hp
+    source_page: Mau Cryst
+  nocturnal:
+    raw_value: false
+    revision_id: 36789
+    source_label: nocturnal
+    source_page: Mau Cryst
+  paldeck_number:
+    raw_value: '27'
+    revision_id: 36789
+    source_label: paldeck_number
+    source_page: Mau Cryst
+  partner_skill_description:
+    raw_value: Sometimes digs up Gold Coin when assigned to the ranch.
+    revision_id: 36789
+    source_label: partner_skill_description
+    source_page: Mau Cryst
+  partner_skill_name:
+    raw_value: Gold Digger
+    revision_id: 36789
+    source_label: partner_skill_name
+    source_page: Mau Cryst
+  ride_sprint_speed:
+    raw_value: 550
+    revision_id: 36789
+    source_label: ride_sprint_speed
+    source_page: Mau Cryst
+  run_speed:
+    raw_value: 475
+    revision_id: 36789
+    source_label: run_speed
+    source_page: Mau Cryst
+  sell_price:
+    raw_value: 101
+    revision_id: 36789
+    source_label: sell_price
+    source_page: Mau Cryst
+  size:
+    raw_value: Extra Small
+    revision_id: 36789
+    source_label: size
+    source_page: Mau Cryst
+  stamina:
+    raw_value: 100
+    revision_id: 36789
+    source_label: stamina
+    source_page: Mau Cryst
+  walk_speed:
+    raw_value: 105
+    revision_id: 36789
+    source_label: walk_speed
+    source_page: Mau Cryst
+  work_suitability:
+    raw_value:
+    - &id001
+      level: 0
+      type: Kindling
+    - &id002
+      level: 0
+      type: Watering
+    - &id003
+      level: 0
+      type: Planting
+    - &id004
+      level: 0
+      type: Generating Electricity
+    - &id005
+      level: 0
+      type: Handiwork
+    - &id006
+      level: 0
+      type: Gathering
+    - &id007
+      level: 0
+      type: Lumbering
+    - &id008
+      level: 0
+      type: Mining
+    - &id009
+      level: 0
+      type: Medicine Production
+    - &id010
+      level: 1
+      type: Cooling
+    - &id011
+      level: 0
+      type: Transporting
+    - &id012
+      level: 1
+      type: Farming
+    revision_id: 36789
+    source_label: work_suitability
+    source_page: Mau Cryst
+field_status:
+  elements: populated
+  paldeck_number: populated
+  stats.attack: populated
+  stats.defense: populated
+  stats.hp: populated
+  stats.ride_sprint_speed: populated
+  stats.run_speed: populated
+  stats.stamina: populated
+  stats.walk_speed: populated
+  work_suitability: populated
+movement:
+  ride_sprint_speed: 550
+  run_speed: 475
+  stamina: 100
+  walk_speed: 105
+paldeck_number: '27'
+parse_warnings: []
+source_document:
+  page_id: 716
+  page_title: Mau Cryst
+  retrieved_at: '2026-07-19T11:52:26.976457Z'
+  revision_id: 36789
+  url: https://palworld.wiki.gg/wiki/Mau_Cryst
+stats:
+  attack: 65
+  defense: 70
+  hp: 70
+unmapped_source_fields:
+- 'Passives (Passives): This Pal does not possess any particular Natural Passive Skill
+  .'
+- 'ActiveSkillsList (ActiveSkillsList): Lv 1 Ice Missile 40 Lv 7 Air Cannon 40 Lv
+  15 Bog Blast 40 Lv 22 Icicle Cutter 80'
+- 'TrustHP (Trust Health): 5.5 ( 4.8 )'
+- 'TrustAttack (Trust Attack): 3.9'
+- 'TrustDefense (Trust Defense): 3.7'
+- 'SlowWalkSpeed (Slow Walk Speed): 52'
+- 'RidingSwimDashSpeed (Riding Swim Dash Speed): 165'
+- 'SwimSpeed (Swim Speed): 142'
+- 'TransportSpeed (Transporting Speed): 317'
+- 'ExperienceRatio (Experience Ratio): 1.0x  ( 10.0x )'
+- 'MaxHPRate (Max HP Rate): 1.0x'
+- 'ReceiveDamageRate (Receive Damage Rate): 1.0x  ( 0.24x )'
+- 'InflictDamageRate (Inflict Damage Rate): 1.0x'
+- 'CaptureRate (Capture Rate): 1.0x  ( 0.7x )'
+work_suitability:
+- *id001
+- *id002
+- *id003
+- *id004
+- *id005
+- *id006
+- *id007
+- *id008
+- *id009
+- *id010
+- *id011
+- *id012

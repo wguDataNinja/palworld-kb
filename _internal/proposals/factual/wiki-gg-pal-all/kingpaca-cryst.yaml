@@ -1,0 +1,181 @@
+canonical_name: Kingpaca Cryst
+elements:
+- Ice
+entity_id: PW-ENT-PAL-kingpaca-cryst
+evidence:
+  attack:
+    raw_value: 85
+    revision_id: 36344
+    source_label: attack
+    source_page: Kingpaca Cryst
+  defense:
+    raw_value: 90
+    revision_id: 36344
+    source_label: defense
+    source_page: Kingpaca Cryst
+  elements:
+    raw_value:
+    - Ice
+    revision_id: 36344
+    source_label: elements
+    source_page: Kingpaca Cryst
+  hp:
+    raw_value: 120
+    revision_id: 36344
+    source_label: hp
+    source_page: Kingpaca Cryst
+  nocturnal:
+    raw_value: false
+    revision_id: 36344
+    source_label: nocturnal
+    source_page: Kingpaca Cryst
+  paldeck_number:
+    raw_value: '21'
+    revision_id: 36344
+    source_label: paldeck_number
+    source_page: Kingpaca Cryst
+  partner_skill_description:
+    raw_value: Can be ridden. While in team, Kingpaca Cryst helps carry supplies,
+      increasing the player's max carrying capacity.
+    revision_id: 36344
+    source_label: partner_skill_description
+    source_page: Kingpaca Cryst
+  partner_skill_name:
+    raw_value: King of Muscles
+    revision_id: 36344
+    source_label: partner_skill_name
+    source_page: Kingpaca Cryst
+  required_gear:
+    raw_value: Kingpaca Cryst Saddle
+    revision_id: 36344
+    source_label: required_gear
+    source_page: Kingpaca Cryst
+  ride_sprint_speed:
+    raw_value: 1040
+    revision_id: 36344
+    source_label: ride_sprint_speed
+    source_page: Kingpaca Cryst
+  run_speed:
+    raw_value: 700
+    revision_id: 36344
+    source_label: run_speed
+    source_page: Kingpaca Cryst
+  sell_price:
+    raw_value: 610
+    revision_id: 36344
+    source_label: sell_price
+    source_page: Kingpaca Cryst
+  size:
+    raw_value: Extra Large
+    revision_id: 36344
+    source_label: size
+    source_page: Kingpaca Cryst
+  stamina:
+    raw_value: 170
+    revision_id: 36344
+    source_label: stamina
+    source_page: Kingpaca Cryst
+  walk_speed:
+    raw_value: 80
+    revision_id: 36344
+    source_label: walk_speed
+    source_page: Kingpaca Cryst
+  work_suitability:
+    raw_value:
+    - &id001
+      level: 0
+      type: Kindling
+    - &id002
+      level: 0
+      type: Watering
+    - &id003
+      level: 0
+      type: Planting
+    - &id004
+      level: 0
+      type: Generating Electricity
+    - &id005
+      level: 0
+      type: Handiwork
+    - &id006
+      level: 2
+      type: Gathering
+    - &id007
+      level: 0
+      type: Lumbering
+    - &id008
+      level: 0
+      type: Mining
+    - &id009
+      level: 0
+      type: Medicine Production
+    - &id010
+      level: 4
+      type: Cooling
+    - &id011
+      level: 0
+      type: Transporting
+    - &id012
+      level: 0
+      type: Farming
+    revision_id: 36344
+    source_label: work_suitability
+    source_page: Kingpaca Cryst
+field_status:
+  elements: populated
+  paldeck_number: populated
+  stats.attack: populated
+  stats.defense: populated
+  stats.hp: populated
+  stats.ride_sprint_speed: populated
+  stats.run_speed: populated
+  stats.stamina: populated
+  stats.walk_speed: populated
+  work_suitability: populated
+movement:
+  ride_sprint_speed: 1040
+  run_speed: 700
+  stamina: 170
+  walk_speed: 80
+paldeck_number: '21'
+parse_warnings: []
+source_document:
+  page_id: 850
+  page_title: Kingpaca Cryst
+  retrieved_at: '2026-07-19T11:52:15.090859Z'
+  revision_id: 36344
+  url: https://palworld.wiki.gg/wiki/Kingpaca_Cryst
+stats:
+  attack: 85
+  defense: 90
+  hp: 120
+unmapped_source_fields:
+- 'Passives (Passives): This Pal does not possess any particular Natural Passive Skill
+  .'
+- 'ActiveSkillsList (ActiveSkillsList): Lv 1 Ice Missile 40 Lv 7 Icicle Cutter 80
+  Lv 15 Iceberg 120 Lv 22 Kingly Slam 10'
+- 'TrustHP (Trust Health): 3.0 ( 1.8 )'
+- 'TrustAttack (Trust Attack): 3.1'
+- 'TrustDefense (Trust Defense): 2.9'
+- 'SlowWalkSpeed (Slow Walk Speed): 80'
+- 'RidingSwimDashSpeed (Riding Swim Dash Speed): 312'
+- 'SwimSpeed (Swim Speed): 210'
+- 'TransportSpeed (Transporting Speed): 290'
+- 'ExperienceRatio (Experience Ratio): 1.0x  ( 10.0x )'
+- 'MaxHPRate (Max HP Rate): 1.0x'
+- 'ReceiveDamageRate (Receive Damage Rate): 1.0x  ( 0.24x )'
+- 'InflictDamageRate (Inflict Damage Rate): 1.0x'
+- 'CaptureRate (Capture Rate): 1.0x  ( 0.7x )'
+work_suitability:
+- *id001
+- *id002
+- *id003
+- *id004
+- *id005
+- *id006
+- *id007
+- *id008
+- *id009
+- *id010
+- *id011
+- *id012
