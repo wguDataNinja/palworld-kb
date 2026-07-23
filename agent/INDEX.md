@@ -69,6 +69,14 @@
 
 ## Session 23
 
+### Prompts
+
+- [02 — Pilot Pal promotion workflow](inbox/session-23/02-pilot-pal-promotion-workflow.md)
+
 ### Reports
 
 - [01 — Reconcile variant proposals](reports/session-23/01-reconcile-variant-proposals.md)
+- [02 — Pilot Pal promotion workflow](reports/session-23/02-pilot-pal-promotion-workflow.md)
+- [03 — Build trusted mount knowledge slice](reports/session-23/03-build-trusted-mount-knowledge-slice.md)
+- [04 — Build breeding planning system](reports/session-23/04-build-breeding-planning-system.md)
+- [05 — Build base operations planner](reports/session-23/05-build-base-operations-planner.md)
