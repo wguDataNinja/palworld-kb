@@ -66,3 +66,9 @@
 - [04 — Finalize bulk Pal records](reports/session-22/04-finalize-bulk-pal-records.md)
 - [05 — Agent evidence and YouTube recovery](reports/session-22/05-agent-evidence-and-youtube-recovery.md)
 - [06 — Session closeout](reports/session-22/06-session-closeout.md)
+
+## Session 23
+
+### Reports
+
+- [01 — Reconcile variant proposals](reports/session-23/01-reconcile-variant-proposals.md)
