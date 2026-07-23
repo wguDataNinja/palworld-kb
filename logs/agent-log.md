@@ -735,3 +735,31 @@ Clarified Scope A scope definition, mapped cross-repo dependencies between palwo
 
 **Next**
 Start Phase 1 implementation: pilot promotion batch of 10–20 Pals, or review session-19/20 outcomes first.
+
+## 2026-07-22/23 (Session 22 — Repository State Recovery)
+
+**Summary**
+Five-task recovery session following the Session 21 audit. Separated the mixed Git index, committed the promotion foundation with path-safety hardening, applied stashed workflow-remediation changes, generated 154 missing source documents, fixed and committed 154 bulk Pal records, committed agent workflow evidence, and resolved YouTube test collection failures via dependency upgrade.
+
+**Commits**
+- `7342f02` feat: add promotion foundation with path-safety hardening
+- `28e6ae6` chore: restore repository workflow controls
+- `2432643` data: add source document records for Pal entity files
+- `4a66a1c` data: add bulk Pal entity records
+- `3fa86b5` chore: commit agent workflow evidence
+
+**Validation**
+- Validator: ALL CHECKS PASSED (0 KB failures)
+- 351/352 tests pass (1 `uv` not in PATH — pre-existing environment issue)
+- 72/72 promotion tests pass
+- YouTube collection errors: 6 → 0
+
+**Remaining dirty state** (50 files)
+- `schemas/canonical.schema.yaml` — image_url field (Session 21 UI, deferred)
+- 44 variant-form proposal YAML files
+- 3 utility scripts
+- `ROADMAP.md` (governance, header added linking to §18)
+- This session's Task 05 and 06 reports
+
+**Next**
+Session 23 — variant proposal reconciliation or new product work.

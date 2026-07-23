@@ -56,6 +56,7 @@
 - [03 — Bulk source provenance recovery](inbox/session-22/03-codex-bulk-source-provenance-recovery.md)
 - [04 — Finalize bulk Pal records](inbox/session-22/04-codex-finalize-bulk-pal-records.md)
 - [05 — Agent evidence and YouTube recovery](inbox/session-22/05-codex-agent-evidence-and-youtube-recovery.md)
+- [06 — Session closeout](inbox/session-22/06-codex-session-closeout.md)
 
 ### Reports
 
@@ -64,3 +65,4 @@
 - [03 — Bulk source provenance recovery](reports/session-22/03-codex-bulk-source-provenance-recovery.md)
 - [04 — Finalize bulk Pal records](reports/session-22/04-codex-finalize-bulk-pal-records.md)
 - [05 — Agent evidence and YouTube recovery](reports/session-22/05-codex-agent-evidence-and-youtube-recovery.md)
+- [06 — Session closeout](reports/session-22/06-codex-session-closeout.md)
