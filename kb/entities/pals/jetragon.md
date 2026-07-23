@@ -36,6 +36,18 @@ work_suitability:
 - type: Gathering
   level: 8
 nocturnal: false
+mount:
+  rideable: true
+  mount_type: flying
+  required_item_id: null
+  required_item_name: ''
+partner_skill:
+  name: Aerial Missile
+  description: Can be ridden as a flying mount. Fires a missile at enemies while mounted.
+  required_item_id: null
+related:
+- PW-TOP-flying-mounts
+
 ---
 ## Fact: Overview
 

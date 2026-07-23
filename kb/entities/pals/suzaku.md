@@ -16,6 +16,7 @@ game_version: unknown
 last_reviewed: '2026-07-19'
 source_ids:
 - doc-wiki-gg-suzaku
+- doc-wiki-gg-suzaku-saddle
 sources:
 - source_document_id: doc-wiki-gg-suzaku
   page_title: Suzaku
@@ -36,6 +37,18 @@ work_suitability:
 - type: Kindling
   level: 5
 nocturnal: false
+mount:
+  rideable: true
+  mount_type: flying
+  required_item_id: PW-ENT-ITEM-suzaku-saddle
+  required_item_name: Suzaku Saddle
+partner_skill:
+  name: Wings of Flame
+  description: Can be ridden as a flying mount.
+  required_item_id: PW-ENT-ITEM-suzaku-saddle
+related:
+- PW-ENT-ITEM-suzaku-saddle
+
 ---
 ## Fact: Overview
 

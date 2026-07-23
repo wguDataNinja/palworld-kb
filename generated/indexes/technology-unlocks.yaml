@@ -31,3 +31,17 @@ unlock_levels:
     field_path: technology.unlock_level
     pal_id: PW-ENT-PAL-ragnahawk
     type: saddle
+- level: 39
+  unlocks:
+  - entity_id: PW-ENT-ITEM-suzaku-saddle
+    entity_title: Suzaku Saddle
+    field_path: technology.unlock_level
+    pal_id: PW-ENT-PAL-suzaku
+    type: saddle
+- level: 43
+  unlocks:
+  - entity_id: PW-ENT-ITEM-faleris-saddle
+    entity_title: Faleris Saddle
+    field_path: technology.unlock_level
+    pal_id: PW-ENT-PAL-faleris
+    type: saddle
