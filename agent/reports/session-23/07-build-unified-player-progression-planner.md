@@ -505,42 +505,39 @@ No regressions in:
 ## Commits
 
 ```
-<will be added after commit>
+b9aec39  chore: update agent log with session 23 task 07 progression planner
+c04efcc  chore: commit session 23 task 07 evidence
+b964035  feat: integrate progression planner into query API
+26a1dcc  docs: add player progression knowledge product
+c44a7fd  feat: add unified player progression planner
+05cc5b4  fix: close combat planner evidence and optimization gaps
+5521431  chore: commit session 23 task 06 report
 ```
 
 ---
 
 ## Remaining Repository State
 
-### Modified files
+All Task 07 work has been committed. No modified or untracked files remain
+from this task's implementation. The single dirty file is this report (updated
+post-commit to reflect final commit SHAs and accurate repository state).
+
+### Final Git state
 
 ```
- M kb/topics/combat-preparation-planning.md
- M palworld_kb/cli.py
- M palworld_kb/combat/__main__.py
- M palworld_kb/combat/encounters.py
- M palworld_kb/combat/planner.py
- M scripts/query.py
+ M agent/reports/session-23/07-build-unified-player-progression-planner.md
 ```
 
-### Untracked files (to be committed)
-
-```
-?? agent/reports/session-23/06-build-combat-preparation-planner.md
-?? agent/reports/session-23/07-build-unified-player-progression-planner.md
-?? agent/inbox/session-23/07-build-unified-player-progression-planner.md
-?? kb/topics/player-progression-planning.md
-?? palworld_kb/progression/
-?? tests/test_progression.py
-```
+This file is dirty because commit SHAs and repository state were updated after
+the last commit. It will be staged and committed as part of the follow-up
+reconciliation.
 
 ### Intentional carry-forward work
 
 None. All work in this task is complete or explicitly listed as limitations.
 
-### Blockers
+### Blockers for user-facing readiness
 
-None for the progression planner. Full user-facing readiness is blocked on:
 1. Knowledge quality hardening (weak encounter evidence)
 2. Ground mount canonicalization
 3. Equipment item records
