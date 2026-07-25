@@ -16,6 +16,7 @@ game_version: unknown
 last_reviewed: '2026-07-19'
 source_ids:
 - doc-wiki-gg-faleris
+- doc-wiki-gg-faleris-saddle
 sources:
 - source_document_id: doc-wiki-gg-faleris
   page_title: Faleris
@@ -38,6 +39,19 @@ work_suitability:
 - type: Transporting
   level: 3
 nocturnal: false
+mount:
+  rideable: true
+  mount_type: flying
+  required_item_id: PW-ENT-ITEM-faleris-saddle
+  required_item_name: Faleris Saddle
+partner_skill:
+  name: Scorching Predator
+  description: Can be ridden as a flying mount. Movement speed increases with Condensation
+    level.
+  required_item_id: PW-ENT-ITEM-faleris-saddle
+related:
+- PW-ENT-ITEM-faleris-saddle
+
 ---
 ## Fact: Overview
 

@@ -74,3 +74,27 @@ entities:
     record_depth: 2
     tags:
     - item
+
+  - id: PW-ENT-ITEM-suzaku-saddle
+    title: "Suzaku Saddle"
+    aliases: []
+    entity_type: item
+    game_version: "1.0"
+    status: needs-verification
+    confidence: source_confirmed
+    path: suzaku-saddle.md
+    record_depth: 2
+    tags:
+    - item
+
+  - id: PW-ENT-ITEM-faleris-saddle
+    title: "Faleris Saddle"
+    aliases: []
+    entity_type: item
+    game_version: "1.0"
+    status: needs-verification
+    confidence: source_confirmed
+    path: faleris-saddle.md
+    record_depth: 2
+    tags:
+    - item
