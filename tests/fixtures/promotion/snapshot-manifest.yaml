@@ -1,0 +1,33 @@
+schema_version: snapshot-manifest.v1
+updated_at: 2026-07-17T12:00:00Z
+bindings:
+  - proposal_id: prop-nitewing-stats
+    source_document_id: doc-wiki-gg-nitewing
+    snapshot_path: tests/fixtures/promotion/snapshots/nitewing-raw.json
+    snapshot_hash: sha256:0d19e78b6df80c2f66d5b3e17ea2edb12e46224486935d7072bbc07494024b2e
+    snapshot_policy: tracked
+    verified_at: 2026-07-17T12:00:00Z
+  - proposal_id: prop-lamball-stats
+    source_document_id: doc-wiki-gg-lamball
+    snapshot_path: tests/fixtures/promotion/snapshots/lamball-raw.json
+    snapshot_hash: sha256:6c47c1ae346ad0446f6c5c027e653a620e746c1cc938853da91615cf15bcb71b
+    snapshot_policy: tracked
+    verified_at: 2026-07-17T12:00:00Z
+  - proposal_id: prop-nitewing-catch-first
+    source_document_id: doc-game8-nitewing
+    snapshot_path: tests/fixtures/promotion/snapshots/nitewing-raw.json
+    snapshot_hash: sha256:0d19e78b6df80c2f66d5b3e17ea2edb12e46224486935d7072bbc07494024b2e
+    snapshot_policy: tracked
+    verified_at: 2026-07-17T12:00:00Z
+  - proposal_id: prop-nitewing-speed-conflict
+    source_document_id: doc-paldb-nitewing
+    snapshot_path: tests/fixtures/promotion/snapshots/nitewing-raw.json
+    snapshot_hash: sha256:0d19e78b6df80c2f66d5b3e17ea2edb12e46224486935d7072bbc07494024b2e
+    snapshot_policy: tracked
+    verified_at: 2026-07-17T12:00:00Z
+  - proposal_id: prop-nitewing-stale
+    source_document_id: doc-wiki-gg-nitewing
+    snapshot_path: tests/fixtures/promotion/snapshots/nitewing-raw.json
+    snapshot_hash: sha256:0d19e78b6df80c2f66d5b3e17ea2edb12e46224486935d7072bbc07494024b2e
+    snapshot_policy: tracked
+    verified_at: 2026-07-17T12:00:00Z

@@ -1,0 +1,22 @@
+{
+  "page_id": 339,
+  "page_title": "Lamball",
+  "retrieved_at": "2026-07-17T00:39:52.249923Z",
+  "revision_id": 36203,
+  "url": "https://palworld.wiki.gg/wiki/Lamball",
+  "infobox": {
+    "hp": 70,
+    "attack": 70,
+    "defense": 70,
+    "walk_speed": 40,
+    "run_speed": 400,
+    "ride_sprint_speed": 550,
+    "stamina": 100,
+    "paldeck_number": "1",
+    "elements": ["Neutral"],
+    "nocturnal": false,
+    "size": "Extra Small",
+    "sell_price": 100,
+    "partner_skill_name": "Fluffy Shield"
+  }
+}

@@ -1,0 +1,11 @@
+schema_version: decision.v1
+decision_id: dec-lamball-stats-accept
+proposal_id: prop-lamball-stats
+proposal_hash: sha256:c69fdbd4917604a0259a5b43871ec8a3450182702776936859b8902071360cc9
+disposition: accept
+reviewer: test-operator
+timestamp: 2026-07-17T12:00:00Z
+reason: "Basic stats verified against wiki.gg."
+selected_operations: null
+excluded_operations: []
+conflict_dispositions: {}
