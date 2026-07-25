@@ -1,0 +1,135 @@
+schema_name: promotion_manifest
+schema_version: manifest.v1
+status: active
+description: >
+  Schema for a deterministic promotion manifest produced by the planner.
+  Contains exact ordered operations, before/after images, inverse
+  operations, and provenance lineage. Used for dry-run display and as
+  the authoritative input for atomic apply and rollback.
+
+required_fields:
+  - schema_version
+  - manifest_id
+  - proposal_id
+  - decision_id
+  - exact_ordered_operations
+  - expected_hashes
+  - source_lineage
+  - inverse_operations
+  - state
+
+field_definitions:
+  schema_version:
+    type: string
+    required: true
+    allowed: [manifest.v1]
+    description: Schema version identifier.
+
+  manifest_id:
+    type: string
+    required: true
+    pattern: "^man-[a-z0-9-]+$"
+    description: Unique manifest identifier.
+
+  proposal_id:
+    type: string
+    required: true
+    description: Source proposal ID.
+
+  decision_id:
+    type: string
+    required: true
+    description: Review decision ID that authorized this manifest.
+
+  exact_ordered_operations:
+    type: array
+    required: true
+    description: >
+      Ordered sequence of field-level mutations to apply. Each includes
+      the before value for rollback support.
+    items:
+      type: object
+      required:
+        - field
+        - op
+        - value
+        - before_value
+      properties:
+        field:
+          type: string
+        op:
+          type: string
+          allowed: [set, unset, append, remove, replace]
+        value:
+          description: New value.
+        before_value:
+          description: >
+            Value present in the canonical target before this operation.
+            Null for new records.
+
+  before_images:
+    type: object
+    default: {}
+    description: >
+      Map of file path to SHA-256 hash before any changes. Captures
+      the full file state, not just the mutated fields.
+
+  after_images:
+    type: object
+    default: {}
+    description: Map of file path to SHA-256 hash after planned changes.
+
+  expected_hashes:
+    type: object
+    required: true
+    description: >
+      Map of file path to SHA-256 hash the planner verified as the
+      current canonical state precondition.
+
+  resulting_hashes:
+    type: object
+    default: {}
+    description: >
+      Map of file path to SHA-256 hash after applying operations.
+      Populated during apply.
+
+  source_lineage:
+    type: array
+    required: true
+    description: Source document and revision chain for provenance.
+    items:
+      type: object
+      properties:
+        source_document_id:
+          type: string
+        revision:
+          type: string
+        snapshot_hash:
+          type: string
+
+  inverse_operations:
+    type: array
+    required: true
+    description: >
+      Exact inverse of exact_ordered_operations. Applying inverse_operations
+      restores the canonical target to its before state.
+    items:
+      type: object
+      properties:
+        field:
+          type: string
+        op:
+          type: string
+        value:
+          description: Value to restore.
+
+  state:
+    type: string
+    required: true
+    allowed: [planned, applied, rolled_back, failed]
+    description: Lifecycle state of this manifest.
+
+  metadata:
+    type: object
+    default: {}
+    description: Extra metadata (volatile timestamps, etc.) not used for reproducibility.

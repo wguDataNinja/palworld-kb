@@ -1,0 +1,28 @@
+schema_version: proposal.v1
+proposal_id: prop-lamball-stats
+target_entity_id: PW-ENT-PAL-lamball
+target_canonical_path: tests/fixtures/promotion/canonical/lamball-prestate.md
+source_document_id: doc-wiki-gg-lamball
+source_locator: https://palworld.wiki.gg/wiki/Lamball
+source_revision: "36203"
+retained_snapshot_path: tests/fixtures/promotion/snapshots/lamball-raw.json
+retained_snapshot_hash: sha256:6c47c1ae346ad0446f6c5c027e653a620e746c1cc938853da91615cf15bcb71b
+generator_name: wiki_gg_normalizer
+generator_version: 0.1.0
+generated_timestamp: 2026-07-17T00:39:52Z
+input_hash: sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+game_version: "1.0"
+operations:
+  - field: stats.hp
+    op: set
+    value: 70
+  - field: stats.attack
+    op: set
+    value: 70
+  - field: stats.defense
+    op: set
+    value: 70
+expected_target_hash: sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+uncertainty: []
+conflict_candidates: []
+validation_state: valid

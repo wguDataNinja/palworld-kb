@@ -1,0 +1,11 @@
+schema_version: decision.v1
+decision_id: dec-nitewing-stats-defer
+proposal_id: prop-nitewing-stats
+proposal_hash: sha256:b432d12374453ef0c1aeac34a710bb2a053f7f6b78a87ac203d7d5aa1c6feceb
+disposition: defer
+reviewer: test-operator
+timestamp: 2026-07-17T12:02:00Z
+reason: "Deferring until PalDB cross-reference is available."
+selected_operations: null
+excluded_operations: []
+conflict_dispositions: {}

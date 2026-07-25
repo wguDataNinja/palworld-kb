@@ -1,0 +1,27 @@
+schema_version: proposal.v1
+proposal_id: prop-sparse-pal
+target_entity_id: PW-ENT-PAL-cattiva
+target_canonical_path: kb/entities/pals/cattiva.md
+source_document_id: doc-wiki-gg-cattiva
+source_locator: https://palworld.wiki.gg/wiki/Cattiva
+source_revision: "36001"
+retained_snapshot_path: tests/fixtures/promotion/snapshots/cattiva-raw.json
+retained_snapshot_hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+generator_name: wiki_gg_normalizer
+generator_version: 0.1.0
+generated_timestamp: 2026-07-17T00:40:00Z
+input_hash: sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+game_version: "1.0"
+operations:
+  - field: stats.hp
+    op: set
+    value: 80
+  - field: paldeck_number
+    op: set
+    value: "3"
+expected_target_hash: null
+uncertainty:
+  - field: stats.defense
+    note: "Not yet extracted from wiki.gg"
+conflict_candidates: []
+validation_state: valid

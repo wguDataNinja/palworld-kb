@@ -5,8 +5,8 @@ aliases: [breeding mechanics, egg hatching, passive inheritance, how to breed, b
 record_type: mechanic
 game_version: "0.x.x"
 status: needs-verification
-confidence: unverified
-last_reviewed: 2026-07-11
+confidence: source_confirmed
+last_reviewed: 2026-07-23
 last_verified:
 record_depth: 2
 related: [PW-TOP-cake-production, PW-ENT-ITEM-cake]

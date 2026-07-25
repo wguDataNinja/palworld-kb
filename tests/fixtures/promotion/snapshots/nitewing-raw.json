@@ -1,0 +1,22 @@
+{
+  "page_id": 385,
+  "page_title": "Nitewing",
+  "retrieved_at": "2026-07-17T00:39:46.279244Z",
+  "revision_id": 36008,
+  "url": "https://palworld.wiki.gg/wiki/Nitewing",
+  "infobox": {
+    "hp": 100,
+    "attack": 95,
+    "defense": 80,
+    "walk_speed": 150,
+    "run_speed": 600,
+    "ride_sprint_speed": 750,
+    "stamina": 100,
+    "paldeck_number": "51",
+    "elements": ["Neutral"],
+    "nocturnal": false,
+    "size": "Large",
+    "sell_price": 630,
+    "partner_skill_name": "Travel Companion"
+  }
+}

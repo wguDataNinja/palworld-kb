@@ -1,0 +1,22 @@
+schema_version: proposal.v1
+proposal_id: prop-nitewing-stale
+target_entity_id: PW-ENT-PAL-nitewing
+target_canonical_path: tests/fixtures/promotion/canonical/nitewing-prestate.md
+source_document_id: doc-wiki-gg-nitewing
+source_locator: https://palworld.wiki.gg/wiki/Nitewing
+source_revision: "36008"
+retained_snapshot_path: tests/fixtures/promotion/snapshots/nitewing-raw.json
+retained_snapshot_hash: sha256:0d19e78b6df80c2f66d5b3e17ea2edb12e46224486935d7072bbc07494024b2e
+generator_name: wiki_gg_normalizer
+generator_version: 0.1.0
+generated_timestamp: 2026-07-17T00:39:46Z
+input_hash: sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+game_version: "1.0"
+operations:
+  - field: stats.hp
+    op: set
+    value: 100
+expected_target_hash: sha256:ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+uncertainty: []
+conflict_candidates: []
+validation_state: valid

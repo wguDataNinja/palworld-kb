@@ -1,0 +1,18 @@
+schema_version: decision.v1
+decision_id: dec-nitewing-partial
+proposal_id: prop-nitewing-stats
+proposal_hash: sha256:b432d12374453ef0c1aeac34a710bb2a053f7f6b78a87ac203d7d5aa1c6feceb
+disposition: accept
+reviewer: test-operator
+timestamp: 2026-07-17T12:03:00Z
+reason: "Accept stats but exclude movement fields pending further review."
+selected_operations:
+  - stats.hp
+  - stats.attack
+  - stats.defense
+excluded_operations:
+  - movement.walk_speed
+  - movement.run_speed
+  - movement.ride_sprint_speed
+  - movement.stamina
+conflict_dispositions: {}

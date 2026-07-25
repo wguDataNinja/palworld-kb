@@ -56,7 +56,20 @@ class TestCLI(unittest.TestCase):
         self.assertIn("get_transcript_segment", ops)
         self.assertIn("health", ops)
         self.assertIn("capabilities", ops)
+        self.assertEqual(ops, result["result"]["public_operations"])
+        self.assertEqual(result["result"]["experimental_operations"], [])
         self.assertIn("answer_flight_unlock", ops)
+
+    def test_progression_operation_is_not_public_cli_surface(self):
+        request = {
+            "contract_version": "palworld.cli.v1",
+            "request_id": "req_progression_rejected",
+            "operation": "progression_next",
+        }
+        proc = run_cli(request)
+        self.assertEqual(proc.returncode, 3)
+        response = json.loads(proc.stdout)
+        self.assertEqual(response["error"]["code"], "unsupported_operation")
 
     def test_resolve_nitewing(self):
         proc = run_cli({

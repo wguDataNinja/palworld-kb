@@ -1,0 +1,11 @@
+schema_version: decision.v1
+decision_id: dec-nitewing-stats-reject
+proposal_id: prop-nitewing-stats
+proposal_hash: sha256:b432d12374453ef0c1aeac34a710bb2a053f7f6b78a87ac203d7d5aa1c6feceb
+disposition: reject
+reviewer: test-operator
+timestamp: 2026-07-17T12:01:00Z
+reason: "Values are not independently verified."
+selected_operations: null
+excluded_operations: []
+conflict_dispositions: {}

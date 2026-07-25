@@ -34,6 +34,11 @@ ALLOWED_OPERATIONS = {
     "answer_flight_unlock",
 }
 
+# The JSON stdin/stdout CLI is the stable, cross-repository integration API.
+# Domain modules may expose local developer commands, but they must not become
+# public merely because their Python handlers exist.
+EXPERIMENTAL_OPERATIONS: tuple[str, ...] = ()
+
 SUPPORTED_CONTRACT_VERSIONS = {"palworld.cli.v1"}
 
 
@@ -259,6 +264,13 @@ def _handle_capabilities(request):
     return {
         "contract_versions": sorted(SUPPORTED_CONTRACT_VERSIONS),
         "operations": sorted(ALLOWED_OPERATIONS),
+        "public_operations": sorted(ALLOWED_OPERATIONS),
+        "experimental_operations": list(EXPERIMENTAL_OPERATIONS),
+        "operation_policy": {
+            "public_contract": "palworld.cli.v1",
+            "experimental_operations_are_invocable": False,
+            "schema_discovery": "contract profiles are versioned in the integration contract bundle",
+        },
         "max_request_size": MAX_REQUEST_SIZE,
         "entity_pattern": "^PW-ENT-PAL-[a-z0-9-]+$",
         "source_pattern": "^doc-[a-z0-9-]+$",
