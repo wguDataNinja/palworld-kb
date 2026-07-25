@@ -71,6 +71,12 @@ Single JSON object on stdout. Success: `status: "ok"` with `result`. Error: `sta
 - `get_transcript_segment` — Get transcript segments by time range
 - `answer_flight_unlock` — Assemble Nitewing flight-unlock evidence (WP-03)
 
+The stdin/stdout operation allowlist is the **only public integration API**.
+Local development modules (for example `python -m palworld_kb.progression`) are
+not callable through `scripts/query.py`, are not capability-advertised, and
+have no compatibility guarantee until a separately approved contract profile is
+published.
+
 ## YouTube Acquisition
 
 The repository also owns a local YouTube acquisition subsystem for metadata lookup, transcript retrieval, timestamp preservation, provenance generation, and deterministic artifacts.

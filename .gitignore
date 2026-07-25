@@ -10,13 +10,19 @@ tokens.json
 client_secret*.json
 data/raw/youtube/transcripts/
 
-# Task prompts (private working material)
-_inbox/
+# Private orchestration and session artifacts
+_internal/
+agent/
+agent-reports/
+logs/
+TODO.md
 
-# Workspace artifacts (not part of repo structure)
-docs/
+# Generated output
+generated/
 
 # Raw acquired snapshots (regenerable, large)
 _internal/raw/
 
-
+# Local environments and caches
+.ruff_cache/
+.mypy_cache/

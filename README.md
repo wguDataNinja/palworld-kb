@@ -1,6 +1,13 @@
 # Palworld Knowledge Base
 
+Current implementation sequencing and the STS integration boundary are defined
+in [`docs/IMPLEMENTATION_ROADMAP_2026-07-24.md`](docs/IMPLEMENTATION_ROADMAP_2026-07-24.md)
+and `../sts-workbench/docs/CROSS_REPOSITORY_CONTRACT.md`. The knowledge-flow
+specification remains the canonical knowledge architecture authority.
+
 A lightweight local Markdown knowledge base for Palworld gameplay information. Designed to be searched by AI agents during gameplay sessions.
+
+See `docs/IMPLEMENTATION_ROADMAP_2026-07-24.md` for the current execution plan.
 
 ## Acquisition Handoff
 
@@ -324,34 +331,33 @@ Other V1 slices will follow the same pattern: Cake Production, Breeding, Base Bu
 
 ## Current Reality
 
-The KB has completed Phase 1 factual acquisition and is entering canonical promotion.
+The KB has completed multiple domain planners and a unified progression planner.
+Current operational roadmap: `docs/IMPLEMENTATION_ROADMAP_2026-07-24.md`.
 
 ### What exists
 
 | Asset | Count | Status |
-|---|---|---|
-| Pal name index | 159 entries (111 base + 48 variants) | Complete at Level 1; 115 base Pal proposals awaiting promotion |
-| Canonical Markdown files | 12 entity files + 3 mechanic records + 2 topic files | Verified for 4 Flying Mount Pals and 4 saddles; proposals for 115 Pals pending review |
+|------|------|--------|
+| Pal name index | 159 entries (111 base + 48 variants) | Complete at Level 1 |
+| Canonical Markdown files | 158 Pal records + 8 item records + 6 topic files + 6 mechanic/progression files | Level 2+ records for all 158 Pals, flying mounts enriched at Level 3 |
 | Source publisher records | 16 publishers | Registered |
-| Source document records | 25 documents | Consulted for Flying Mounts slice; others registered |
-| wiki.gg acquisition pipeline | 3 modules (client, parser, normalizer) | **Complete** — all 115 base Pals acquired via MediaWiki API |
-| Pal proposals (unreviewed) | 115 YAML files | `_internal/proposals/factual/wiki-gg-pal-all/` |
+| Source document records | 180 documents | All Pal records have provenance |
+| Domain planners | 5 planners | Mount conflict, breeding, base operations, combat preparation, unified progression |
+| Public CLI operations | 7 operations | `palworld.cli.v1` and `palworld.evidence.v1` contracts |
 | YouTube transcripts | 5 transcripts, 6 reviewed advice records | Advice integrated for Flying Mounts |
-| Technology index | 1 generated index (4 saddle unlocks) | Generated from canonical records |
 | Q&A evaluation | 23 questions, 100% pass rate | Flying Mounts slice validated |
-| Repository tests | 280 tests | Passing |
-| Repository validator | 56 files | Passing |
-| Glossary | 1 file, ~10 terms | Populated for mounting/technology concepts |
+| Repository tests | 568 tests | All passing |
+| Repository validator | ALL CHECKS PASSED | Structural validation clean |
 
 ### What does not yet exist
 
 - Promoted canonical Pal records for the 115 base Pals (proposals exist, review pending)
-- Version 1.0 baseline record
-- PalDB enrichment for internal codes
-- Large-scale YouTube advice corpus
-- Reddit posts or comments
-- Entity records for locations, structures, technologies
-- Breeding/Cake/Base-Building vertical slices
+- Encounter evidence hardening (16 encounters are needs-verification)
+- Equipment/armor/weapon canonical item records (heuristic only)
+- Ground mount canonicalization
+- Acquisition routes / location data
+- YouTube advice expansion (§18 Step 5 of knowledge-flow spec)
+- Version drift detection
 
 ---
 
@@ -437,13 +443,14 @@ The repository uses explicit status labels so contributors can distinguish desig
 
 | Topic | Status | Notes |
 |---|---|---|
-| Schema and file conventions | **Accepted design** | Frozen after Session 3; one exception (structures) in Session 5 |
-| Source acquisition philosophy | **Candidate design** | Defined in this document; not yet exercised |
-| Vertical slice approach | **Candidate design** | Flying Mounts defined as reference slice; not yet implemented |
-| Technology as progression index | **Research observation** | Conceptual only; no design or implementation |
-| Future indexes | **Research observation** | Listed as candidates; no implementation commitment |
-| Reddit acquisition method | **Candidate design** | Traderie PRAW pipeline identified for adaptation; not started |
-| YouTube acquisition method | **Implemented** | Repo-local metadata/transcript acquisition with provenance and local credential handling |
+| Schema and file conventions | **Accepted design** | Frozen after Session 3 |
+| Source acquisition philosophy | **Accepted design** | Knowledge-flow spec §2 controls |
+| Domain planners (breeding, base, combat, progression) | **Implemented** | 5 planners across all domains |
+| Cross-repository contract | **Accepted design** | Defined in `../sts-workbench/docs/CROSS_REPOSITORY_CONTRACT.md` |
+| Visual evidence research | **Research observation** | Documented in `docs/VISUAL_EVIDENCE_RESEARCH.md` — no architecture selected |
+| LLM-driven UI composition | **Research observation** | Notes archived in `docs/archive/palworld-integration-roadmap.md` |
+| YouTube acquisition method | **Implemented** | Repo-local metadata/transcript acquisition with provenance |
+| Reddit / Game8 / PalDB enrichment | **Deferred** | No timeline
 
 ### Research artifacts
 
@@ -466,8 +473,11 @@ These contain time-specific inventories, counts, and observations. Do not treat 
 # Install dependencies
 uv sync
 
-# Run all tests
+# Run all tests (568 total)
 uv run pytest tests/ -v
+
+# Structural validation
+uv run python scripts/validate.py
 
 # Or with system Python and venv
 python3 -m venv .venv
