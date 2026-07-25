@@ -1,3 +1,0 @@
-PalDB Nitewing - visible fields match the data.json structured dump.
-Note: Nitewing page did NOT show Active Skills, Drops, or detailed spawners sections visible on Vanwyrm page.
-These sections likely exist but require scrolling - the initial page load may be truncated.
