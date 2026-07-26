@@ -1,5 +1,12 @@
 # Palworld KB Response to STS Workbench Handoff
 
+> **Historical response; superseded for integration authority.** See
+> `/Users/buddy/projects/STS_PALWORLD_STRONG_CODEX_REVIEW.md`,
+> `docs/IMPLEMENTATION_ROADMAP_2026-07-24.md`, and
+> `../sts-workbench/docs/CROSS_REPOSITORY_CONTRACT.md`. This response's claim
+> that no code changes were needed and its treatment of progression handlers as
+> internal while they were capability-advertised are no longer current.
+
 **Date:** 2026-07-24
 **From:** Palworld Knowledge Base (commit `b9a64e1`)
 **To:** STS Workbench (commit `7bb6acd`)

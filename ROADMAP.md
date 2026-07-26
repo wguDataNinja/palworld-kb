@@ -1,4 +1,4 @@
-> **Derived operational view.** The authoritative roadmap is `docs/knowledge-flow-specification.md §18`.
+> **Superseded operational view.** The authoritative architecture is `docs/knowledge-flow-specification.md`; the current execution roadmap is [`docs/IMPLEMENTATION_ROADMAP_2026-07-24.md`](docs/IMPLEMENTATION_ROADMAP_2026-07-24.md). This file is retained as historical planning context and must not be used to classify current implementation status.
 > This document expands the execution chunks for operational sequencing. It does not replace the approved 10-step sequence.
 
 ## Critique of Fast Codex

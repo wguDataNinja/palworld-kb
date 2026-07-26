@@ -15,8 +15,12 @@ _inbox/
 
 # Workspace artifacts (not part of repo structure)
 docs/
+!docs/IMPLEMENTATION_ROADMAP_2026-07-24.md
+!docs/knowledge-flow-specification.md
+!docs/VISUAL_EVIDENCE_RESEARCH.md
+!docs/archive/
+!docs/design/
 
 # Raw acquired snapshots (regenerable, large)
 _internal/raw/
-
 

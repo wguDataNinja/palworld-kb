@@ -785,3 +785,18 @@ Built deterministic, source-backed Unified Player Progression Planner orchestrat
 - Progress on: 8 roadmap workstreams (orchestration milestone)
 - Unblocked: cross-domain "what to do next" queries
 - Remaining: encounter evidence hardening, ground mounts, equipment items
+
+## 2026-07-24 (Session 24 — Strong Codex Cross-Repository Review)
+
+Independent authority review published at `/Users/buddy/projects/STS_PALWORLD_STRONG_CODEX_REVIEW.md`.
+
+**Decision:** **ACCEPTANCE_AND_CONTRACT_HARDENING_REQUIRED**. A live typed STS turn completed with real Palworld/OpenCode/Kokoro, but the subsequent audio request returned HTTP 429. No new Palworld operation is approved until lifecycle repair, live re-proof, contract hardening, and bounded human acceptance.
+
+## 2026-07-24 (Session 25 — Architectural Hardening)
+
+Implemented terminal active-slot release, restricted `scripts/query.py` to the
+seven schema-public operations, and published accepted cross-repository
+contract/identity/compatibility policy plus corrected roadmaps. Live-browser
+testing exposed a named-SSE mismatch masked by fixtures; the client now handles
+named and default events. Real typed, evidence, and cancellation browser cases
+pass. No new operation is authorized pending human acceptance.

@@ -83,3 +83,26 @@
 - [05 — Build base operations planner](reports/session-23/05-build-base-operations-planner.md)
 - [06 — Build combat preparation planner](reports/session-23/06-build-combat-preparation-planner.md)
 - [07 — Build unified progression planner](reports/session-23/07-build-unified-player-progression-planner.md)
+- [07-followup — Session review and reconciliation](reports/session-23/07-followup-session-review.md)
+- [08 — Final closeout and STS handoff response](reports/session-23/08-final-closeout-and-sts-handoff-response.md)
+- [09 — Documentation audit report](reports/session-23/09-documentation-audit-report.md)
+
+## Session 24
+
+### Prompts
+
+- [01 — Strong Codex cross-repo review](inbox/session-24/01-strong-codex-cross-repo-review.md)
+
+### Reports
+
+- [01 — Strong Codex cross-repo review](reports/session-24/01-strong-codex-cross-repo-review.md)
+
+## Session 25
+
+### Prompts
+
+- [01 — Architectural hardening](inbox/session-25/01-architectural-hardening.md)
+
+### Reports
+
+- [01 — Architectural hardening](reports/session-25/01-architectural-hardening.md)
