@@ -1,11 +1,11 @@
 ---
-id: agent-report-session-26-00-pre-trial-inspection
+id: agent-report-session-26-02-pre-trial-inspection
 title: Pre-Trial Inspection and Task Discovery
 date: 2026-07-25
 agent_type: opencode
 status: complete
 session: session-26
-task: 00
+task: 02
 prompt: N/A — external dispatch from ivy-control-vps Session 13 Task 20
 ---
 
@@ -282,7 +282,7 @@ Classification corrected from assertion to verified statement.
 |---|---|---|
 | Task packet | `agent/inbox/session-26/01-opencode-deduplicate-agent-index.md` | Exists, tracked via new untracked file |
 | Task report | `agent/reports/session-26/01-opencode-deduplicate-agent-index.md` | Exists, status: complete. Task was executed |
-| Inspection report | `agent/reports/session-26/pre-trial-inspection-and-task-discovery.md` | This file |
+| Inspection report | `agent/reports/session-26/02-pre-trial-inspection-and-task-discovery.md` | This file |
 
 INDEX.md no longer contains duplicate Session 24/25 entries. The
 deduplication is done.

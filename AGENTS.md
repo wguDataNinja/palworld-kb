@@ -178,6 +178,13 @@ Palworld KB follows the Ivy portfolio work protocol (`docs/REPOSITORY_WORK_PROTO
 6. Do not treat the journal as architecture or implementation authority.
 7. Journal and report artifacts are tracked evidence. `_inbox/` prompt material is private and must not be staged.
 
+### Task numbering rule
+
+Every durable agent task within a session must receive the next sequential
+two-digit task number (`01`, `02`, `03`, ...). The inbox prompt, report,
+frontmatter (`task: NN`), INDEX entry, and all durable references must use
+that same number. Do not create unnumbered task or report files.
+
 ### Workflow checklist
 
 Agents must:
@@ -185,17 +192,18 @@ Agents must:
 1. Read repository authority (AGENTS.md, docs/knowledge-flow-specification.md) before acting.
 2. Identify the current session number.
 3. Use `session-<number>` directory convention.
-4. Put durable prompts in `agent/inbox/session-<number>/`.
-5. Put durable reports in `agent/reports/session-<number>/`.
-6. Keep `_inbox/` private and separate from durable prompts.
-7. Record GPT's review of the previous result in the journal before starting new substantial work.
-8. Preserve report link, assessment summary, issues, follow-up, next task, and session-record link in each journal row.
-9. Create a durable report for every substantial task.
-10. Keep journals, reports, detailed session records, execution logs, canonical documents, and Git history distinct.
-11. Write the final journal entry during session close when no next agent exists.
-12. Run repository-native validation (`scripts/validate.py` and `scripts/validate_agent_outputs.py`).
-13. Preserve unrelated dirty work; do not stage or commit it without explicit authorization.
-14. Avoid claiming alignment without implementation and recent evidence.
-15. Retain historical `agent-reports/` artifacts without using that directory for new task reports.
+4. Apply the task numbering rule for every durable task.
+5. Put durable prompts in `agent/inbox/session-<number>/`.
+6. Put durable reports in `agent/reports/session-<number>/`.
+7. Keep `_inbox/` private and separate from durable prompts.
+8. Record GPT's review of the previous result in the journal before starting new substantial work.
+9. Preserve report link, assessment summary, issues, follow-up, next task, and session-record link in each journal row.
+10. Create a durable report for every substantial task.
+11. Keep journals, reports, detailed session records, execution logs, canonical documents, and Git history distinct.
+12. Write the final journal entry during session close when no next agent exists.
+13. Run repository-native validation (`scripts/validate.py` and `scripts/validate_agent_outputs.py`).
+14. Preserve unrelated dirty work; do not stage or commit it without explicit authorization.
+15. Avoid claiming alignment without implementation and recent evidence.
+16. Retain historical `agent-reports/` artifacts without using that directory for new task reports.
 
 The `_inbox/` directory is private working material for knowledge drafts. It is never the sole durable record of a session. Tracked prompt artifacts use `agent/inbox/session-<number>/`.

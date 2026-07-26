@@ -106,3 +106,17 @@
 ### Reports
 
 - [01 — Architectural hardening](reports/session-25/01-architectural-hardening.md)
+
+## Session 26
+
+### Prompts
+
+- [01 — Deduplicate agent/INDEX.md](inbox/session-26/01-opencode-deduplicate-agent-index.md)
+- [04 — Normalize Session 26 task artifacts](inbox/session-26/04-normalize-session-26-task-artifacts.md)
+
+### Reports
+
+- [01 — Deduplicate agent/INDEX.md](reports/session-26/01-opencode-deduplicate-agent-index.md)
+- [02 — Pre-trial inspection and task discovery](reports/session-26/02-pre-trial-inspection-and-task-discovery.md)
+- [03 — Historical reconciliation](reports/session-26/03-reconcile-sessions-22-26-report.md)
+- [04 — Normalize Session 26 task artifacts](reports/session-26/04-normalize-session-26-task-artifacts.md)

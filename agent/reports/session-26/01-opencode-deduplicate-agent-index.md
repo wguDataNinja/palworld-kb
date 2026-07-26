@@ -99,18 +99,28 @@ None.
 
 None. Only `agent/INDEX.md` was modified, which is within the allowed scope.
 
-# Ending Git state
+# Remaining risks
+
+None. The task was bounded to a single file with clear before/after state.
+No operational, security, or publication risks were introduced.
+
+# Final Git status
 
 - **HEAD:** a8cd466b41c78e8dd1a2d69e21d257c01f78eaac (unchanged)
 - **Dirty tracked files modified by this task:** `agent/INDEX.md`
 - **Pre-existing dirty files:** unchanged (same 12 modified + 7 untracked as start)
+
+# Commit SHAs
+
+No commits were created by this task. The repository HEAD is `a8cd466`,
+which was unchanged.
 
 # Deliverables produced
 
 1. `agent/INDEX.md` — corrected (duplicate Session 24 and Session 25 blocks removed)
 2. `agent/reports/session-26/01-opencode-deduplicate-agent-index.md` — this result report
 
-# Next handoff
+# Recommended next task
 
 No next agent expected. This was a standalone data/verification task per implementation roadmap item 6 (repair historical operational-report/index validation failures). The remaining `validate_agent_outputs.py` failures are pre-existing and may warrant a follow-up task if repair is desired.
 
