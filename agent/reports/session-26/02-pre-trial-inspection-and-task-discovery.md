@@ -6,10 +6,79 @@ agent_type: opencode
 status: complete
 session: session-26
 task: 02
-prompt: N/A — external dispatch from ivy-control-vps Session 13 Task 20
+prompt: ../../inbox/session-26/02-external-dispatch-vps-session-13-task-20.md
 ---
 
 # Pre-Trial Inspection and Task Discovery
+
+# Objective and scope
+
+Inspect the Palworld KB repository, classify every working-tree item, propose
+a safe cleanup plan, and identify candidate tasks for a later Hermes trial.
+Read-only inspection — no files modified except this report.
+
+# Repository baseline
+
+HEAD a8cd466 on main, 36 ahead of origin/main (004e996). Working tree: 12
+modified tracked files, 7 untracked durable artifacts. Stash preserved.
+
+# Files inspected
+
+AGENTS.md, agent/INDEX.md, agent/inbox/session-24/, agent/inbox/session-25/,
+agent/reports/session-23/, agent/reports/session-24/, agent/reports/session-25/,
+.gitignore, README.md, ROADMAP.md, STS_HANDOFF_RESPONSE.md, TODO.md,
+agent-reports/SESSION_JOURNAL.md, index.md, logs/agent-log.md,
+palworld_kb/README.md, palworld_kb/cli.py, tests/test_cli.py,
+docs/IMPLEMENTATION_ROADMAP_2026-07-24.md, internal/ (via git ls-files).
+
+# Files changed
+
+Only this report file was created. No existing files were modified.
+
+# Decisions
+
+- The pre-trial inspection confirmed Git topology, classified all 12 modified
+  tracked files and 9 untracked paths, and identified 4 candidate Hermes trial
+  tasks.
+- Recommended cleanup through a reconciliation branch and PR rather than direct
+  push to main.
+- Recommended Candidate B (link validation in validate.py) as the next Hermes
+  trial task since Candidate A (INDEX deduplication) was already executed.
+
+# Commands executed
+
+git status, git log, git diff, git ls-files, git stash show, git worktree list,
+git merge-base, grep, and other read-only commands. All documented in §4 of
+the full report below.
+
+# Validation results
+
+Read-only inspection — no validation was run against tracked content. The full
+report documents all findings in §5–§9.
+
+# Deviations
+
+None. The inspection was read-only; no files were modified except this report.
+
+# Remaining risks
+
+The 36 local commits have not been reviewed by Buddy. The repository is not
+yet reconciled with origin/main.
+
+# Recommended next task
+
+Buddy reviews the inspection findings and approves the cleanup sequence
+(§6 of the full report). After cleanup, execute Candidate B as the next
+Hermes trial.
+
+# Final Git status
+
+main at a8cd466, 36 ahead, worktree dirty with pre-existing modifications.
+Stash preserved. No Git mutation performed.
+
+# Commit SHAs
+
+No commits were created or modified by this inspection.
 
 ## 1. Repository Identity and Baseline
 

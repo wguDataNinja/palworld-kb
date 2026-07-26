@@ -112,6 +112,8 @@
 ### Prompts
 
 - [01 — Deduplicate agent/INDEX.md](inbox/session-26/01-opencode-deduplicate-agent-index.md)
+- [02 — External dispatch](inbox/session-26/02-external-dispatch-vps-session-13-task-20.md)
+- [03 — External dispatch](inbox/session-26/03-external-dispatch-vps-session-13-task-20.md)
 - [04 — Normalize Session 26 task artifacts](inbox/session-26/04-normalize-session-26-task-artifacts.md)
 
 ### Reports

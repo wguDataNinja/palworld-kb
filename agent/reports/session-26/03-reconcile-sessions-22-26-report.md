@@ -6,10 +6,82 @@ agent_type: opencode
 status: partial
 session: session-26
 task: 03
-prompt: N/A — external dispatch from ivy-control-vps
+prompt: ../../inbox/session-26/03-external-dispatch-vps-session-13-task-20.md
 ---
 
 # Historical Reconciliation — Sessions 22-26
+
+# Objective and scope
+
+Create a reconciliation branch from the existing 36 local commits, stage and
+commit the remaining dirty-tree session artifacts, validate, push the branch,
+and open a pull request. Historical reconciliation — not a normal Hermes
+workflow and must not establish a precedent for direct work on main.
+
+# Repository baseline
+
+HEAD a8cd466 on main, 36 ahead of origin/main (004e996), fast-forward.
+Working tree: 12 modified tracked files, 8 untracked durable artifacts.
+Stash preserved.
+
+# Files inspected
+
+All 12 modified tracked files: .gitignore, README.md, ROADMAP.md,
+STS_HANDOFF_RESPONSE.md, TODO.md, agent-reports/SESSION_JOURNAL.md,
+agent/INDEX.md, index.md, logs/agent-log.md, palworld_kb/README.md,
+palworld_kb/cli.py, tests/test_cli.py.
+All 8 untracked durable artifact paths. Full scan for secrets/private content.
+
+# Files changed
+
+- Branch created: reconcile/sessions-22-26
+- Commit c2fe377: 20 files (12 tracked + 8 untracked) staged and committed
+- This report file created
+
+# Decisions
+
+- Used a reconciliation branch (reconcile/sessions-22-26) rather than direct
+  push to main, following the branch-to-PR workflow.
+- Staged all 12 modified tracked files and 8 untracked durable artifacts.
+- Excluded _internal/logs/ (private GPT session records, gitignored).
+
+# Commands executed
+
+git branch, git checkout, git add, git commit, git diff --check,
+python3 scripts/validate.py, python3 scripts/validate_agent_outputs.py,
+python3 -m pytest tests/ (timed out at 120s).
+
+# Validation results
+
+scripts/validate.py: EXIT 1 — 256 failures, all pre-existing from Sessions
+20-23 historical artifacts. No new failures introduced by this task.
+scripts/validate_agent_outputs.py: Same pre-existing failures.
+pytest tests/: Timeout before completion. Pre-existing environmental issue.
+git diff --check: Clean.
+
+# Deviations
+
+Publication was not completed. The task stopped correctly because validation
+failed (pre-existing historical debt) per the task's stop conditions.
+
+# Remaining risks
+
+Pre-existing historical validator failures remain from Sessions 20-23.
+The branch and commit are local-only; not yet pushed or reviewed.
+
+# Recommended next task
+
+Task 04 — normalize Session 26 task artifacts, fix numbering, add INDEX
+entries, fix dedup report sections, and complete the push and PR.
+
+# Final Git status
+
+reconcile/sessions-22-26 at c2fe377. No push, no PR, main untouched,
+stash preserved.
+
+# Commit SHAs
+
+c2fe377 — docs: reconcile Palworld sessions 22-26 artifacts
 
 ## 1. Preflight State
 
